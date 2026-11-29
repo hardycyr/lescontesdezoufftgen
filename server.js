@@ -112,6 +112,12 @@ const ENREGISTREMENTS = {
 };
 
 const ecoutes = Object.create(null);
+// Le compte vit en memoire, donc il repart de zero a chaque
+// deploiement et a chaque reveil du serveur. On retient l'instant
+// du depart pour que le chiffre ne se fasse jamais passer pour un
+// total depuis toujours. Le suivi durable, c'est Google Analytics,
+// branche sur les lecteurs par /js/ecoutes.js.
+const compteDepuis = new Date().toISOString();
 
 app.get("/ecoute/:famille/:conte", (req, res) => {
   const fam = Object.prototype.hasOwnProperty.call(
@@ -164,7 +170,7 @@ app.get("/ecoute/:famille/:conte", (req, res) => {
 app.get("/ecoute/compteur", (req, res) => {
   const site = req.get("Sec-Fetch-Site");
   if (site && site !== "same-origin") return res.status(404).end();
-  res.json(ecoutes);
+  res.json({ depuis: compteDepuis, ecoutes });
 });
 
 
