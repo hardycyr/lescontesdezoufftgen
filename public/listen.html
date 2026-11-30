@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>The tales, read aloud — in French and Luxembourgish | The Tales of Zoufftgen</title>
+
+
+  <meta
+    name="description"
+    content="The Tales of Zoufftgen read aloud, in French and in Luxembourgish. The recordings come with Hélène Hardy’s picture books and are free for every reader."
+  />
+  <meta property="og:title" content="The tales, read aloud | The Tales of Zoufftgen" />
+  <meta
+    property="og:description"
+    content="All four tales read aloud, in French and in Luxembourgish."
+  />
+  <meta property="og:image" content="https://www.lescontesdezoufftgen.com/images/partage.jpg" />
+  <meta property="og:url" content="https://www.lescontesdezoufftgen.com/listen" />
+  <meta property="og:type" content="website" />
+
+  <link rel="canonical" href="https://www.lescontesdezoufftgen.com/listen" />
+  <link rel="alternate" hreflang="fr" href="https://www.lescontesdezoufftgen.com/audios" />
+  <link rel="alternate" hreflang="en" href="https://www.lescontesdezoufftgen.com/listen" />
+  <link rel="alternate" hreflang="x-default" href="https://www.lescontesdezoufftgen.com/audios" />
+
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" sizes="192x192" href="/android-chrome-192x192.png" />
+  <link rel="icon" sizes="512x512" href="/android-chrome-512x512.png" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <script src="/js/panier.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const toggle = document.getElementById("menu-toggle");
+      const menu = document.getElementById("menu-list");
+
+      if (toggle && menu) {
+        toggle.addEventListener("click", () => {
+          menu.classList.toggle("open");
+        });
+      }
+    });
+  </script>
+
+  <style>
+    .audios-page {
+      display: block !important;
+      max-width: 1100px;
+      margin: 2rem auto;
+      background: white;
+      color: black;
+      border-radius: 12px;
+      padding: 3rem 2rem;
+    }
+
+    .audios-header {
+      max-width: 820px;
+      margin: 0 auto 2rem;
+      text-align: center;
+    }
+
+    .audios-title {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 4.2rem;
+      line-height: 1.05;
+      margin: 0 0 1rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: black;
+    }
+
+    .audios-subtitle {
+      max-width: 760px;
+      margin: 0 auto;
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.35;
+      color: black;
+    }
+
+    .audios-content {
+      max-width: 760px;
+      margin: 0 auto;
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      font-size: 0.98rem;
+      line-height: 1.75;
+      color: black;
+    }
+
+    .audios-content h2 {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin: 2.4rem 0 0.8rem;
+      text-align: center;
+      color: black;
+    }
+
+    .audios-content p {
+      margin: 0 0 1rem;
+    }
+
+    /* Un conte = une ligne : sa couverture, son titre, ses deux langues. */
+    .conte-audio {
+      display: flex;
+      gap: 1.4rem;
+      align-items: flex-start;
+      padding: 1.4rem 0;
+      border-top: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .conte-audio:first-of-type {
+      border-top: none;
+    }
+
+    .conte-audio > img {
+      width: 110px;
+      flex: 0 0 110px;
+      border-radius: 6px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+    }
+
+    .conte-audio-vide {
+      width: 110px;
+      flex: 0 0 110px;
+      aspect-ratio: 1 / 1;
+      border-radius: 6px;
+      border: 1px dashed rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 0.95rem;
+      color: rgba(0, 0, 0, 0.45);
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    .conte-audio h3 {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      margin: 0 0 0.15rem;
+      text-align: left;
+    }
+
+    .conte-audio .duree {
+      font-size: 0.82rem;
+      font-style: italic;
+      color: #555;
+      margin: 0 0 0.7rem;
+    }
+
+    .piste {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin: 0.45rem 0;
+      flex-wrap: wrap;
+    }
+
+    .piste .langue {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      min-width: 8.5rem;
+    }
+
+    .piste audio {
+      flex: 1 1 260px;
+      min-width: 220px;
+      height: 36px;
+    }
+
+    /* En attendant les enregistrements : une mention sobre, pas un bouton mort. */
+    .a-venir {
+      font-size: 0.88rem;
+      font-style: italic;
+      color: #6b6b6b;
+    }
+
+    .encadre {
+      border: 1px solid #cc9900;
+      border-radius: 10px;
+      padding: 1.3rem 1.5rem;
+      margin: 2rem 0 0;
+      background: rgba(204, 153, 0, 0.05);
+    }
+
+    .encadre p {
+      margin: 0;
+    }
+
+    .encadre p + p {
+      margin-top: 0.7rem;
+    }
+
+    /* Le sommaire : des cartes cliquables, dans la mise en page des pistes
+       qu'elles remplacent. Pas de soulignement, c'est un bloc entier. */
+    .conte-lien {
+      text-decoration: none;
+      color: inherit;
+      border-radius: 10px;
+      padding: 1.3rem 0.9rem;
+      margin-left: -0.9rem;
+      margin-right: -0.9rem;
+      transition: background .18s ease;
+    }
+
+    .conte-lien:hover { background: rgba(204, 153, 0, 0.07); }
+
+    .etat {
+      margin: 0 0 0.25rem;
+      font-size: 0.88rem;
+      color: #6b6b6b;
+    }
+
+    /* Ce qui existe se distingue de ce qui est annonce, sans fanfare. */
+    .etat-en-ligne { color: #2f2f2f; font-weight: 700; }
+
+    .conte-lien .suite {
+      display: inline-block;
+      margin-top: 0.45rem;
+      font-size: 0.82rem;
+      color: #cc9900;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    @media (max-width: 620px) {
+      .audios-title { font-size: 2.8rem; }
+      .conte-audio { gap: 1rem; }
+      .conte-audio > img,
+      .conte-audio-vide { width: 78px; flex-basis: 78px; }
+      .piste .langue { min-width: 0; }
+    }
+    .credits-audio { font-size: 0.86rem; color: #6b6b6b;
+      line-height: 1.6; margin-top: 1.1rem; }
+    .credits-audio strong { font-weight: 600; color: #4a4a4a; }
+  </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YF42H2CYXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-YF42H2CYXX');
+  </script>
+</head>
+
+<body>
+  <div class="background-overlay"></div>
+
+  <header>
+    <p class="site-logo"><a href="/index.html" class="logo-link"><img loading="lazy" class="logo-leaf-top" src="/images/feuille-separateur.png" alt="" /><span class="logo-petit">Les Contes de</span><span class="logo-grand">Zoufftgen</span></a></p>
+    <nav>
+      <button id="menu-toggle" aria-label="Open menu">☰</button>
+      <ul id="menu-list">
+        <li><a href="/index-en.html">Home</a></li>
+        <li><a href="/mybooks.html">The collection</a></li>
+        <li><a href="/story-objects.html">Story objects</a></li>
+        <li><a href="/author-visits.html">Author visits</a></li>
+        <li><a href="/universe.html">The world</a></li>
+        <li><a href="/news-and-events.html">News &amp; events</a></li>
+        <li><a href="/the-project.html">The project</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact-en.html" class="menu-icon" aria-label="Contact" title="Contact"><svg class="icon-envelope" width="20" height="15" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="22" height="16" rx="2"/><path d="M2 4l10 7 10-7"/></svg></a></li>
+        <li><a href="/boutique/panier-en.html" class="menu-icon" aria-label="Cart" title="Cart"><svg class="icon-cart" width="20" height="18" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1h3l2.5 13.2a2 2 0 002 1.6h9.4a2 2 0 002-1.6L22 6.5H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg> <span id="panier-compteur"></span></a></li>
+      </ul>
+      <div class="language-switcher">
+        <a href="/audios">
+          <img loading="lazy" src="https://flagcdn.com/20x15/fr.png"
+            srcset="https://flagcdn.com/40x30/fr.png 2x, https://flagcdn.com/60x45/fr.png 3x"
+            width="20" height="15" alt="Français" />
+        </a>
+        <a href="/listen">
+          <img loading="lazy" src="https://flagcdn.com/20x15/gb.png"
+            srcset="https://flagcdn.com/40x30/gb.png 2x, https://flagcdn.com/60x45/gb.png 3x"
+            width="20" height="15" alt="English" />
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="audios-page">
+    <div class="audios-header">
+      <h1 class="audios-title">The tales, read aloud</h1>
+      <p class="audios-subtitle">
+        One page per tale, in French and in Luxembourgish.
+      </p>
+    </div>
+
+    <div class="audios-content">
+      <p>
+        Each tale has its own page: the whole story to listen to, the real
+        places it comes from, and the activities to print. It is also the
+        page the QR code inside the book opens.
+      </p>
+      <p>
+        Listening is free, for everyone: nothing to create, nothing to
+        install.
+      </p>
+      <p>
+        <strong>There is no English recording.</strong> The tales are read
+        in French and in Luxembourgish — the two languages of this border,
+        and of the books themselves. The tale pages are in French.
+      </p>
+      <p class="credits-audio">
+        Luxembourgish translation: <strong>Lara Schroeder</strong>.
+        French voice: Hélène Hardy. Luxembourgish voice:
+        <strong>Pascale Neyer-Bonenberger</strong>.
+        Recording, sound and mix:
+        <strong>Ciné Vidéo Flash</strong>, in Roeser.
+      </p>
+
+      <a class="conte-audio conte-lien" href="/zouffarceur">
+        <img loading="lazy" src="/images/tome-1.webp" alt="Le Petit Zouffarceur" />
+        <div>
+          <h3>Le Petit Zouffarceur</h3>
+          <p class="duree">Volume 1</p>
+          <p class="etat etat-en-ligne">The Words of the Border · 53 seconds</p>
+          <p class="etat etat-en-ligne">The whole story in French · 7 minutes</p>
+          <p class="etat etat-en-ligne">In Luxembourgish · 7 minutes</p>
+          <span class="suite">Open the tale’s page →</span>
+        </div>
+      </a>
+
+      <a class="conte-audio conte-lien" href="/maison">
+        <img loading="lazy" src="/images/tome-2.webp" alt="La Maison du Petit Zouffarceur" />
+        <div>
+          <h3>La Maison du Petit Zouffarceur</h3>
+          <p class="duree">Volume 2</p>
+          <p class="etat etat-en-ligne">The Words of the Border · 53 seconds</p>
+          <p class="etat etat-en-ligne">The whole story in French · 9 minutes</p>
+          <p class="etat etat-en-ligne">In Luxembourgish · 9 minutes</p>
+          <span class="suite">Open the tale’s page →</span>
+        </div>
+      </a>
+
+      <a class="conte-audio conte-lien" href="/sanglier">
+        <img loading="lazy" src="/images/tome-3.webp" alt="Papa Sanglier et sa dent en or" />
+        <div>
+          <h3>Papa Sanglier et sa dent en or</h3>
+          <p class="duree">Volume 3</p>
+          <p class="etat etat-en-ligne">The Words of the Border · 53 seconds</p>
+          <p class="etat etat-en-ligne">The whole story in French · 8 minutes</p>
+          <p class="etat etat-en-ligne">In Luxembourgish · 8 minutes</p>
+          <span class="suite">Open the tale’s page →</span>
+        </div>
+      </a>
+
+      <a class="conte-audio conte-lien" href="/sorciere">
+        <img loading="lazy" src="/images/tome-4.webp" alt="La Sorcière de la frontière" />
+        <div>
+          <h3>La Sorcière de la frontière</h3>
+          <p class="duree">Volume 4</p>
+          <p class="etat etat-en-ligne">The Words of the Border · 53 seconds</p>
+          <p class="etat etat-en-ligne">The whole story in French · 9 minutes</p>
+          <p class="etat etat-en-ligne">In Luxembourgish · 8 minutes</p>
+          <span class="suite">Open the tale’s page →</span>
+        </div>
+      </a>
+
+      <div class="encadre">
+        <p>
+          <strong>Already own one of the books?</strong> The recordings are free
+          for every reader, whichever edition you are holding. There is no
+          code to enter: these pages are all you need.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2023-2026 Hélène Hardy. All rights reserved.</p>
+
+    <a href="https://www.facebook.com/p/Les-Contes-de-Zoufftgen-61573926592041/" target="_blank" rel="noopener" class="facebook-icon" aria-label="Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF">
+        <path d="M22 12.073C22 6.486 17.523 2 12 2S2 6.486 2 12.073c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898v-2.89h2.54V9.845c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.772-1.63 1.562v1.875h2.773l-.443 2.89h-2.33v6.987C18.343 21.2 22 17.063 22 12.073z"/>
+      </svg>
+    </a>
+
+    <a href="https://www.youtube.com/@LesContesdeZoufftgen" target="_blank" rel="noopener" aria-label="YouTube" class="facebook-icon">
+      <img loading="lazy" alt="YouTube" width="28" height="28" src="/images/logos/youtube.png" />
+    </a>
+
+    <a href="https://www.instagram.com/lescontesdezoufftgen/" target="_blank" rel="noopener" class="facebook-icon" aria-label="Instagram">
+      <img loading="lazy" src="/images/logo_instagram_blanc.png" alt="Instagram" width="28" height="28" />
+    </a>
+  </footer>
+</body>
+</html>

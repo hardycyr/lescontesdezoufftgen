@@ -209,6 +209,7 @@ Object.entries(QR_IMPRIMES).forEach(([url, fichier]) => {
 // difference avec la table ci-dessus, et c'est pour cela qu'elles en sortent.
 const RACCOURCIS = {
   "/audios": "audios.html",
+  "/listen": "listen.html", // la meme page, en anglais
 };
 Object.entries(RACCOURCIS).forEach(([url, fichier]) => {
   app.get(url, (req, res) => {
