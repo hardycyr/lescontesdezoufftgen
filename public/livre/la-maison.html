@@ -197,9 +197,24 @@
     .livre-prix { margin: 0; font-size: 1.1rem; }
     .livre-prix-suite { margin: 0.35rem 0 0; font-size: 0.92rem; opacity: 0.78; }
     .livre-achat .btn-more { margin-top: 0.9rem; }
-    .credits-audio { font-size: 0.86rem; color: #6b6b6b;
-      line-height: 1.6; margin-top: 1.1rem; }
-    .credits-audio strong { font-weight: 600; color: #4a4a4a; }
+    /* Les credits : quatre roles, quatre noms. Deux colonnes alignees
+       sur le fil, le role a droite contre le nom a gauche. */
+    .credits-audio {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.32rem 0.9rem;
+      margin: 1.3rem 0 0;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: #6b6b6b;
+    }
+    .credits-audio dt { text-align: right; }
+    .credits-audio dd { margin: 0; font-weight: 600; color: #4a4a4a; }
+
+    @media (max-width: 560px) {
+      .credits-audio { grid-template-columns: 1fr; gap: 0; }
+      .credits-audio dt { text-align: left; margin-top: 0.6rem; }
+    }
   </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YF42H2CYXX"></script>
@@ -285,13 +300,12 @@
           Cinquante-trois secondes : de quoi s’entraîner à les prononcer avant
           de jouer au memory, qui est à imprimer plus bas.
         </p>
-      <p class="credits-audio">
-        Traduction luxembourgeoise : <strong>Lara Schroeder</strong>.
-        Voix française : Hélène Hardy. Voix luxembourgeoise :
-        <strong>Pascale Neyer-Bonenberger</strong>.
-        Enregistrement, prise de son et mixage :
-        <strong>Ciné Vidéo Flash</strong>, à Roeser.
-      </p>
+      <dl class="credits-audio">
+        <dt>Traduction luxembourgeoise</dt><dd>Lara Schroeder</dd>
+        <dt>Voix française</dt><dd>Hélène Hardy</dd>
+        <dt>Voix luxembourgeoise</dt><dd>Pascale Neyer-Bonenberger</dd>
+        <dt>Enregistrement, prise de son et mixage</dt><dd>Ciné Vidéo Flash, à Roeser</dd>
+      </dl>
       </div>
 
       <h2>Prolonger l’histoire</h2>
