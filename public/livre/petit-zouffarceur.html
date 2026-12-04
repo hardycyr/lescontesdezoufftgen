@@ -185,6 +185,20 @@
     .piste-mots .drapeaux { display: inline-flex; gap: 3px; flex: 0 0 auto; }
     .piste-mots audio { height: 34px; }
 
+    /* L'avis de page a tourner. Il se lit AVANT d'appuyer sur lecture :
+       il est donc place au-dessus des lecteurs, pas sous eux. */
+    .tourne-page {
+      margin: 0 0 1.1rem;
+      padding: 0.7rem 0.95rem;
+      border-left: 3px solid #C9A35A;
+      background: rgba(201, 163, 90, 0.09);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #4a4a4a;
+    }
+    .piste + .tourne-page { margin-top: 1.4rem; }
+    .tourne-page strong { font-weight: 600; color: #3a3a3a; }
+
     .mots-note {
       margin: 0.8rem 0 0;
       font-size: 0.86rem;
@@ -267,6 +281,11 @@
       </div>
 
       <div class="ecoute">
+        <p class="tourne-page">
+          <strong>Prenez votre livre et ouvrez-le.</strong> Quand vous entendez le
+          bruit d’une page, tournez la vôtre&nbsp;: les
+          images avancent alors au rythme de l’histoire.
+        </p>
         <div class="piste">
           <img class="drapeau" src="https://flagcdn.com/20x15/fr.png"
                srcset="https://flagcdn.com/40x30/fr.png 2x" width="20" height="15" alt="" />
@@ -275,6 +294,11 @@
                  oncontextmenu="return false"
                  src="/ecoute/conte/zouffarceur"></audio>
         </div>
+        <p class="tourne-page" lang="lb">
+          <strong>Huelt Äert Buch a maacht et op.</strong> Wann Dir d’Geräisch vun
+          enger Säit héiert, dréint Är Säit ëm: d’Biller
+          ginn dann am Rhythmus vun der Geschicht weider.
+        </p>
         <div class="piste">
           <img class="drapeau" src="https://flagcdn.com/20x15/lu.png"
                srcset="https://flagcdn.com/40x30/lu.png 2x" width="20" height="15" alt="" />
