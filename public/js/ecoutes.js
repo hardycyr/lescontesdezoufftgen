@@ -16,9 +16,18 @@
 // disent si le conte est vraiment ecoute. C'est la seule mesure qui
 // reponde a la question posee.
 //
-// Le conte n'a pas besoin d'etre dans le nom : chaque conte a sa propre
-// page, et le rapport << Pages et ecrans >> separe donc deja les
-// quatre titres.
+// POURQUOI DEUX EVENEMENTS A CHAQUE PALIER, un general et un detaille.
+// Le general (ecoute_fr_fin) donne le total des quatre contes d'un
+// coup d'oeil, et prolonge la serie commencee le 29 novembre. Le
+// detaille (ecoute_sorciere_fr_fin) dit LEQUEL a ete ecoute. Trie par
+// nombre, le rapport montre donc les totaux en haut et le detail juste
+// dessous : on lit les deux sans rien regler.
+//
+// Le conte etait d'abord absent du nom, au motif que chaque conte a sa
+// propre page et que << Pages et ecrans >> les separe deja. C'est vrai,
+// mais ce rapport compte des VUES DE PAGE, pas des ecoutes : il ne dit
+// pas combien de visiteurs ont vraiment appuye sur lecture, ni dans
+// quelle langue. D'ou le nom detaille, ajoute le 5 decembre 2026.
 
 (function () {
   "use strict";
@@ -45,11 +54,13 @@
     function une_fois(palier) {
       if (faits[palier]) return;
       faits[palier] = true;
-      envoyer("ecoute_" + langue + "_" + palier, {
+      var details = {
         conte: conte,
         langue: langue,
         page: location.pathname
-      });
+      };
+      envoyer("ecoute_" + langue + "_" + palier, details);
+      envoyer("ecoute_" + conte + "_" + langue + "_" + palier, details);
     }
 
     lecteur.addEventListener("play", function () { une_fois("debut"); });
