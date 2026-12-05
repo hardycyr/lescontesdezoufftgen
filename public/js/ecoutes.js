@@ -27,16 +27,26 @@
 // pas combien de visiteurs ont vraiment appuye sur lecture, ni dans
 // quelle langue. D'ou le nom detaille, ajoute le 5 decembre 2026.
 //
-// POURQUOI DEUX PREFIXES DIFFERENTS, ecoute_ et titre_. C'est ce qui
-// rend les rapports lisibles. Les deux familles comptent les MEMES
-// ecoutes : un filtre qui attrape les deux additionne chaque ecoute
-// deux fois, et la ligne Total ne veut plus rien dire. Avec deux
-// prefixes, un seul filtre << contient >> isole la famille voulue.
+// POURQUOI LE PALIER EST EN TETE DU NOM DETAILLE, avant le conte :
+// titre_fin_sorciere_lu, et non titre_sorciere_lu_fin.
 //
-// ET LE TOTAL N'A DE SENS QUE SUR UN SEUL PALIER, puisqu'une ecoute
-// complete declenche les quatre. Le filtre a donner dans Analytics
-// combine donc les deux : << contient titre_ >> ET << contient _fin >>
-// pour les ecoutes terminees conte par conte.
+// C'est une contrainte de Google Analytics, pas un gout. Pour que la
+// ligne Total veuille dire quelque chose, un rapport ne doit contenir
+// QU'UN SEUL palier -- une ecoute complete declenche les quatre, donc
+// les melanger revient a compter la meme ecoute quatre fois. Et il ne
+// doit contenir QU'UNE SEULE famille, generale ou detaillee, sans quoi
+// chaque ecoute est comptee deux fois de plus.
+//
+// Or un filtre de rapport Analytics N'ACCEPTE PAS DEUX CONDITIONS SUR
+// LA MEME DIMENSION : une fois << Event name >> utilise, il disparait
+// de la liste. Impossible donc de demander << contient titre_ >> ET
+// << contient _fin >>. Il faut qu'UN SEUL test suffise.
+//
+// D'ou ce nom : << commence par titre_fin_ >> isole d'un coup les
+// douze lignes voulues -- quatre contes x trois pistes -- et leur
+// total est enfin un vrai nombre d'ecoutes terminees. Remplacer fin
+// par debut donne les ecoutes lancees, et l'ecart entre les deux dit
+// si les contes sont ecoutes ou seulement ouverts.
 
 (function () {
   "use strict";
@@ -69,7 +79,7 @@
         page: location.pathname
       };
       envoyer("ecoute_" + langue + "_" + palier, details);
-      envoyer("titre_" + conte + "_" + langue + "_" + palier, details);
+      envoyer("titre_" + palier + "_" + conte + "_" + langue, details);
     }
 
     lecteur.addEventListener("play", function () { une_fois("debut"); });
