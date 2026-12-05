@@ -19,15 +19,24 @@
 // POURQUOI DEUX EVENEMENTS A CHAQUE PALIER, un general et un detaille.
 // Le general (ecoute_fr_fin) donne le total des quatre contes d'un
 // coup d'oeil, et prolonge la serie commencee le 29 novembre. Le
-// detaille (ecoute_sorciere_fr_fin) dit LEQUEL a ete ecoute. Trie par
-// nombre, le rapport montre donc les totaux en haut et le detail juste
-// dessous : on lit les deux sans rien regler.
+// detaille (titre_sorciere_fr_fin) dit LEQUEL a ete ecoute.
 //
 // Le conte etait d'abord absent du nom, au motif que chaque conte a sa
 // propre page et que << Pages et ecrans >> les separe deja. C'est vrai,
 // mais ce rapport compte des VUES DE PAGE, pas des ecoutes : il ne dit
 // pas combien de visiteurs ont vraiment appuye sur lecture, ni dans
 // quelle langue. D'ou le nom detaille, ajoute le 5 decembre 2026.
+//
+// POURQUOI DEUX PREFIXES DIFFERENTS, ecoute_ et titre_. C'est ce qui
+// rend les rapports lisibles. Les deux familles comptent les MEMES
+// ecoutes : un filtre qui attrape les deux additionne chaque ecoute
+// deux fois, et la ligne Total ne veut plus rien dire. Avec deux
+// prefixes, un seul filtre << contient >> isole la famille voulue.
+//
+// ET LE TOTAL N'A DE SENS QUE SUR UN SEUL PALIER, puisqu'une ecoute
+// complete declenche les quatre. Le filtre a donner dans Analytics
+// combine donc les deux : << contient titre_ >> ET << contient _fin >>
+// pour les ecoutes terminees conte par conte.
 
 (function () {
   "use strict";
@@ -60,7 +69,7 @@
         page: location.pathname
       };
       envoyer("ecoute_" + langue + "_" + palier, details);
-      envoyer("ecoute_" + conte + "_" + langue + "_" + palier, details);
+      envoyer("titre_" + conte + "_" + langue + "_" + palier, details);
     }
 
     lecteur.addEventListener("play", function () { une_fois("debut"); });
