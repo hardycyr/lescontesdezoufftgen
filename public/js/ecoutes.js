@@ -57,6 +57,29 @@
     "mots": "mots"            // les mots de la frontiere, bilingues
   };
 
+  // OU S'ARRETE LA NARRATION, en secondes, avant le generique musical.
+  //
+  // Chaque conte se termine par un morceau de musique -- 41 s pour Le
+  // Petit Zouffarceur, 76 s pour La Maison. Compter l'ecoute sur la
+  // duree du FICHIER revient donc a demander a l'auditeur de rester
+  // pendant le generique, ce que personne ne fait : La Maison exigeait
+  // 19 secondes de musique avant de compter une ecoute terminee.
+  //
+  // Ces valeurs sont MESUREES, pas estimees. Le generique est le meme
+  // enregistrement en francais et en luxembourgeois, alors que la
+  // narration differe : l'instant ou les deux versions se mettent a
+  // coincider est donc exactement la couture. Releve par correlation
+  // le 5 decembre 2026, sur les versions finales du 4 decembre.
+  //
+  // A REMESURER si un conte est remixe : les secondes ci-dessous ne
+  // valent que pour ces fichiers-la.
+  var NARRATION = {
+    "zouffarceur": { fr: 409, lu: 412 },   // 91 % du fichier
+    "maison":      { fr: 491, lu: 496 },   // 87 %
+    "sanglier":    { fr: 414, lu: 418 },   // 91 %
+    "sorciere":    { fr: 540, lu: 526 }    // 90 %
+  };
+
   function envoyer(nom, details) {
     if (typeof window.gtag === "function") window.gtag("event", nom, details);
   }
@@ -89,14 +112,24 @@
       // un fichier en cours de chargement elle vaut NaN ou Infinity.
       var d = lecteur.duration;
       if (!isFinite(d) || d <= 0) return;
-      var part = lecteur.currentTime / d;
+
+      // LES PALIERS SE COMPTENT SUR L'HISTOIRE, PAS SUR LE FICHIER.
+      // La moitie, c'est le milieu du recit, pas le milieu du montage.
+      // Faute de mesure -- les Mots de la Frontiere, qui n'ont pas de
+      // generique -- on retombe sur la duree entiere.
+      var mesure = NARRATION[conte] && NARRATION[conte][langue];
+      var recit = (mesure > 0 && mesure < d) ? mesure : d;
+
+      var part = lecteur.currentTime / recit;
       if (part >= 0.25) une_fois("quart");
       if (part >= 0.5) une_fois("moitie");
-      if (part >= 0.9) une_fois("fin");
+      // 0,98 et non 1 : l'auditeur qui coupe sur les deux dernieres
+      // secondes a bien entendu l'histoire.
+      if (part >= 0.98) une_fois("fin");
     });
 
-    // Un conte peut se terminer sans que timeupdate ait atteint 0,9 :
-    // sur un fichier court, ou si l'auditeur saute a la fin.
+    // Un conte peut se terminer sans que timeupdate ait atteint le
+    // seuil : sur un fichier court, ou si l'auditeur saute a la fin.
     lecteur.addEventListener("ended", function () { une_fois("fin"); });
   }
 
