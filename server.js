@@ -264,8 +264,20 @@ const BREVO_SENDER_NAME =
 // divergent, la commande passe quand meme (au prix de cette table) mais un
 // avertissement est ecrit dans le journal du serveur, pour que l'oubli se
 // voie.
-// Le POIDS sert au calcul des frais de port : un album pese 350 g
-// (mesure), un kit 150 g (estimation haute, a confirmer).
+// Le POIDS sert au calcul des frais de port.
+//
+//   album   350 g -- chiffre d'Helene
+//   rituel   30 g -- carte 2 g, pochon de lin 4 g, et le contenu
+//                    une douzaine de grammes : Helene confirme le
+//                    8 decembre que les tranches de bois pesent
+//                    autant que les cinq ou six noisettes, donc
+//                    les quatre rituels se valent. Arrondi vers le
+//                    haut, la marge protege la boutique.
+//
+// Les 150 g d'avant n'etaient pas une mesure : je les avais poses
+// le 18 novembre pour que le calcul tourne, et ils sont restes.
+// Ils surevaluaient le rituel d'un facteur cinq, assez pour faire
+// changer de tranche postale a tort.
 const CATALOGUE = {
   "livre-1": { nom: "Le Petit Zouffarceur", prix: 2500, poids: 350 },
   "livre-2": { nom: "La Maison du Petit Zouffarceur", prix: 2500, poids: 350 },
@@ -274,10 +286,10 @@ const CATALOGUE = {
   // Les identifiants restent kit-N : ils ne sont jamais affiches, mais
   // ils dorment dans le panier de qui en a mis un avant le changement
   // de nom. Les libelles, eux, sont ceux imprimes sur les cartes.
-  "kit-1": { nom: "Le rituel des noisettes", prix: 800, poids: 150 },
-  "kit-2": { nom: "Une maison à planter", prix: 800, poids: 150 },
-  "kit-3": { nom: "Sur les traces de Papa Sanglier", prix: 800, poids: 150 },
-  "kit-4": { nom: "Le talisman anti-vol de doudous", prix: 800, poids: 150 },
+  "kit-1": { nom: "Le rituel des noisettes", prix: 800, poids: 30 },
+  "kit-2": { nom: "Une maison à planter", prix: 800, poids: 30 },
+  "kit-3": { nom: "Sur les traces de Papa Sanglier", prix: 800, poids: 30 },
+  "kit-4": { nom: "Le talisman anti-vol de doudous", prix: 800, poids: 30 },
 
   // LES PACKS, decides le 8 decembre 2026.
   //
@@ -288,33 +300,39 @@ const CATALOGUE = {
   // UN SEUL ARTICLE, et non deux lignes de panier : une seule decision
   // pour l'acheteur, un seul prix, rien a calculer.
   //
-  // 500 g = 350 (album) + 150 (rituel). Avec les 120 g d'emballage on
-  // depasse les 500 g de la premiere tranche Colissimo, donc le port
-  // passe de 8 a 10 EUR. C'est connu et assume, pas un oubli.
+  // 380 g = 350 (album) + 30 (rituel). Avec les 120 g d'emballage le
+  // colis fait 500 g : la premiere tranche Colissimo s'arrete a 500 g
+  // INCLUS, donc le port reste a 8 EUR -- mais A UN GRAMME PRES.
+  //
+  // C'est POIDS_EMBALLAGE qui decide, et c'est le seul chiffre encore
+  // invente ici. Au-dela de 120 g, le pack bascule a 10 EUR. Le jour
+  // ou une enveloppe vide sera pesee, c'est la-bas qu'il faut aller.
   "pack-1": {
     nom: "Le Petit Zouffarceur + Le rituel des noisettes",
     prix: 3000,
-    poids: 500,
+    poids: 380,
   },
   "pack-2": {
     nom: "La Maison du Petit Zouffarceur + Une maison à planter",
     prix: 3000,
-    poids: 500,
+    poids: 380,
   },
   "pack-3": {
     nom: "Papa Sanglier et sa dent en or + Sur les traces de Papa Sanglier",
     prix: 3000,
-    poids: 500,
+    poids: 380,
   },
   "pack-4": {
     nom: "La Sorcière de la frontière + Le talisman anti-vol de doudous",
     prix: 3000,
-    poids: 500,
+    poids: 380,
   },
 };
 
-// Compte une fois par colis. C'est le chiffre le moins sur de tous :
-// a corriger ici le jour ou un colis pret a partir sera pese.
+// Compte une fois par colis, et c'est desormais LE SEUL chiffre non
+// mesure de tout le calcul du port. A 120 g, un pack fait 500 g pile
+// et passe a 8 EUR ; a 121 g il passe a 10. Peser une enveloppe vide,
+// avec son calage, et corriger ici.
 const POIDS_EMBALLAGE = 120;
 
 // ====================== STRIPE ======================

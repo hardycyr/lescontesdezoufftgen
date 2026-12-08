@@ -178,8 +178,12 @@ function mettreAJourFraisEtTotal() {
 // affiche de 8 EUR et un port facturé de 10. Un prefixe inconnu retombe
 // sur le poids le plus LOURD, pour qu'un oubli coute a la boutique et
 // jamais au client.
-const POIDS = { "livre-": 350, "kit-": 150, "pack-": 500 };
-const POIDS_INCONNU = 500;
+// Poids reels (8 decembre) : le rituel pesait 150 g dans cette table
+// sans avoir jamais ete pese. Carte 2 g, pochon 4 g, et un contenu
+// d'une douzaine de grammes -- noisettes, gland ou tranche de bois,
+// qui se valent. 30 g, arrondi vers le haut.
+const POIDS = { "livre-": 350, "kit-": 30, "pack-": 380 };
+const POIDS_INCONNU = 380;
 const POIDS_EMBALLAGE = 120;
 
 function poidsArticle(id) {
