@@ -149,8 +149,8 @@
     .book-buy-btn:hover { background: rgba(201, 163, 90, 0.12); border-color: #D4A857; }
 
     /* "Order online / Pickup / In store" trio. */
-    .btn-more { display: inline-block; padding: 0.55rem 1.2rem; border: 1px solid #C9A35A; border-radius: 4px; background: transparent; color: black; text-decoration: none; font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; transition: background 0.25s, color 0.25s, border-color 0.25s; cursor: pointer; }
-    .btn-more:hover { background: rgba(201, 163, 90, 0.12); border-color: #D4A857; }
+    .btn-more { display: inline-block; padding: 0.55rem 1.2rem; border: 1px solid #C9A35A; border-radius: 4px; background: rgba(201, 163, 90, 0.12); color: black; text-decoration: none; font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; transition: background 0.25s, color 0.25s, border-color 0.25s; cursor: pointer; }
+    .btn-more:hover { background: rgba(201, 163, 90, 0.28); border-color: #D4A857; }
     .book-page > .find-buttons { display: grid !important; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; max-width: 720px; margin: 1.5rem auto 2rem; box-sizing: border-box; }
     .find-buttons .btn-more { display: block; width: 100%; box-sizing: border-box; text-align: center; line-height: 1.4; align-self: stretch; padding-top: 0.7rem; padding-bottom: 0.7rem; }
     @media (max-width: 600px) { .book-page > .find-buttons { grid-template-columns: 1fr; max-width: 320px; } }
@@ -317,19 +317,6 @@
     @media (max-width: 600px) {
       .pack-offre .btn-more { min-width: 0; width: 320px; max-width: 100%; }
     }
-      /* Fond plein sur les boutons qui AGISSENT -- ceux qui remplissent
-       le panier, et eux seuls (btn-cart). Retrait et boutique gardent
-       le filet : ils renseignent. Texte noir et non blanc : 8,9 de
-       contraste contre 2,4, lisible au soleil sur un stand. */
-    .btn-more.btn-cart {
-      background: #C9A35A;
-      border-color: #C9A35A;
-      color: #000;
-    }
-    .btn-more.btn-cart:hover {
-      background: #BF9647;
-      border-color: #BF9647;
-    }
   </style>
 <script type="application/ld+json">
 {
@@ -419,9 +406,9 @@
         <span style="display:block; white-space:nowrap;">Pickup in Zoufftgen</span>
         <span style="display:block; white-space:nowrap;">by appointment</span>
       </a>
-      <a href="https://www.facebook.com/artisanarts57/" target="_blank" rel="noopener" class="btn-more">
+      <a href="/where-to-find-the-books.html" class="btn-more">
         <span style="display:block; white-space:nowrap;">In store</span>
-        <span style="display:block; white-space:nowrap;">at Artisan’Arts</span>
+        <span style="display:block; white-space:nowrap;">Volmerange &amp; Hayange</span>
       </a>
     </div>
     <a class="rituel-lien" href="/story-objects.html#kit-3">

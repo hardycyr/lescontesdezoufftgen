@@ -24,7 +24,9 @@ function updatePanierCompteur() {
 // ➕ Ajout depuis page accueil / boutique
 // -------------------
 function initialiserBoutonsAjouter() {
-  const boutons = document.querySelectorAll(".btn-panier");
+  // .btn-panier : classe historique. .btn-cart : celle des boutons
+  // de commande des fiches de livres. Les deux doivent repondre.
+  const boutons = document.querySelectorAll(".btn-panier, .btn-cart");
   if (!boutons.length) return;
 
   boutons.forEach(bouton => {
