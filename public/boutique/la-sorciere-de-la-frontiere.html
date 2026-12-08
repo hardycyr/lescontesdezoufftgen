@@ -625,30 +625,54 @@
     @media (max-width: 420px) {
       .other-books { grid-template-columns: 1fr; }
     }
-      /* Le bouton du pack est le dernier de la rangee. Au-dela du point de
-       bascule a 600 px la rangee a trois colonnes : ce quatrieme bouton
-       tombe seul sur une deuxieme ligne, et on le pose au milieu. */
-    @media (min-width: 601px) {
-      .book-page > .find-buttons > .btn-more:last-child { grid-column: 2; }
+        /* La vignette du rituel, remontee sous les boutons de commande.
+       Plus large et photo plus grande qu'au fond de page : c'est ici le
+       seul bloc de la zone, et c'est lui qui doit se voir. */
+    .book-page > .rituel-lien {
+      max-width: 520px;
+      margin: 0.2rem auto 2rem;
+      padding: 0.8rem;
+      gap: 1.1rem;
     }
-    .pack-explication {
-      max-width: 560px;
-      margin: -1.1rem auto 2rem;
+    .book-page > .rituel-lien img {
+      width: 116px;
+      height: 116px;
+      flex: 0 0 116px;
+    }
+    /* Sur telephone, la photo et le texte cote a cote ne laissent qu'une
+       colonne de quatre mots : on les empile. */
+    @media (max-width: 600px) {
+      .book-page > .rituel-lien {
+        flex-direction: column;
+        text-align: center;
+        max-width: 320px;
+        gap: 0.8rem;
+      }
+      .book-page > .rituel-lien img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        flex: 0 0 auto;
+      }
+    }
+    /* Variante b : le bouton du pack, sorti de la grille, reprend la
+       largeur d'une cellule de la rangee pour rester de la meme famille. */
+    .pack-offre {
       text-align: center;
-      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
-      font-size: 0.85rem;
-      line-height: 1.8;
-      color: #555;
-      letter-spacing: 0.01em;
+      margin: 0 auto 2rem;
     }
-    .pack-explication strong { font-weight: 700; color: #333; }
-    .pack-explication a {
-      color: #8A6A2F;
-      text-decoration: none;
-      border-bottom: 1px solid rgba(201, 163, 90, 0.6);
-      white-space: nowrap;
+    .pack-offre .btn-more {
+      display: inline-block;
+      min-width: 240px;
+      text-align: center;
+      line-height: 1.4;
+      padding-top: 0.7rem;
+      padding-bottom: 0.7rem;
+      box-sizing: border-box;
     }
-    .pack-explication a:hover { border-bottom-color: #C9A35A; }
+    @media (max-width: 600px) {
+      .pack-offre .btn-more { min-width: 0; width: 320px; max-width: 100%; }
+    }
   </style>
 <script type="application/ld+json">
 {
@@ -771,6 +795,16 @@
         <span style="display:block; white-space:nowrap;">En boutique</span>
         <span style="display:block; white-space:nowrap;">chez Artisan’Arts</span>
       </a>
+    </div>
+    <a class="rituel-lien" href="/objetsnarratifs.html#kit-4">
+      <img loading="lazy" src="/images/kits/kit-4.jpg"
+           width="900" height="900" alt="Le rituel du Talisman anti-vol de doudous : la carte, le pochon et la rondelle peinte d’un balai" />
+      <span>
+        <span class="rituel-lien-nom">Le talisman anti-vol de doudous</span>
+        <span class="rituel-lien-sous">Une tranche de bois peinte à la main, un balai sur une face &middot; 8&nbsp;&euro; seul</span>
+      </span>
+    </a>
+    <div class="pack-offre">
       <a
         href="#"
         class="btn-more btn-cart"
@@ -782,10 +816,6 @@
         <span style="display:block; white-space:nowrap;">30 &euro; en ligne</span>
       </a>
     </div>
-    <p class="pack-explication">
-      <strong>Le rituel</strong>, c’est <em>Le talisman anti-vol de doudous</em> : une tranche de bois peinte à la main, un balai sur une face.
-      <a href="/objetsnarratifs.html#kit-4">Le voir&nbsp;&rarr;</a>
-    </p>
 
     <div class="book-content">
       <section>
@@ -835,16 +865,7 @@
           <li>« Histoire de la Borne des Quatre Seigneurs » : une colonne romaine dédiée à Jupiter, un document de 1575, et la pierre qu’on peut aller voir</li>
           <li><em>Imagine &amp; Dessine</em>, et une citrouille à dessiner pas à pas</li>
           <li>couverture rigide, dorure 3D, format carré 21 × 21 cm, 32 pages sur papier offset 150 g, épais et mat</li>
-        </ul>
-        <a class="rituel-lien" href="/objetsnarratifs.html#kit-4">
-          <img loading="lazy" src="/images/kits/kit-4.jpg"
-               width="900" height="900" alt="Le rituel du Talisman anti-vol de doudous : la carte, le pochon et la rondelle peinte d’un balai" />
-          <span>
-            <span class="rituel-lien-nom">Le talisman anti-vol de doudous</span>
-            <span class="rituel-lien-sous">Pour prolonger la lecture &middot; 8 &euro; &middot; 30 &euro; avec l’album</span>
-          </span>
-        </a>
-      </section>
+        </ul>      </section>
     </div>
     <div class="book-content">
       <section>
