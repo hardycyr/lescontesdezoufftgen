@@ -626,6 +626,33 @@
     @media (max-width: 420px) {
       .other-books { grid-template-columns: 1fr; }
     }
+      /* Le bouton du pack est le dernier de la rangee. Au-dela du point de
+       bascule a 600 px la rangee a trois colonnes : ce quatrieme bouton
+       tombe seul sur une deuxieme ligne, et on le pose au milieu. */
+    @media (min-width: 601px) {
+      .book-page > .find-buttons > .btn-more:last-child { grid-column: 2; }
+    }
+    .pack-explication {
+      max-width: 560px;
+      margin: -1.1rem auto 2rem;
+      text-align: center;
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      font-size: 0.85rem;
+      line-height: 1.8;
+      color: #555;
+      letter-spacing: 0.01em;
+    }
+    .pack-explication strong { font-weight: 700; color: #333; }
+    .pack-explication a {
+      color: #8A6A2F;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(201, 163, 90, 0.6);
+      white-space: nowrap;
+    }
+    .pack-explication a:hover { border-bottom-color: #C9A35A; }
+    /* La cible du lien ci-dessus : sans cette marge, le bandeau du haut
+       recouvre la vignette quand on y arrive. */
+    .rituel-lien { scroll-margin-top: 90px; }
   </style>
 
   <!-- Google tag (gtag.js) -->
@@ -734,16 +761,6 @@
         <span style="display:block; white-space:nowrap;">Commander</span>
         <span style="display:block; white-space:nowrap;">en ligne</span>
       </a>
-      <a
-        href="#"
-        class="btn-more btn-cart"
-        data-id="pack-2"
-        data-nom="La Maison du Petit Zouffarceur + Une maison à planter"
-        data-prix="3000"
-      >
-        <span style="display:block; white-space:nowrap;">L’album + son rituel</span>
-        <span style="display:block; white-space:nowrap;">30 &euro; en ligne</span>
-      </a>
       <a href="/contact.html" class="btn-more">
         <span style="display:block; white-space:nowrap;">Retrait à Zoufftgen</span>
         <span style="display:block; white-space:nowrap;">sur rendez-vous</span>
@@ -757,7 +774,21 @@
         <span style="display:block; white-space:nowrap;">En boutique</span>
         <span style="display:block; white-space:nowrap;">chez Artisan’Arts</span>
       </a>
+      <a
+        href="#"
+        class="btn-more btn-cart"
+        data-id="pack-2"
+        data-nom="La Maison du Petit Zouffarceur + Une maison à planter"
+        data-prix="3000"
+      >
+        <span style="display:block; white-space:nowrap;">L’album + son rituel</span>
+        <span style="display:block; white-space:nowrap;">30 &euro; en ligne</span>
+      </a>
     </div>
+    <p class="pack-explication">
+      <strong>Le rituel</strong>, c’est <em>Une maison à planter</em> : une carte illustrée et un vrai gland, à planter.
+      <a href="#rituel">Le voir&nbsp;&darr;</a>
+    </p>
 
     <div class="book-content">
       <section>
@@ -804,7 +835,7 @@
           <li>une recette à faire en famille : la pâte à tartiner aux noisettes</li>
           <li>couverture rigide, dorure 3D, format carré 21 × 21 cm, 32 pages sur papier offset 150 g, épais et mat</li>
         </ul>
-        <a class="rituel-lien" href="/objetsnarratifs.html#kit-2">
+        <a id="rituel" class="rituel-lien" href="/objetsnarratifs.html#kit-2">
           <img loading="lazy" src="/images/kits/kit-2.jpg"
                width="900" height="900" alt="Le rituel Une maison à planter : la carte illustrée, le pochon de lin et trois glands" />
           <span>

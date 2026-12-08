@@ -269,6 +269,33 @@
     @media (max-width: 420px) {
       .other-books { grid-template-columns: 1fr; }
     }
+      /* Le bouton du pack est le dernier de la rangee. Au-dela du point de
+       bascule a 600 px la rangee a trois colonnes : ce quatrieme bouton
+       tombe seul sur une deuxieme ligne, et on le pose au milieu. */
+    @media (min-width: 601px) {
+      .book-page > .find-buttons > .btn-more:last-child { grid-column: 2; }
+    }
+    .pack-explication {
+      max-width: 560px;
+      margin: -1.1rem auto 2rem;
+      text-align: center;
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      font-size: 0.85rem;
+      line-height: 1.8;
+      color: #555;
+      letter-spacing: 0.01em;
+    }
+    .pack-explication strong { font-weight: 700; color: #333; }
+    .pack-explication a {
+      color: #8A6A2F;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(201, 163, 90, 0.6);
+      white-space: nowrap;
+    }
+    .pack-explication a:hover { border-bottom-color: #C9A35A; }
+    /* La cible du lien ci-dessus : sans cette marge, le bandeau du haut
+       recouvre la vignette quand on y arrive. */
+    .rituel-lien { scroll-margin-top: 90px; }
   </style>
 <script type="application/ld+json">
 {
@@ -354,6 +381,14 @@
         <span style="display:block; white-space:nowrap;">Order</span>
         <span style="display:block; white-space:nowrap;">online</span>
       </a>
+      <a href="/contact-en.html" class="btn-more">
+        <span style="display:block; white-space:nowrap;">Pickup in Zoufftgen</span>
+        <span style="display:block; white-space:nowrap;">by appointment</span>
+      </a>
+      <a href="https://www.facebook.com/artisanarts57/" target="_blank" rel="noopener" class="btn-more">
+        <span style="display:block; white-space:nowrap;">In store</span>
+        <span style="display:block; white-space:nowrap;">at Artisan’Arts</span>
+      </a>
       <a
         href="#"
         class="btn-more btn-cart"
@@ -364,15 +399,11 @@
         <span style="display:block; white-space:nowrap;">Album + ritual</span>
         <span style="display:block; white-space:nowrap;">&euro; 30 online</span>
       </a>
-      <a href="/contact-en.html" class="btn-more">
-        <span style="display:block; white-space:nowrap;">Pickup in Zoufftgen</span>
-        <span style="display:block; white-space:nowrap;">by appointment</span>
-      </a>
-      <a href="https://www.facebook.com/artisanarts57/" target="_blank" rel="noopener" class="btn-more">
-        <span style="display:block; white-space:nowrap;">In store</span>
-        <span style="display:block; white-space:nowrap;">at Artisan’Arts</span>
-      </a>
     </div>
+    <p class="pack-explication">
+      <strong>The ritual</strong> is <em>Sur les traces de Papa Sanglier</em> — an illustrated card showing the boar’s footprint, and a hand-painted wooden disc.
+      <a href="#rituel">See it&nbsp;&darr;</a>
+    </p>
 
     <div class="book-content">
       <section>
@@ -409,7 +440,7 @@
           <li><em>Imagine &amp; Dessine</em>, and a mushroom to draw step by step</li>
           <li>hardcover, 3D gilding, square format 21 × 21 cm, 32 pages on 150 gsm uncoated offset paper, thick and matte</li>
         </ul>
-        <a class="rituel-lien" href="/story-objects.html#kit-3">
+        <a id="rituel" class="rituel-lien" href="/story-objects.html#kit-3">
           <img loading="lazy" src="/images/kits/kit-3.jpg"
                width="900" height="900" alt="Le rituel Sur les traces de Papa Sanglier : la carte, le pochon et la rondelle de bois peinte" />
           <span>
