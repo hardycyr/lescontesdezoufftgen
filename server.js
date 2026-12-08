@@ -304,9 +304,10 @@ const CATALOGUE = {
   // colis fait 500 g : la premiere tranche Colissimo s'arrete a 500 g
   // INCLUS, donc le port reste a 8 EUR -- mais A UN GRAMME PRES.
   //
-  // C'est POIDS_EMBALLAGE qui decide, et c'est le seul chiffre encore
-  // invente ici. Au-dela de 120 g, le pack bascule a 10 EUR. Le jour
-  // ou une enveloppe vide sera pesee, c'est la-bas qu'il faut aller.
+  // C'est POIDS_EMBALLAGE qui decide. Helene tranche le 8 decembre :
+  // on part du principe que le colis reste sous les 500 g, et on ne
+  // pese pas. Les chiffres ci-dessus donnent exactement 500 g, donc
+  // 8 EUR -- la decision est deja tenue, rien a corriger.
   "pack-1": {
     nom: "Le Petit Zouffarceur + Le rituel des noisettes",
     prix: 3000,
@@ -329,10 +330,14 @@ const CATALOGUE = {
   },
 };
 
-// Compte une fois par colis, et c'est desormais LE SEUL chiffre non
-// mesure de tout le calcul du port. A 120 g, un pack fait 500 g pile
-// et passe a 8 EUR ; a 121 g il passe a 10. Peser une enveloppe vide,
-// avec son calage, et corriger ici.
+// Compte une fois par colis, et c'est le seul chiffre non mesure de
+// tout le calcul du port. Helene a choisi de ne pas peser et de
+// partir du principe que le colis reste sous les 500 g : a 120 g un
+// pack fait 500 g pile, donc 8 EUR, et c'est bien ce qu'elle veut.
+//
+// A ne rouvrir que si La Poste refacture un colis : ce serait le
+// signe que l'emballage pese plus de 120 g, et c'est ici qu'on
+// corrigerait.
 const POIDS_EMBALLAGE = 120;
 
 // ====================== STRIPE ======================
