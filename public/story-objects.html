@@ -266,6 +266,29 @@
       /* On arrive ici par un lien depuis une fiche de livre : sans
        cette marge, le bandeau du haut recouvre la fiche. */
     .rituel-fiche { scroll-margin-top: 90px; }
+      /* Le filet dore du reste du site. Sans cette regle, styles.css
+       donne a .btn-more un fond vert plein : c'est son reglage par
+       defaut, que toutes les autres pages ecrasent deja. */
+    .btn-more {
+      display: inline-block;
+      padding: 0.55rem 1.2rem;
+      border: 1px solid #C9A35A;
+      border-radius: 4px;
+      background: transparent;
+      color: black;
+      text-decoration: none;
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: background 0.25s, color 0.25s, border-color 0.25s;
+      cursor: pointer;
+    }
+    .btn-more:hover {
+      background: rgba(201, 163, 90, 0.12);
+      border-color: #D4A857;
+    }
   </style>
 <script type="application/ld+json">
 {
