@@ -274,10 +274,43 @@ const CATALOGUE = {
   // Les identifiants restent kit-N : ils ne sont jamais affiches, mais
   // ils dorment dans le panier de qui en a mis un avant le changement
   // de nom. Les libelles, eux, sont ceux imprimes sur les cartes.
-  "kit-1": { nom: "Le rituel des noisettes", prix: 1000, poids: 150 },
-  "kit-2": { nom: "Une maison à planter", prix: 1000, poids: 150 },
-  "kit-3": { nom: "Sur les traces de Papa Sanglier", prix: 1000, poids: 150 },
-  "kit-4": { nom: "Le talisman anti-vol de doudous", prix: 1000, poids: 150 },
+  "kit-1": { nom: "Le rituel des noisettes", prix: 800, poids: 150 },
+  "kit-2": { nom: "Une maison à planter", prix: 800, poids: 150 },
+  "kit-3": { nom: "Sur les traces de Papa Sanglier", prix: 800, poids: 150 },
+  "kit-4": { nom: "Le talisman anti-vol de doudous", prix: 800, poids: 150 },
+
+  // LES PACKS, decides le 8 decembre 2026.
+  //
+  // Un rituel seul ne se vend pas : on ne comprend ce que c'est qu'en
+  // tenant l'album. Il est donc propose la ou il a un sens, sur la fiche
+  // de son conte, pour 5 EUR de plus que l'album seul.
+  //
+  // UN SEUL ARTICLE, et non deux lignes de panier : une seule decision
+  // pour l'acheteur, un seul prix, rien a calculer.
+  //
+  // 500 g = 350 (album) + 150 (rituel). Avec les 120 g d'emballage on
+  // depasse les 500 g de la premiere tranche Colissimo, donc le port
+  // passe de 8 a 10 EUR. C'est connu et assume, pas un oubli.
+  "pack-1": {
+    nom: "Le Petit Zouffarceur + Le rituel des noisettes",
+    prix: 3000,
+    poids: 500,
+  },
+  "pack-2": {
+    nom: "La Maison du Petit Zouffarceur + Une maison à planter",
+    prix: 3000,
+    poids: 500,
+  },
+  "pack-3": {
+    nom: "Papa Sanglier et sa dent en or + Sur les traces de Papa Sanglier",
+    prix: 3000,
+    poids: 500,
+  },
+  "pack-4": {
+    nom: "La Sorcière de la frontière + Le talisman anti-vol de doudous",
+    prix: 3000,
+    poids: 500,
+  },
 };
 
 // Compte une fois par colis. C'est le chiffre le moins sur de tous :

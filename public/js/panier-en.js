@@ -127,15 +127,28 @@ function mettreAJourFraisEtTotal() {
 
 // Doit rester identique aux tables de server.js, qui fait foi :
 // ici on ne fait qu’AFFICHER le montant, le serveur le facture.
-// Le port depend du POIDS : un album pese 350 g, un kit 150 g.
-const POIDS = { livre: 350, kit: 150 };
+//
+// Le port depend du POIDS : un album 350 g, un rituel 150 g, et un pack
+// (album + rituel) 500 g.
+//
+// UNE TABLE PAR PREFIXE, et non plus un test « kit ou livre ». L'ancienne
+// forme rangeait tout ce qui n'etait pas un kit parmi les albums : le
+// pack aurait ete compte 350 g ici et 500 g sur le serveur, donc un port
+// affiche de 8 EUR et un port facturé de 10. Un prefixe inconnu retombe
+// sur le poids le plus LOURD, pour qu'un oubli coute a la boutique et
+// jamais au client.
+const POIDS = { "livre-": 350, "kit-": 150, "pack-": 500 };
+const POIDS_INCONNU = 500;
 const POIDS_EMBALLAGE = 120;
+
+function poidsArticle(id) {
+  const prefixe = Object.keys(POIDS).find((p) => String(id).startsWith(p));
+  return prefixe ? POIDS[prefixe] : POIDS_INCONNU;
+}
 
 function poidsDuPanier(panier) {
   return panier.reduce(
-    (g, item) =>
-      g + (String(item.id).startsWith("kit-") ? POIDS.kit : POIDS.livre) *
-        item.quantity,
+    (g, item) => g + poidsArticle(item.id) * item.quantity,
     POIDS_EMBALLAGE
   );
 }
