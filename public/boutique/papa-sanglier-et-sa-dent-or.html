@@ -672,6 +672,19 @@
     @media (max-width: 600px) {
       .pack-offre .btn-more { min-width: 0; width: 320px; max-width: 100%; }
     }
+      /* Fond plein sur les boutons qui AGISSENT -- ceux qui remplissent
+       le panier, et eux seuls (btn-cart). Retrait et boutique gardent
+       le filet : ils renseignent. Texte noir et non blanc : 8,9 de
+       contraste contre 2,4, lisible au soleil sur un stand. */
+    .btn-more.btn-cart {
+      background: #C9A35A;
+      border-color: #C9A35A;
+      color: #000;
+    }
+    .btn-more.btn-cart:hover {
+      background: #BF9647;
+      border-color: #BF9647;
+    }
   </style>
 <script type="application/ld+json">
 {
