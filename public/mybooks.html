@@ -268,15 +268,50 @@
 
     /* "Order / Pickup / In store" row of buttons (same as collection.html FR). */
     .find-buttons {
-      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem;
-      max-width: 720px; margin: 1.5rem auto 2rem;
+      /* trois colonnes strictement egales. minmax(0, 1fr) et non 1fr :
+         sans lui, la colonne de << Volmerange & Hayange >> s'elargit a
+         son contenu et les trois largeurs partent en 240/240/261. */
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 820px;
+      margin: 1.5rem auto 2rem;
     }
     .find-buttons .btn-more {
-      display: block; width: 100%; box-sizing: border-box;
-      text-align: center; line-height: 1.4; padding-top: 0.7rem; padding-bottom: 0.7rem;
+      /* colonne centree : le texte reste au milieu du cadre meme si un
+         libelle prend une ligne de plus que ses voisins. */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-sizing: border-box;
+      text-align: center;
+      line-height: 1.4;
+      /* margin et non margin-top : styles.css declare .btn-more une
+         seconde fois avec 0.5rem sur les quatre cotes, soit 16px perdus
+         par bouton -- de quoi faire deborder le plus long libelle. Ici
+         c'est le gap de la grille qui espace. */
+      margin: 0;
+      /* 0.9rem : << Volmerange & Hayange >> fait 221px, la colonne 262,7
+         -- il reste 11px de reserve. */
+      padding-left: 0.9rem;
+      padding-right: 0.9rem;
+      padding-top: 0.7rem;
+      padding-bottom: 0.7rem;
     }
-    @media (max-width: 600px) {
-      .find-buttons { grid-template-columns: 1fr; max-width: 320px; }
+    /* Trois colonnes demandent 788px de rangee, deux en demandent 520 ;
+       la rangee vaut la largeur de l'ecran moins 70 (marges et
+       rembourrage de la page). D'ou 900 et 620, mesures et non devines.
+       En dessous, on descend d'un cran plutot que de laisser le texte
+       deborder de son cadre. */
+    @media (max-width: 900px) {
+      .find-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px; }
+    }
+    @media (max-width: 620px) {
+      .find-buttons { grid-template-columns: 1fr; max-width: 340px; }
+      /* sur un ecran de 320px la colonne ne fait que 250 : il faut lui
+         reprendre ses marges interieures pour que le plus long libelle
+         tienne encore d'un seul tenant. */
+      .find-buttons .btn-more { padding-left: 0.5rem; padding-right: 0.5rem; }
     }
 
     .collection-text a:not(.btn-more) {
