@@ -50,7 +50,7 @@ avant tout push.
 ## Lots
 
 ### Lot A — Accueil, Le projet, À propos
-**Fait, vérifié en local, non publié.**
+**Fait, vérifié, publié le 12 décembre 2026.**
 
 - `index.html` — accroche, deux paragraphes d'introduction, signature, lien
   secondaire vers les écoutes, bandeau des quatre axes. Métadonnées (description,
@@ -110,7 +110,7 @@ zéro à chaque fermeture. 1280 × 900 et 375 × 812, sans débordement.
 **À faire** : la même chose sur `index-en.html`, qui garde l'ancien lien.
 
 ## Lots B, C et D — tout le reste du cahier
-**Fait le 12 décembre 2026, vérifié en local, non publié.**
+**Fait et publié le 12 décembre 2026.**
 
 Hélène a demandé d'enchaîner sans validation intermédiaire, pour aller plus
 vite avant le jury. Les photos ne sont pas touchées : elles arrivent ensuite.
@@ -233,6 +233,16 @@ part avec la prochaine fournée.
   familles » ; elle le sait et verra plus tard. **Ne pas y revenir** tant
   qu'elle ne le demande pas : la mise en page compense déjà par les phrases
   d'envoi et les séparateurs.
+
+## Publié le 12 décembre 2026
+
+Toute la refonte éditoriale est en ligne. Vérifié sur le site public après
+déploiement : les sept pages répondent, le dossier de presse se télécharge,
+la fenêtre d'écoute de l'accueil s'ouvre et joue l'extrait (39,6 s lues),
+le nom de la journaliste n'apparaît plus nulle part.
+
+**Prochaine étape : les photos.** Les emplacements sont prêts, c'est un
+remplacement de fichier et non une remise en page.
 
 ## En attente de ta décision
 
