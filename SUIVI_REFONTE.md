@@ -211,9 +211,11 @@ pages. Les quatre boutons panier des rituels répondent toujours.
 Tant qu'une photo manque, la mise en page se passe d'elle : **aucun cadre vide,
 aucun visuel provisoire**.
 
-**À sortir dès que possible** : `images/La-collection/univers.webp` porte un
-panneau où on lit « Sulfigen ». C'est exactement l'IA visible dont tu ne veux
-plus, et elle est en pleine page de la collection.
+**Tranché le 12 décembre : on la laisse.** `images/La-collection/univers.webp`
+porte un panneau où on lit « Sulfigen » — de l'IA visible, en pleine page de
+la collection. Signalé à Hélène, qui préfère attendre la nouvelle série de
+photos plutôt que de laisser un trou. **Ne pas le lui resignaler** ; elle
+part avec la prochaine fournée.
 
 ---
 
@@ -226,14 +228,19 @@ plus, et elle est en pleine page de la collection.
 - **Espace presse au pied de page**, pas au menu.
 - **Aucun tarif sur le site**, seulement dans la plaquette PDF.
 - **Le titre de la page Écoles & collectivités change**, pas son adresse.
+- **Le registre des nouveaux textes reste en l'état** (12 décembre). Je lui ai
+  signalé qu'ils sonnent plus « dossier de candidature » que « site pour les
+  familles » ; elle le sait et verra plus tard. **Ne pas y revenir** tant
+  qu'elle ne le demande pas : la mise en page compense déjà par les phrases
+  d'envoi et les séparateurs.
 
 ## En attente de ta décision
 
 - **Tes prochaines dates de rencontre.** L'agenda est vide après le
   12 décembre. C'est la première chose que regarde une bibliothèque.
-- **Le Coffret du Chêne** : la page l'annonce (50 exemplaires numérotés)
-  mais sans photo, sans prix et sans bouton d'achat. Est-il en vente ? À
-  quel prix ? Je n'invente rien là-dessus.
+- **Le Coffret du Chêne** : Hélène envoie les photos (annoncé le
+  12 décembre). Il reste à dire **s'il est en vente et à quel prix** : la
+  page l'annonce à 50 exemplaires numérotés, sans bouton d'achat.
 - **Pages anglaises** : le cahier ne donne que les textes français. Les
   pages EN gardent les anciens, donc **le site est désaccordé entre les
   deux langues** — sept pages d'écart maintenant, plus trois.
