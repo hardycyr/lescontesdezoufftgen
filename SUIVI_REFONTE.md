@@ -236,8 +236,14 @@ part avec la prochaine fournée.
 
 ## En attente de ta décision
 
-- **Tes prochaines dates de rencontre.** L'agenda est vide après le
-  12 décembre. C'est la première chose que regarde une bibliothèque.
+- **Tes prochaines dates de rencontre.** Tranché le 12 décembre :
+  **Peppange reste affiché tant qu'il n'y a rien d'autre**, « ça anime ».
+  Ne pas le descendre en archive de sa propre initiative. Reste le point
+  de fond : passé quelques jours, une date écoulée sous le titre
+  « Prochaines rencontres » se lit comme un site laissé à l'abandon.
+  La note « Les prochaines dates seront annoncées ici », juste en dessous,
+  limite les dégâts. Si ça dure, lui proposer de renommer la section
+  (« Rencontres », « Où me rencontrer ») plutôt que de vider le bloc.
 - **Le Coffret du Chêne** : Hélène envoie les photos (annoncé le
   12 décembre). Il reste à dire **s'il est en vente et à quel prix** : la
   page l'annonce à 50 exemplaires numérotés, sans bouton d'achat.
