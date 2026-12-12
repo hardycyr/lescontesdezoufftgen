@@ -345,6 +345,46 @@
     }
     .parutions-liens a:hover { color: #000; }
 
+    /* Bandeau d'un passage radio : il n'y a pas de coupure de presse à
+       montrer, et le logo de la station ne nous appartient pas. Un bloc
+       dans la charte tient la place et equilibre la colonne. */
+    .parution-media {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      max-width: 620px;
+      margin: 0 auto 0.9rem;
+      padding: 0.9rem 1.2rem;
+      background: #FBF5E9;
+      border: 1px solid rgba(201, 163, 90, 0.55);
+      border-radius: 10px;
+      color: #8A6A2F;
+    }
+    .parution-media span {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.05rem;
+      line-height: 1.35;
+      color: #6B5433;
+    }
+    .parution-media strong {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #2A2016;
+    }
+
+    .presse-poids {
+      display: block;
+      font-size: 0.78rem;
+      color: #8A7B5E;
+      font-style: italic;
+    }
+    .presse-ressources a {
+      color: #6B5433;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+    .presse-ressources a:hover { color: #000; }
+
     .presse-ressources {
       margin: 0 0 1.2rem 1.2rem;
       padding-left: 1rem;
@@ -653,11 +693,24 @@
         <h2>Revue de presse et interviews</h2>
 
         <div class="parution-entry">
+          <!-- Bandeau maison, dans la charte du site. Le logo de la station
+               n'est pas utilisé : il appartient à L'essentiel, et nous ne
+               l'avons pas. Si elle le fournit un jour, il prend cette place
+               sans rien déplacer. -->
+          <div class="parution-media">
+            <svg width="30" height="27" viewBox="0 0 24 22" fill="none"
+                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                 aria-hidden="true">
+              <path d="M3 15v-3a9 9 0 0 1 18 0v3" />
+              <rect x="1.5" y="14" width="4.5" height="7" rx="2.2" fill="currentColor" stroke="none" />
+              <rect x="18" y="14" width="4.5" height="7" rx="2.2" fill="currentColor" stroke="none" />
+            </svg>
+            <span>Interview radio<br /><strong>L’essentiel Radio</strong> · Luxembourg</span>
+          </div>
           <p class="parution-extrait">
             <strong>7 décembre 2026 — L’essentiel Radio (Luxembourg).</strong>
             Interview en quatre volets consacrée à l’origine des contes, au
             patrimoine transfrontalier et à la découverte des deux langues.
-            Propos recueillis par Kim Hammer-Schmidt.
           </p>
         </div>
 
@@ -692,10 +745,20 @@
       <section>
         <h2>Ressources pour les médias</h2>
         <ul class="presse-ressources">
-          <li>Dossier de présentation artistique et littéraire</li>
-          <li>Communiqués de presse</li>
-          <li>Photographies de l’autrice, couvertures et illustrations
-            disponibles pour les médias</li>
+          <li>
+            <a href="/documents/Les-Contes-de-Zoufftgen-Dossier-de-presse.pdf" download>
+              Dossier de présentation artistique et littéraire</a>
+            <span class="presse-poids">PDF, 10 pages</span>
+          </li>
+          <li>
+            <a href="/documents/Les-Contes-de-Zoufftgen-Communique-de-presse-decembre-2026.pdf" download>
+              Communiqué de presse — décembre 2026</a>
+            <span class="presse-poids">PDF, 3 pages</span>
+          </li>
+          <li>
+            Photographies de l’autrice, couvertures et illustrations
+            <span class="presse-poids">sur demande</span>
+          </li>
         </ul>
         <p>
           Pour toute demande d’interview ou de visuels&nbsp;:
