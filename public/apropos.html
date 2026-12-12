@@ -287,6 +287,41 @@
     }
 
     /* Grande photo centree sous le titre, respirante. */
+    /* Citation detachee : elle doit s'entendre comme une voix, pas comme
+       un encadre publicitaire. D'ou le filet seul, a gauche. */
+    .about-citation {
+      margin: 2rem 0 0;
+      padding: 0 0 0 1.4rem;
+      border-left: 2px solid #C9A35A;
+    }
+    .about-citation p {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.35rem;
+      font-style: italic;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .about-citation cite {
+      display: block;
+      margin-top: 0.6rem;
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      font-size: 0.85rem;
+      font-style: normal;
+      color: #8A6A28;
+    }
+    .about-courriel {
+      margin: 0.4rem 0 0;
+      font-size: 1.05rem;
+    }
+    .about-courriel a,
+    .about-liens a {
+      color: #8A6A28;
+    }
+    .about-liens {
+      margin: 1.2rem 0 0;
+      font-size: 0.92rem;
+    }
+
     .about-portrait {
       display: block;
       width: 100%;
@@ -398,99 +433,118 @@
   </header>
 
   <main class="about-page">
-    <div class="about-header">
-      <h1 class="about-title">À propos</h1>
-      <p class="about-subtitle">Des histoires nées d’un village… et d’une voix qui les raconte</p>
-    </div>
 
-    <img loading="lazy"
-      class="about-portrait"
-      src="/images/portrait-Helene-Hardy.png"
-      alt="Hélène Hardy, autrice et illustratrice des Contes de Zoufftgen"
-    />
-
-    <div class="about-content">
-      <section>
-        <p>
-          Je m’appelle Hélène Hardy et je vis à Zoufftgen, un petit village
-          situé à la frontière entre la France et le Luxembourg.
+      <div class="about-header">
+        <h1 class="about-title">Hélène Hardy</h1>
+        <p class="about-subtitle">
+          Autrice et illustratrice · Créatrice des <em>Contes de Zoufftgen</em>
         </p>
-        <p>
-          Les <em>Contes de Zoufftgen</em> sont nés presque par hasard, au fil
-          des histoires que j’inventais chaque soir pour mon fils avant qu’il
-          ne s’endorme.
-        </p>
-        <p>
-          Très vite, ces récits se sont peuplés des paysages qui m’entourent
-          depuis toujours : les forêts, les chemins, les animaux, les vieux
-          arbres… Puis un petit personnage est apparu, suivi de beaucoup
-          d’autres. Peu à peu, un univers entier s’est construit, profondément
-          enraciné dans ce territoire que j’aime tant.
-        </p>
-        <p>
-          Aujourd’hui, chacun de mes contes invite les enfants à prolonger
-          l’histoire dans la vraie vie, en partant à la découverte des lieux
-          qui les ont inspirés.
-        </p>
-      </section>
-
-      <img loading="lazy"
-        class="about-photo"
-        src="/images/apropos-livre-ouvert.webp"
-        alt="Un album des Contes de Zoufftgen ouvert, illustration d'un soir d'hiver avec un rouge-gorge et un écureuil"
-      />
-
-      <section>
-        <p>
-          Je suis convaincue que les histoires prennent une dimension
-          particulière lorsqu’elles nous permettent de regarder autrement le
-          monde qui nous entoure. J’aime l’idée qu’un simple chemin de forêt,
-          un vieux chêne ou une maison forestière puissent désormais faire
-          partie des souvenirs d’enfance de ceux qui lisent mes albums.
-        </p>
-        <p>
-          Au fil des années, les <em>Contes de Zoufftgen</em> m’ont également
-          conduite à rencontrer de nombreux enfants lors de lectures contées en
-          écoles, bibliothèques et structures d’accueil. Ces moments d’échange
-          sont devenus une part essentielle de mon travail. Voir les histoires
-          continuer à vivre dans les yeux des enfants est sans doute la plus
-          belle récompense que puisse recevoir une autrice.
-        </p>
-        <p>
-          Je prends également beaucoup de plaisir à imaginer les illustrations,
-          les pages documentaires qui prolongent chaque album et les objets
-          narratifs qui permettent aux familles de faire entrer un peu de magie
-          dans leur quotidien.
-        </p>
-        <p>
-          J’espère que ces histoires accompagneront longtemps les enfants qui
-          les découvrent aujourd’hui et qu’un jour, devenus adultes, ils auront
-          à leur tour envie de les raconter. Parce qu’au fond, les plus belles
-          histoires sont peut-être celles qui continuent de vivre bien après que
-          le livre est refermé.
-        </p>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
       </div>
 
-      <section class="about-coda">
-        <p>
-          Si mes histoires parviennent à donner aux enfants l’envie de lever les
-          yeux vers un arbre, d’écouter les récits des anciens ou de regarder
-          leur village avec un peu plus de curiosité, alors elles auront
-          pleinement trouvé leur raison d’être.
-        </p>
-      </section>
+      <img loading="lazy"
+           class="about-portrait"
+           src="/images/portrait-Helene-Hardy.png"
+           alt="Hélène Hardy, autrice et illustratrice des Contes de Zoufftgen"
+      />
 
-      <p class="about-note">
-        Les premiers albums de la collection ont initialement paru sous le nom
-        d’Hélène Agostinis.
-      </p>
-    </div>
+      <div class="about-content">
+
+        <section>
+          <h2>Quelques mots sur moi</h2>
+          <p>
+            Je suis Hélène Hardy, autrice et illustratrice des <em>Contes de Zoufftgen</em>.
+          </p>
+          <p>
+            Je vis dans un petit village de Moselle, à la frontière entre la France et le Luxembourg, où je travaille également.
+          </p>
+          <p>
+            Depuis toujours, je suis sensible aux paysages, à la nature, aux histoires que portent les lieux et aux souvenirs qui se transmettent d’une génération à l’autre.
+          </p>
+          <p>
+            <em>Les Contes de Zoufftgen</em> sont nés des histoires que j’inventais pour mon fils lorsqu’il était petit. Ce projet, initialement familial, est devenu au fil des années un univers littéraire et artistique dans lequel se rencontrent l’enfance, le merveilleux, la mémoire et le patrimoine.
+          </p>
+          <p>
+            À travers mes créations, j’aime explorer cette frontière parfois imperceptible entre ce qui existe et ce que l’on imagine.
+          </p>
+          <p class="about-liens">
+            <a href="/projet.html">Découvrir la naissance des Contes de Zoufftgen</a>
+          </p>
+        </section>
+
+        <img loading="lazy"
+             class="about-photo"
+             src="/images/apropos-livre-ouvert.webp"
+             alt="Un album des Contes de Zoufftgen ouvert, illustration d’un soir d’hiver avec un rouge-gorge et un écureuil"
+        />
+
+        <section>
+          <h2>Créer, du premier mot au dernier détail</h2>
+          <p>
+            J’écris, j’illustre, je conçois et j’édite moi-même mes albums.
+          </p>
+          <p>
+            J’aime autant imaginer une histoire que lui donner une forme visuelle, travailler la composition d’une illustration, choisir les matières d’un livre ou façonner un objet inspiré d’un conte.
+          </p>
+          <p>
+            Cette indépendance me permet de développer un univers cohérent, dans lequel chaque détail participe à l’expérience du lecteur.
+          </p>
+          <p>
+            Mon travail se prolonge également au-delà du papier, à travers la création d’objets narratifs, de contenus sonores et d’activités qui invitent les enfants à devenir, à leur tour, créateurs d’imaginaire.
+          </p>
+          <p>
+            Ces différentes formes de création sont pour moi autant de manières de raconter une histoire.
+          </p>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <section>
+          <h2>Le plaisir de partager</h2>
+          <p>
+            Au fil des années, mon travail m’a conduite à rencontrer de nombreux enfants dans les écoles, les bibliothèques et les structures d’accueil, en France comme au Luxembourg.
+          </p>
+          <p>
+            Ces rencontres occupent aujourd’hui une place essentielle dans mon activité. Elles me permettent de partager les coulisses de mes créations, mais aussi de découvrir la manière dont les enfants s’approprient les histoires et leur donnent de nouvelles dimensions.
+          </p>
+          <p>
+            Leurs questions, leurs dessins et leurs interprétations me rappellent qu’une histoire ne cesse pas d’évoluer lorsqu’elle est publiée. Elle continue de grandir dans l’imagination de ceux qui la découvrent.
+          </p>
+          <blockquote class="about-citation">
+            <p>« J’aimerais que les enfants qui découvrent mes histoires aujourd’hui aient, un jour, envie de les raconter à leur tour. »</p>
+            <cite>Hélène Hardy</cite>
+          </blockquote>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <section>
+          <h2>Échanger, se rencontrer, imaginer de nouveaux projets</h2>
+          <p>
+            Pour toute proposition de rencontre littéraire, d’intervention, de collaboration culturelle ou artistique, ou pour toute demande de presse, vous pouvez me contacter à l’adresse suivante :
+          </p>
+          <p class="about-courriel">
+            <a href="mailto:lescontesdezoufftgen@gmail.com">lescontesdezoufftgen@gmail.com</a>
+          </p>
+          <p class="about-liens">
+            <a href="/contact.html">Me contacter</a> ·
+            <a href="/interventions.html">Écoles &amp; collectivités</a>
+          </p>
+        </section>
+
+        <p class="about-note">
+          Les premiers albums de la collection ont initialement paru sous le nom d’Hélène Agostinis.
+        </p>
+
+      </div>
+
   </main>
 
   <footer>

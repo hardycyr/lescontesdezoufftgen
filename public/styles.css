@@ -164,6 +164,28 @@ main:has(.hero-accueil),
   margin: 0 0 1.1rem 0;
 }
 
+.hero-accroche {
+  font-family: 'Libre Baskerville', 'Baskerville', serif;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #EDE0C4;
+  margin: 0 0 1.3rem 0;
+}
+/* Lien discret sous le bouton : il ne doit pas lui faire concurrence,
+   d'ou le corps reduit et l'absence de cadre. */
+.hero-lien-second {
+  margin: 0.9rem 0 0;
+  font-family: 'Libre Baskerville', 'Baskerville', serif;
+  font-size: 0.8rem;
+}
+.hero-lien-second a {
+  color: #D5C49C;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.hero-lien-second a:hover {
+  color: #E0B05A;
+}
 .hero-signature {
   font-family: 'Libre Baskerville', 'Baskerville', serif;
   font-style: italic;
@@ -212,13 +234,14 @@ main:has(.hero-accueil),
   color: #C9BC9A;
   opacity: 0.85;
   line-height: 1.6;
-  /* Force une seule ligne ; le bloc peut deborder legerement sa colonne,
-     c'est volontaire pour garder la mention sur une ligne. */
-  white-space: nowrap;
-  width: max-content;
-  max-width: 92vw;
+  /* Les quatre axes du bandeau sont bien plus longs que l'ancienne
+     mention : une seule ligne deborderait la colonne du hero. On laisse
+     donc le texte revenir a la ligne, en le bornant a la colonne. */
+  white-space: normal;
+  max-width: 100%;
   margin-left: auto;
   margin-right: auto;
+  text-wrap: balance;
 }
 
 /* Mobile : centrer au lieu de mettre a droite */
@@ -235,6 +258,9 @@ main:has(.hero-accueil),
   }
   .hero-titre-grand {
     font-size: clamp(2.4rem, 10vw, 4rem);
+  }
+  .hero-accroche {
+    font-size: 1rem;
   }
   .hero-tags {
     font-size: 0.64rem;

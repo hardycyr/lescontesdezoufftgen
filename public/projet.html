@@ -181,48 +181,6 @@
       display: block;
     }
 
-    /* Encadre dore recapitulatif en fin de page. */
-    .projet-summary {
-      max-width: 760px;
-      margin: 1rem auto 0;
-      padding: 2.4rem 2.5rem;
-      border: 1px solid #C9A35A;
-      border-radius: 8px;
-      background: rgba(201, 163, 90, 0.05);
-      text-align: center;
-    }
-    .projet-summary h2 {
-      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
-      font-size: 2.2rem;
-      font-weight: 600;
-      margin: 0 0 1.4rem;
-      color: black;
-      letter-spacing: 0.01em;
-    }
-    .projet-summary ul {
-      list-style: none;
-      margin: 0 auto 2rem;
-      padding: 0;
-      max-width: 560px;
-      text-align: left;
-    }
-    .projet-summary li {
-      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
-      font-size: 1rem;
-      line-height: 1.6;
-      margin: 0 0 0.9rem;
-      padding-left: 1.9rem;
-      position: relative;
-      color: black;
-    }
-    .projet-summary li::before {
-      content: "\2714";
-      position: absolute;
-      left: 0;
-      top: 0;
-      color: #C9A35A;
-      font-weight: 700;
-    }
     /* Bouton editorial du site (identique aux autres pages). */
     .cta-button-wrapper {
       text-align: center;
@@ -248,6 +206,17 @@
       border-color: #D4A857;
     }
 
+    /* Deux liens de parcours, discrets : le bouton reste l'action
+       principale, eux ne font qu'ouvrir une porte. */
+    .projet-liens {
+      text-align: center;
+      font-size: 0.92rem;
+      margin: 0.6rem 0 0;
+    }
+    .projet-liens a {
+      color: #8A6A28;
+    }
+
     @media (max-width: 768px) {
       .projet-page {
         margin: 1rem;
@@ -264,9 +233,6 @@
       }
       .projet-content h2 {
         font-size: 1.7rem;
-      }
-      .projet-summary {
-        padding: 1.8rem 1.4rem;
       }
     }
   </style>
@@ -335,163 +301,209 @@
   </header>
 
   <main class="projet-page">
-    <div class="projet-header">
-      <h1 class="projet-title">Le projet</h1>
-      <p class="projet-subtitle">
-        Faire grandir un imaginaire au cœur d’un territoire bien réel.
-      </p>
-    </div>
 
-    <img loading="lazy"
-      class="projet-banner"
-      src="/images/Le%20projet/Photo%20village%20drone.webp"
-      alt="Vue aérienne du village de Zoufftgen"
-    />
-
-    <div class="projet-content">
-      <section>
-        <h2>Tout a commencé avec une histoire du soir…</h2>
-        <p>
-          Les <em>Contes de Zoufftgen</em> sont nés d’un moment très simple :
-          celui des histoires racontées à mon fils avant de dormir.
+      <div class="projet-header">
+        <h1 class="projet-title">Le projet</h1>
+        <p class="projet-subtitle">
+          Faire grandir un imaginaire au cœur d’un territoire bien réel.
         </p>
-        <p>
-          Très vite, un petit personnage est apparu dans mon imagination.
-          Il vivait dans les forêts de Zoufftgen, ce village auquel je suis
-          profondément attachée. Puis sont venus les autres personnages,
-          les animaux, les légendes, les chemins, les vieux arbres…
-        </p>
-        <p>
-          Sans que je m’en rende compte, ces histoires ont commencé à faire
-          vivre le village autrement.
-        </p>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
       </div>
 
       <img loading="lazy"
-        class="projet-photo"
-        src="/images/La-collection/panoramique4contes.webp"
-        alt="Les quatre albums des Contes de Zoufftgen alignés sur un plaid"
+           class="projet-banner"
+           src="/images/Le%20projet/Photo%20village%20drone.webp"
+           alt="Vue aérienne du village de Zoufftgen"
       />
 
-      <section>
-        <h2>Une collection ancrée dans le territoire</h2>
-        <p>
-          Chaque conte s’inspire de lieux qui existent réellement.
-          Les enfants peuvent partir à la recherche de la maison forestière,
-          du vieux chêne, des chemins ou des paysages rencontrés dans les histoires.
-        </p>
-        <p>
-          Au fil des albums, les <em>Contes de Zoufftgen</em> invitent les familles
-          à porter un regard nouveau sur leur environnement et à créer des souvenirs
-          communs autour du patrimoine local.
-        </p>
-      </section>
+      <div class="projet-content">
 
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
+        <section>
+          <h2>Tout a commencé à la tombée de la nuit…</h2>
+          <p>
+            Lorsque mon fils avait deux ans, le moment du coucher était pour lui une source d’angoisse. J’ai alors cherché à transformer cette appréhension en un moment de plaisir et d’émerveillement.
+          </p>
+          <p>
+            À la tombée de la nuit, nous partions nous promener dans les chemins de Zoufftgen, à la lumière d’une lampe de poche. Nous recherchions des traces de lutins, déposions quelques noisettes ou des grains de maïs pour les animaux et laissions notre imagination peupler les lieux que nous traversions.
+          </p>
+          <p>
+            Mon fils me réclamait de nouvelles histoires, que j’inventais au gré de mon imagination. Certains personnages revenaient d’un récit à l’autre, devenant peu à peu des compagnons familiers : le Petit Zouffarceur, Papa Sanglier, la sorcière…
+          </p>
+          <p>
+            À mesure qu’il grandissait, ses questions nourrissaient les récits, les personnages s’étoffaient et leur univers prenait forme.
+          </p>
+          <p>
+            Parmi toutes ces histoires, certaines avaient sa préférence. C’est à celles-ci que j’ai souhaité donner vie sur le papier, par les mots et les illustrations.
+          </p>
+          <p>
+            Mon intention première était de lui laisser une trace de ces années d’enfance, un souvenir qu’il pourrait conserver toute sa vie et, peut-être, transmettre un jour à son tour.
+          </p>
+          <p>
+            L’aventure a pris une dimension inattendue lorsque la commune de Zoufftgen a offert ce premier album à tous les enfants du village à l’occasion de la Saint-Nicolas. Les premières demandes de lecteurs sont ensuite arrivées, m’encourageant à poursuivre cette aventure.
+          </p>
+          <p>
+            Ce qui devait être le souvenir d’un enfant est devenu un imaginaire à partager.
+          </p>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <section>
+          <h2>Faire naître le merveilleux du réel</h2>
+          <p>
+            Mon travail trouve son inspiration dans les paysages, les habitants, la nature et la mémoire des lieux qui m’entourent.
+          </p>
+          <p>
+            Une vieille ferme, un arbre disparu, une maison forestière ou une pierre chargée d’histoire peuvent devenir le point de départ d’un récit.
+          </p>
+          <p>
+            Par l’écriture et l’illustration, je cherche à faire cohabiter le patrimoine d’un territoire avec des personnages issus de l’imaginaire, sans effacer ce qui fait la singularité des lieux réels.
+          </p>
+          <p>
+            Chaque histoire se construit ainsi dans un dialogue entre observation et invention, entre mémoire et merveilleux.
+          </p>
+          <p>
+            J’assure moi-même l’écriture, l’illustration, la conception graphique et l’édition de mes albums. Cette liberté de création me permet de développer un univers cohérent, dans lequel les histoires, les images et les objets se répondent.
+          </p>
+          <p>
+            Je ne cherche pas à emmener les enfants dans un monde lointain, mais à leur faire découvrir ce que leur propre monde pourrait encore leur révéler.
+          </p>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <img loading="lazy"
+             class="projet-photo"
+             src="/images/Le%20projet/chene-reel.webp"
+             alt="Le vieux chêne du Vogelsang, à Zoufftgen"
+        />
+
+        <section>
+          <h2>Des histoires qui relient les générations</h2>
+          <p>
+            <em>Les Contes de Zoufftgen</em> sont aussi nourris de souvenirs, de rencontres et d’histoires familiales.
+          </p>
+          <p>
+            Certains éléments traversent les générations avant de trouver leur place dans mes récits. Ainsi, une véritable défense de sanglier provenant de l’élevage de mon grand-père accompagne aujourd’hui les lectures de <em>Papa Sanglier et sa dent en or</em>.
+          </p>
+          <p>
+            D’autres histoires gardent la mémoire de lieux qui ont changé ou disparu, comme le vieux chêne du Vogelsang, auquel un album redonne vie à travers l’imaginaire.
+          </p>
+          <p>
+            En mêlant ces fragments de mémoire à des histoires merveilleuses, je souhaite créer des liens entre les générations, entre ce qui a existé et ce que les enfants pourront imaginer à leur tour.
+          </p>
+          <p>
+            Car transmettre, ce n’est pas seulement raconter ce qui était autrefois. C’est aussi donner envie de créer de nouveaux souvenirs.
+          </p>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <img loading="lazy"
+             class="projet-photo"
+             src="/images/Le%20projet/dudelange-3.jpg"
+             alt="Hélène Hardy lisant un conte en bibliothèque, à Dudelange"
+        />
+
+        <section>
+          <h2>Une frontière, un imaginaire partagé</h2>
+          <p>
+            Je vis à Zoufftgen, en France, et je travaille au Luxembourg. Cette frontière, je la traverse chaque jour.
+          </p>
+          <p>
+            Elle appartient à mon quotidien autant qu’aux paysages dans lesquels sont nées mes histoires.
+          </p>
+          <p>
+            Au fil des albums, elle a naturellement trouvé sa place dans mon univers, jusqu’à devenir le sujet du quatrième conte, <em>La Sorcière de la frontière</em>, dont l’histoire relie Zoufftgen et Roeser autour de la Borne des Quatre Seigneurs.
+          </p>
+          <p>
+            Cette ouverture se prolonge à travers les enregistrements des histoires en français et en luxembourgeois, les Mots de la Frontière et les rencontres avec les enfants des deux pays.
+          </p>
+          <p>
+            Il ne s’agit pas simplement de faire voyager des livres d’un pays à l’autre, mais de permettre aux enfants de découvrir ce qu’ils partagent avec leurs voisins : des paysages, une histoire, un patrimoine et le plaisir d’écouter les mêmes contes.
+          </p>
+          <p>
+            La frontière n’est plus seulement une ligne qui sépare. Elle devient un lieu où les imaginaires se rencontrent.
+          </p>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <section>
+          <h2>Quand l’enfant devient acteur de l’histoire</h2>
+          <p>
+            Je souhaite que les <em>Contes de Zoufftgen</em> ne s’arrêtent pas à la dernière page d’un album.
+          </p>
+          <p>
+            Les objets narratifs, les rituels, les activités créatives et les rencontres avec les enfants sont autant de prolongements d’un même univers.
+          </p>
+          <p>
+            Planter un gland, rechercher une empreinte, imaginer l’habitant d’un petit refuge de bois ou reconnaître un paysage aperçu dans une illustration : ces gestes permettent à l’enfant de faire entrer l’histoire dans son propre quotidien.
+          </p>
+          <p>
+            Il ne s’agit plus seulement d’écouter ou de lire un conte, mais de l’explorer, de se l’approprier et de l’enrichir de sa propre imagination.
+          </p>
+          <p>
+            L’enfant devient alors, à sa manière, un créateur de cet univers.
+          </p>
+        </section>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <img loading="lazy"
+             class="projet-photo"
+             src="/images/La-collection/panoramique4contes.webp"
+             alt="Les quatre albums des Contes de Zoufftgen alignés"
+        />
+
+        <section>
+          <h2>Faire grandir un patrimoine imaginaire</h2>
+          <p>
+            <em>Les Contes de Zoufftgen</em> sont un univers en construction.
+          </p>
+          <p>
+            Au fil des prochaines histoires, de nouveaux personnages, de nouveaux lieux et de nouvelles rencontres viendront enrichir ce territoire imaginaire qui se dessine de part et d’autre de la frontière.
+          </p>
+          <p>
+            Un cinquième album est actuellement en préparation. D’autres formes de création et de collaboration pourront également voir le jour, dans le prolongement des livres.
+          </p>
+          <p>
+            Mon ambition est de faire grandir un patrimoine imaginaire profondément enraciné dans un territoire bien réel, que les enfants pourront découvrir, s’approprier et, peut-être, transmettre à leur tour.
+          </p>
+          <p>
+            Pour que les histoires d’aujourd’hui deviennent aussi les souvenirs de demain.
+          </p>
+          <div class="cta-button-wrapper">
+            <a href="/collection.html" class="cta-button">Découvrir la collection</a>
+          </div>
+          <p class="projet-liens">
+            À explorer aussi&nbsp;:
+            <a href="/objetsnarratifs.html">les objets narratifs</a>
+            et <a href="/interventions.html">les rencontres avec les enfants</a>.
+          </p>
+        </section>
+
       </div>
 
-      <img loading="lazy"
-        class="projet-photo"
-        src="/images/Le%20projet/dudelange-3.jpg"
-        alt="Hélène Hardy lisant un conte lors d’une lecture en bibliothèque"
-      />
-
-      <section>
-        <h2>Bien plus que des albums jeunesse</h2>
-        <p>
-          Au fil des rencontres avec les enfants, le projet s’est naturellement
-          enrichi. Aujourd’hui, il se développe autour de plusieurs dimensions
-          complémentaires :
-        </p>
-        <ul>
-          <li>une collection de contes illustrés ;</li>
-          <li>des lectures contées dans les écoles, bibliothèques et structures d’accueil ;</li>
-          <li>des objets narratifs permettant de prolonger les histoires à la maison ;</li>
-          <li>des activités qui invitent les enfants à explorer la nature et les lieux évoqués dans les contes.</li>
-        </ul>
-        <p>
-          L’ambition reste la même : transmettre aux plus jeunes le plaisir des
-          histoires, tout en les reconnectant au territoire qui les entoure.
-        </p>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
-      </div>
-
-      <img loading="lazy"
-        class="projet-photo"
-        src="/images/Le%20projet/chene-reel.webp"
-        alt="Le vieux chêne du Vogelsang, à Zoufftgen"
-      />
-
-      <section>
-        <h2>Un projet qui continue d’évoluer</h2>
-        <p>
-          Les <em>Contes de Zoufftgen</em> poursuivent aujourd’hui leur développement.
-        </p>
-        <p>
-          Le cinquième album est actuellement en préparation. D’autres projets sont
-          également à l’étude afin d’enrichir progressivement cet univers et de
-          permettre aux histoires de rencontrer toujours plus d’enfants, sous
-          différentes formes.
-        </p>
-        <p>
-          Comme les contes eux-mêmes, le projet grandit pas à pas, au fil des
-          rencontres, des idées et des partenariats qui se construisent.
-        </p>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
-      </div>
-
-      <section>
-        <h2>Une vision à long terme</h2>
-        <p>
-          Les <em>Contes de Zoufftgen</em> ont pour vocation de créer un patrimoine
-          imaginaire profondément enraciné dans un territoire bien réel.
-        </p>
-        <p>
-          À travers les livres, les rencontres, les objets narratifs et les futurs
-          développements du projet, l’objectif est de permettre aux enfants de
-          découvrir, d’aimer et de transmettre à leur tour les paysages, les histoires
-          et les souvenirs qui font la richesse de leur région.
-        </p>
-        <p>
-          Parce qu’une histoire devient encore plus précieuse lorsqu’elle continue
-          à vivre bien après que le livre est refermé.
-        </p>
-      </section>
-    </div>
-
-    <div class="projet-summary">
-      <h2>Le projet en quelques mots</h2>
-      <ul>
-        <li>Collection de contes illustrés.</li>
-        <li>Univers inspiré du patrimoine naturel et historique de Zoufftgen.</li>
-        <li>Interventions dans les écoles, bibliothèques et structures d’accueil.</li>
-        <li>Objets narratifs prolongeant les histoires.</li>
-        <li>Les quatre contes traduits en luxembourgeois, et lus à voix haute dans les deux langues : les enregistrements sont en ligne, en écoute libre.</li>
-        <li>Développement de partenariats culturels transfrontaliers.</li>
-      </ul>
-      <div class="cta-button-wrapper">
-        <a href="/collection.html" class="cta-button">Découvrir la collection</a>
-      </div>
-    </div>
   </main>
 
   <footer>
