@@ -181,7 +181,7 @@ footer {
         <img loading="lazy" class="hero-bouton-icone" src="/images/feuille-separateur.png" alt="" />
       </a>
       <p class="hero-lien-second">
-        <a href="/audios.html">Écouter un extrait des contes</a>
+        <a href="/audios.html" id="lien-extrait">Écouter un extrait des contes</a>
       </p>
       <p class="hero-tags">
         Littérature &amp; illustration · Patrimoine transfrontalier ·
@@ -189,6 +189,54 @@ footer {
       </p>
     </div>
   </section>
+
+  <dialog id="extrait-contes" class="extrait" aria-labelledby="extrait-titre">
+    <div class="extrait-entete">
+      <h2 id="extrait-titre">
+        <svg class="extrait-casque" width="22" height="20" viewBox="0 0 24 22"
+             fill="none" stroke="currentColor" stroke-width="1.7"
+             stroke-linecap="round" aria-hidden="true">
+          <path d="M3 15v-3a9 9 0 0 1 18 0v3" />
+          <rect x="1.5" y="14" width="4.5" height="7" rx="2.2" fill="currentColor" stroke="none" />
+          <rect x="18" y="14" width="4.5" height="7" rx="2.2" fill="currentColor" stroke="none" />
+        </svg>
+        Écouter un extrait des contes
+      </h2>
+      <button type="button" class="extrait-fermer" aria-label="Fermer">&times;</button>
+    </div>
+
+    <div class="extrait-livre">
+      <img loading="lazy" src="/images/tome-3.webp"
+           alt="Couverture de Papa Sanglier et sa dent en or" />
+      <div>
+        <p class="extrait-livre-titre">Papa Sanglier et sa dent en or</p>
+        <p>Un extrait de l’histoire racontée</p>
+        <p>Enregistré en studio</p>
+      </div>
+    </div>
+
+    <div class="extrait-piste">
+      <p class="extrait-langue"><span>FR</span> Français <small>40 s</small></p>
+      <audio controls preload="none" controlsList="nodownload"
+             oncontextmenu="return false"
+             src="/ecoute/extrait/sanglier"></audio>
+    </div>
+
+    <div class="extrait-piste">
+      <p class="extrait-langue" lang="lb"><span>LU</span> Lëtzebuergesch <small>40 s</small></p>
+      <audio controls preload="none" controlsList="nodownload"
+             oncontextmenu="return false"
+             src="/ecoute/extrait-lu/sanglier"></audio>
+    </div>
+
+    <p class="extrait-pied">
+      Des histoires racontées, mises en musique et enrichies
+      d’ambiances sonores.
+    </p>
+    <p class="extrait-suite">
+      <a href="/audios.html">Écouter les quatre contes en entier</a>
+    </p>
+  </dialog>
 </main>
 
   <footer>
@@ -208,5 +256,39 @@ footer {
 
   </footer>
 
+<script src="/js/ecoutes.js" defer></script>
+<script>
+  // La fenetre s'ouvre PAR-DESSUS la page. Un depliage sur place etait
+  // exclu : le bloc du hero est en position fixe, centre verticalement,
+  // et occupe deja 672 px sur 900 -- il aurait ete rogne en haut et en
+  // bas. Le lien reste un vrai lien vers la page d'ecoute : sans
+  // JavaScript, ou si <dialog> n'est pas reconnu, il fonctionne quand
+  // meme.
+  document.addEventListener("DOMContentLoaded", function () {
+    var f = document.getElementById("extrait-contes");
+    var lien = document.getElementById("lien-extrait");
+    if (!f || !lien || typeof f.showModal !== "function") return;
+
+    lien.addEventListener("click", function (e) {
+      e.preventDefault();
+      f.showModal();
+    });
+    f.querySelector(".extrait-fermer").addEventListener("click", function () {
+      f.close();
+    });
+    // clic sur le fond, hors de la carte
+    f.addEventListener("click", function (e) {
+      if (e.target === f) f.close();
+    });
+    // en refermant, on arrete le son : sinon il continue, invisible.
+    f.addEventListener("close", function () {
+      var pistes = f.querySelectorAll("audio");
+      for (var i = 0; i < pistes.length; i++) {
+        pistes[i].pause();
+        pistes[i].currentTime = 0;
+      }
+    });
+  });
+</script>
 </body>
 </html>

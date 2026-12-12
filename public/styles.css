@@ -186,6 +186,128 @@ main:has(.hero-accueil),
 .hero-lien-second a:hover {
   color: #E0B05A;
 }
+/* --- La fenetre d'ecoute de la page d'accueil -------------------------
+   Ouverte par le lien secondaire du hero. Carte sombre, dans l'ecrin du
+   site : creme sur brun, filets dores. */
+.extrait {
+  /* Une regle globale du site met margin: 0 a tout : sans ce margin
+     auto, la fenetre modale se colle dans le coin superieur gauche au
+     lieu de se centrer. */
+  margin: auto;
+  width: min(560px, calc(100vw - 2rem));
+  max-height: calc(100vh - 3rem);
+  overflow-y: auto;
+  padding: 1.6rem 1.8rem 1.4rem;
+  border: 1px solid rgba(201, 163, 90, 0.45);
+  border-radius: 10px;
+  background: #1C1612;
+  color: #EDE0C4;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+.extrait::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+.extrait-entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(201, 163, 90, 0.3);
+}
+.extrait-entete h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: #F3E7CC;
+}
+.extrait-casque {
+  color: #E0B05A;
+  flex: none;
+}
+.extrait-fermer {
+  flex: none;
+  background: transparent;
+  border: none;
+  color: #C9BC9A;
+  font-size: 1.8rem;
+  line-height: 1;
+  padding: 0 0.2rem;
+  cursor: pointer;
+}
+.extrait-fermer:hover {
+  color: #E0B05A;
+}
+.extrait-livre {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.3rem 0 1.5rem;
+}
+.extrait-livre img {
+  width: 76px;
+  height: 76px;
+  flex: none;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.extrait-livre p {
+  margin: 0;
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: #C9BC9A;
+}
+.extrait-livre-titre {
+  font-size: 1rem !important;
+  color: #F3E7CC !important;
+  margin-bottom: 0.25rem !important;
+}
+.extrait-piste + .extrait-piste {
+  margin-top: 1.1rem;
+}
+.extrait-langue {
+  margin: 0 0 0.4rem;
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.9rem;
+  color: #F3E7CC;
+}
+.extrait-langue small {
+  font-size: 0.75rem;
+  color: #A3977A;
+}
+.extrait-langue span {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: #C9A35A;
+  margin-right: 0.35rem;
+}
+.extrait audio {
+  width: 100%;
+  height: 36px;
+}
+.extrait-pied {
+  margin: 1.5rem 0 0;
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: #C9BC9A;
+}
+.extrait-suite {
+  margin: 0.9rem 0 0;
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.8rem;
+}
+.extrait-suite a {
+  color: #E0B05A;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
 .hero-signature {
   font-family: 'Libre Baskerville', 'Baskerville', serif;
   font-style: italic;

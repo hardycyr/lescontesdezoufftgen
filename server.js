@@ -97,6 +97,22 @@ const ENREGISTREMENTS = {
       sorciere: "conte-sorciere.m4a",
     },
   },
+  // les extraits courts proposes sur la page d'accueil : l'ouverture du
+  // conte, 40 s, coupee a une pause commune aux deux mixages. Une famille
+  // a part plutot qu'une piste de plus, pour que la protection, le
+  // comptage et l'absence de cache s'appliquent sans rien dupliquer.
+  extrait: {
+    dossier: "extraits",
+    pistes: {
+      sanglier: "extrait-sanglier.m4a",
+    },
+  },
+  "extrait-lu": {
+    dossier: "extraits",
+    pistes: {
+      sanglier: "lu-extrait-sanglier.m4a",
+    },
+  },
   // les memes contes en luxembourgeois. Une famille a part plutot qu'un
   // suffixe sur les cles : le jour ou une langue doit etre retiree, on
   // enleve un bloc au lieu de trier quatre lignes.

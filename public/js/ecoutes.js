@@ -54,7 +54,13 @@
   var LANGUES = {
     "conte": "fr",            // l'histoire entiere en francais
     "conte-lu": "lu",         // la meme en luxembourgeois
-    "mots": "mots"            // les mots de la frontiere, bilingues
+    "mots": "mots",           // les mots de la frontiere, bilingues
+    // Les extraits de la page d'accueil comptent a part. Les ranger sous
+    // "fr" et "lu" les melangerait aux ecoutes des contes entiers et
+    // casserait la serie commencee le 29 novembre : 40 secondes d'extrait
+    // ne valent pas huit minutes de conte.
+    "extrait": "extrait_fr",
+    "extrait-lu": "extrait_lu"
   };
 
   // OU S'ARRETE LA NARRATION, en secondes, avant le generique musical.

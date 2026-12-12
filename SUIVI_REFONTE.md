@@ -74,7 +74,42 @@ pas de débordement horizontal, liens internes tous valides, italiques correctes
 `projet.html` est en `text-align: justify`. Sur téléphone, ça creuse de
 grands blancs entre les mots. À regarder après le jury.
 
-### Lot B — La collection, L'univers, Objets narratifs
+### Extrait audio sur la page d'accueil (12 décembre 2026)
+
+Le lien secondaire du hero, « Écouter un extrait des contes », n'envoie
+plus sur `/audios.html` : il ouvre une fenêtre d'écoute **par-dessus la
+page**, avec les deux extraits de *Papa Sanglier et sa dent en or*,
+français et luxembourgeois.
+
+- **Les extraits** : `medias/extraits/extrait-sanglier.m4a` et
+  `lu-extrait-sanglier.m4a`, 39,6 s chacun, 96 kb/s. C'est l'ouverture
+  du conte (8 s de musique puis la voix), coupée au milieu d'une pause
+  présente dans les deux mixages au même instant (39,289 s en FR,
+  39,292 s en LU), avec un fondu de sortie de 1,5 s.
+  **À refaire si un conte est remixé.**
+- **Les adresses** : `/ecoute/extrait/sanglier` et
+  `/ecoute/extrait-lu/sanglier`, deux familles de plus dans `server.js`.
+  Elles héritent ainsi de la protection contre le lien direct, de
+  l'absence de cache et du comptage, sans rien dupliquer.
+- **La mesure** : `js/ecoutes.js` range les extraits sous `extrait_fr` et
+  `extrait_lu`, séparés des contes entiers, pour ne pas casser la série
+  commencée le 29 novembre.
+- **Pourquoi une fenêtre et non un dépliage sur place** : le bloc du hero
+  est en position fixe, centré verticalement, et occupe déjà 672 px sur
+  900 — il ne reste que 94 px au-dessus et 134 en dessous. Un panneau
+  déplié aurait été rogné en haut et en bas.
+- **Sans JavaScript**, le lien reste un vrai lien vers `/audios.html`.
+- La durée est annoncée dans l'intitulé (« 40 s ») plutôt que par un
+  préchargement : précharger ferait compter une écoute à chaque visite
+  de l'accueil.
+
+Vérifié en navigateur : ouverture, lecture FR et LU (durée lue à 39,6 s),
+fermeture par la croix, par Échap et par le fond, son coupé et remis à
+zéro à chaque fermeture. 1280 × 900 et 375 × 812, sans débordement.
+
+**À faire** : la même chose sur `index-en.html`, qui garde l'ancien lien.
+
+## Lot B — La collection, L'univers, Objets narratifs
 À faire.
 
 ### Lot C — Écoles & collectivités, Parutions & Rencontres, Espace presse
