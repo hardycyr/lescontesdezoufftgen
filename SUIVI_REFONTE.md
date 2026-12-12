@@ -244,6 +244,25 @@ le nom de la journaliste n'apparaît plus nulle part.
 **Prochaine étape : les photos.** Les emplacements sont prêts, c'est un
 remplacement de fichier et non une remise en page.
 
+## Coffret du Chêne — 12 décembre 2026
+
+Cinq photos posées **à titre provisoire** et le prix fixé à **150 €** :
+coffret ouvert, feuille dorée, marque du couvercle, cachet de cire,
+dédicace. Elles remplacent un bloc qui n'avait aucune image.
+
+Deux choses à savoir :
+
+- **La dédicace est recadrée.** La page entière porte le prénom d'un
+  enfant ; la vignette en ligne ne montre que le balai et la signature.
+  Ne jamais remettre la photo entière.
+- **Le coffret ne passe pas par le panier.** Le bouton mène au
+  formulaire de contact. Le port est calculé au poids et la table
+  s'arrête à 2 kg (18 € en France, 9 € au Luxembourg au-delà) : un
+  coffret en bois avec quatre albums pèse bien davantage et serait
+  sous-facturé. Pour le vendre en ligne il faut son poids réel, savoir
+  s'il s'expédie ou se remet en main propre, puis une entrée dans le
+  catalogue de `server.js`.
+
 ## En attente de ta décision
 
 - **Tes prochaines dates de rencontre.** Tranché le 12 décembre :
