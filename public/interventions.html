@@ -311,6 +311,44 @@
       font-weight: 600;
       white-space: nowrap;
     }
+    /* Les sous-titres de format et d'atelier portaient leurs styles en
+       attribut style= : ils reviennent ici, pour qu'une seule regle les
+       tienne tous et que le mobile puisse s'y appliquer. */
+    .interventions-content .sous-titre {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: black;
+      margin: 1.6rem 0 0.1rem;
+      text-align: left;
+    }
+    .interventions-content .sous-titre:first-child {
+      margin-top: 0;
+    }
+
+    /* Envoi : la phrase qui clot une section. */
+    .interventions-envoi {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: #6B5433 !important;
+      text-align: center;
+      max-width: 32em;
+      margin: 1.4rem auto 0.3rem !important;
+      hyphens: none;
+      text-wrap: balance;
+    }
+
+    /* Deux boutons cote a cote, qui s'empilent quand la place manque. */
+    .interventions-boutons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.2rem;
+    }
+
     .interventions-content .note {
       font-size: 0.84rem;
       line-height: 1.6;
@@ -434,9 +472,9 @@
 
   <main class="interventions-page">
     <div class="interventions-header">
-      <h1 class="interventions-title">Faire entrer un conte<br />dans votre classe</h1>
+      <h1 class="interventions-title">Quand les contes viennent<br />à la rencontre des enfants</h1>
       <p class="interventions-subtitle">
-        Interventions en écoles, bibliothèques et structures périscolaires
+        Lectures contées, ateliers créatifs et découvertes culturelles en France et au Luxembourg.
       </p>
     </div>
 
@@ -453,26 +491,24 @@
         </p>
 
         <p>
-          À travers les <em>Contes de Zoufftgen</em>, je propose des rencontres
-          contées dans les écoles, les bibliothèques et les structures
-          périscolaires de Lorraine et du Luxembourg.
+          À travers les <em>Contes de Zoufftgen</em>, je propose aux écoles, aux bibliothèques et aux structures d’accueil des rencontres au cours desquelles se mêlent littérature, illustration, patrimoine, nature et imaginaire.
         </p>
         <p>
-          Mes histoires se passent dans un village qui existe vraiment, à la
-          frontière. Les enfants découvrent que le vieux chêne, la maison
-          forestière et les chemins du conte sont à quelques kilomètres de leur
-          école — et repartent avec l’envie de regarder autrement les arbres
-          qu’ils croisent tous les jours.
+          Autrice et illustratrice de mes albums, j’invite les enfants à découvrir les histoires, mais aussi les lieux qui les ont inspirées, les objets qui en sont issus et les différentes étapes de leur création.
+        </p>
+        <p>
+          Ces rencontres sont pensées comme des moments d’écoute, d’échange et de création, au cours desquels chaque enfant peut s’approprier l’univers des contes et le prolonger à sa manière.
         </p>
 
         <dl class="reperes">
           <div>
             <dt>Pour qui</dt>
-            <dd>Une classe entière, de la moyenne section au CM2.</dd>
+            <dd>Une classe entière, de la moyenne section au CM2. Et, pour les
+            tout-petits, les crèches et structures de la petite enfance.</dd>
           </div>
           <div>
-            <dt>Deux formats</dt>
-            <dd>La lecture contée, 1&nbsp;h.<br />Les ateliers, 2&nbsp;h à 2&nbsp;h&nbsp;30.</dd>
+            <dt>Trois formats</dt>
+            <dd>La lecture contée en crèche.<br />La lecture contée, 1&nbsp;h.<br />L’atelier créatif, 2&nbsp;h à 2&nbsp;h&nbsp;30.</dd>
           </div>
           <div>
             <dt>Déplacements</dt>
@@ -481,9 +517,8 @@
           </div>
           <div>
             <dt>Après la rencontre</dt>
-            <dd>Chaque enfant repart avec son rituel. La classe garde un
-            exemplaire dédicacé, et la poésie du conte que les enfants
-            pourront apprendre les jours suivants.</dd>
+            <dd>Un album dédicacé est offert à la structure, et chaque enfant
+            repart avec le rituel de son conte.</dd>
           </div>
         </dl>
       </section>
@@ -493,19 +528,24 @@
         <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
         <span class="leaf-separator-line"></span>
       </div>
+
       <section>
         <h2>Une approche singulière</h2>
+        <h3 class="sous-titre">Découvrir le patrimoine autrement</h3>
         <p>
-          Les histoires se déroulent à Zoufftgen, un village bien réel.
-          Lors des rencontres, les enfants découvrent que les lieux évoqués
-          dans les contes existent réellement&nbsp;: un vieil arbre, une maison
-          forestière, un chemin de terre ou un coin de forêt.
+          Les enfants découvrent que les paysages, les bâtiments et les chemins représentés dans les illustrations existent réellement. Le conte devient une invitation à explorer leur environnement et à porter un regard nouveau sur les lieux familiers.
         </p>
+        <h3 class="sous-titre">Rencontrer une autrice et illustratrice</h3>
         <p>
-          Ce lien entre imaginaire et patrimoine local permet d’ancrer les
-          récits dans le concret et d’inviter chacun à porter un regard nouveau
-          sur la nature, les paysages et les lieux familiers que l’on finit
-          parfois par ne plus voir.
+          De la naissance d’une histoire à sa mise en images, les enfants découvrent les différentes étapes de la création d’un album et expérimentent à leur tour les gestes de l’illustratrice.
+        </p>
+        <h3 class="sous-titre">Donner une forme au merveilleux</h3>
+        <p>
+          Les objets narratifs, façonnés dans mon atelier ou issus de la nature, permettent aux enfants de manipuler des fragments de l’univers des contes et deviennent le point de départ de nouvelles histoires.
+        </p>
+        <h3 class="sous-titre">S’ouvrir à la langue et à la culture de son voisin</h3>
+        <p>
+          Les histoires, les illustrations et les activités bilingues invitent les enfants à découvrir le patrimoine partagé et la diversité linguistique du territoire franco-luxembourgeois.
         </p>
       </section>
 
@@ -514,10 +554,23 @@
         <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
         <span class="leaf-separator-line"></span>
       </div>
+
       <section>
-        <h2>Deux formats</h2>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;margin:1.2rem 0 0.1rem;text-align:left;">La lecture contée</h3>
-        <p class="note" style="margin:0 0 0.4rem;">1 h&nbsp;·&nbsp;de la moyenne section au CM2</p>
+        <h2>Trois formats</h2>
+        <h3 class="sous-titre">Les premières rencontres avec les contes</h3>
+        <p class="note">Lectures contées en crèches et structures de la petite enfance.</p>
+        <p>
+          Pensées pour les tout-petits, ces rencontres privilégient l’écoute, l’observation des illustrations et l’émerveillement.
+        </p>
+        <p>
+          À travers une lecture contée adaptée à leur âge et à leur capacité d’attention, les enfants découvrent les personnages, les animaux et l’univers merveilleux des <em>Contes de Zoufftgen</em>.
+        </p>
+        <p>
+          Une première rencontre avec le livre, l’imaginaire et le plaisir des histoires racontées.
+        </p>
+
+        <h3 class="sous-titre">Lecture contée</h3>
+        <p class="note">1 heure, MS à CM2 : lecture, échanges, découverte des lieux réels et dessin pas à pas.</p>
         <p>
           Le déroulé est le même pour les quatre contes. Je me présente, et je
           raconte d’où viennent ces histoires. Je lis le conte — dix à quinze
@@ -527,12 +580,11 @@
           que propose le livre.
         </p>
         <p>
-          Les enfants repartent avec un rituel&nbsp;; l’enseignant garde le livre dédicacé
-          et une poésie, que la classe pourra apprendre les jours suivants. Deux groupes
-          peuvent se succéder dans la même demi-journée.
+          Deux groupes peuvent se succéder dans la même demi-journée.
         </p>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;margin:1.2rem 0 0.1rem;text-align:left;">L’atelier</h3>
-        <p class="note" style="margin:0 0 0.4rem;">2 h à 2 h 30&nbsp;·&nbsp;selon l’âge du groupe</p>
+
+        <h3 class="sous-titre">Atelier créatif</h3>
+        <p class="note">2 h à 2 h 30 : lecture, processus de création, réalisation personnelle et échanges.</p>
         <p>
           La lecture contée, prolongée par un temps de création. Trois
           ateliers sont proposés, avec le conte de votre choix&nbsp;; ils sont
@@ -541,6 +593,22 @@
         </p>
         <p class="note">
           Le déroulé complet d’une rencontre figure dans la plaquette.
+        </p>
+      </section>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>Pour prolonger la rencontre</h2>
+        <p>
+          À l’issue de chaque intervention, un album dédicacé est offert à la structure et chaque enfant reçoit un rituel associé au conte, permettant de prolonger l’expérience en famille.
+        </p>
+        <p>
+          Pour les tout-petits, les rituels sont confiés aux adultes référents.
         </p>
       </section>
 
@@ -604,6 +672,7 @@
             
           </div>
         </div>
+
         <div class="conte">
           <img loading="lazy" src="/images/tome-4.webp" alt="La Sorcière de la frontière, tome 4 de la collection" />
           <div>
@@ -622,6 +691,7 @@
           </div>
         </div>
       </section>
+
       <div class="leaf-separator" aria-hidden="true">
         <span class="leaf-separator-line"></span>
         <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
@@ -635,27 +705,22 @@
           déroule avec le conte de votre choix&nbsp;: c’est l’âge du groupe qui
           décide lequel des trois convient.
         </p>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;margin:1.2rem 0 0.1rem;text-align:left;">Deviens illustrateur</h3>
-        <p class="note" style="margin:0 0 0.4rem;">dès le CP</p>
+        <h3 class="sous-titre">Deviens illustrateur</h3>
+        <p class="note">Dès le CP</p>
         <p>
-          Construire un personnage et l’installer dans son décor, avec les
-          gestes et les outils de l’illustratrice.
+          Découvrir comment naît un personnage, lui donner une expression, imaginer son habitat et l’inscrire dans un décor. Les enfants expérimentent les gestes et les outils de l’illustratrice pour donner vie à leur propre imaginaire.
         </p>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;margin:1.2rem 0 0.1rem;text-align:left;">Créer un mini-livre</h3>
-        <p class="note" style="margin:0 0 0.4rem;">dès le CE1</p>
+        <h3 class="sous-titre">Créer un mini-livre</h3>
+        <p class="note">Dès le CE1</p>
         <p>
-          Chacun découpe et plie une feuille pré-imprimée pour en faire un
-          vrai livre, lui trouve un titre, puis écrit et illustre son histoire
-          en trois ou quatre pages.
+          Imaginer une histoire, lui trouver un titre, écrire et illustrer ses premières pages, puis assembler son propre petit livre. Une découverte concrète du lien entre le récit, l’image et l’objet.
         </p>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;margin:1.2rem 0 0.1rem;text-align:left;">Comment fabrique-t-on un livre&nbsp;?</h3>
-        <p class="note" style="margin:0 0 0.4rem;">à partir du CE2</p>
+        <h3 class="sous-titre">Comment fabrique-t-on un livre ?</h3>
+        <p class="note">À partir du CE2</p>
         <p>
-          Le chemin d’un album, de la première idée au livre imprimé&nbsp;:
-          l’écriture, les dessins, la mise en pages, l’impression.
+          Découvrir les coulisses de la création d’un album : les premières idées, l’écriture, les croquis, les illustrations, la mise en page et l’impression. Comprendre comment une histoire devient un véritable livre.
         </p>
       </section>
-
 
       <div class="leaf-separator" aria-hidden="true">
         <span class="leaf-separator-line"></span>
@@ -665,10 +730,35 @@
 
       <section>
         <h2>Les Mots de la Frontière</h2>
+        <p class="note">Une ouverture sur la langue et la culture de son voisin.</p>
         <p>
-          En fin de rencontre, les enfants découvrent huit mots-clés de l’histoire dans
-          la langue du pays voisin. Une ouverture toute simple sur l’autre côté de
-          la frontière, à quelques kilomètres de leur école.
+          Chaque conte invite les enfants à découvrir huit mots illustrés en français et en luxembourgeois, directement issus de l’histoire.
+        </p>
+        <p>
+          Lors des rencontres, ces mots deviennent le point de départ d’une découverte ludique de la langue du pays voisin.
+        </p>
+        <p>
+          Les enregistrements audio permettent d’écouter leur prononciation et de retrouver l’intégralité des histoires racontées dans les deux langues. Des jeux de memory et des activités imprimables permettent de poursuivre cette découverte en classe ou en famille.
+        </p>
+        <p class="interventions-envoi">Une manière de rapprocher les enfants de deux territoires voisins autour d’un même imaginaire.</p>
+      </section>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>Des projets culturels au-delà de la classe</h2>
+        <p>
+          Parce qu’ils s’inscrivent dans des lieux bien réels, les <em>Contes de Zoufftgen</em> peuvent également accompagner des initiatives culturelles, patrimoniales et transfrontalières portées par les collectivités.
+        </p>
+        <p>
+          Rencontres littéraires, découvertes du patrimoine local, animations familiales, projets autour du livre et des langues : différentes formes de collaboration peuvent être imaginées en fonction du territoire et de ses habitants.
+        </p>
+        <p>
+          Les contes deviennent alors un support de transmission, de découverte et de rencontre entre les générations et les cultures.
         </p>
       </section>
 
@@ -709,24 +799,23 @@
         <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
         <span class="leaf-separator-line"></span>
       </div>
+
       <section>
-        <h2>Organiser une rencontre</h2>
+        <h2>Imaginons ensemble une rencontre</h2>
         <p>
-          Les dates se calent au rythme de votre projet, et l’intervention
-          s’adapte à l’âge du groupe comme au fonctionnement de la structure.
+          Les interventions s’adaptent à l’âge des enfants, au fonctionnement de votre structure et à votre projet pédagogique ou culturel.
         </p>
         <p>
           Les formats, les effectifs et les tarifs sont détaillés dans la
           plaquette.
         </p>
-        <p>
+        <p class="interventions-boutons">
           <a class="doc-plaquette" href="/documents/Les-Contes-de-Zoufftgen-Ecoles-et-collectivites-2026.pdf" download>
             Télécharger la plaquette (PDF)
           </a>
-        </p>
-        <p>
-          Pour imaginer une rencontre ou échanger autour d’un projet&nbsp;:
-          <a href="/contact.html">contactez-moi</a>.
+          <a class="doc-plaquette" href="/contact.html">
+            Échanger autour de votre projet
+          </a>
         </p>
       </section>
     </div>
@@ -734,7 +823,7 @@
 
   <footer>
     <p>&copy; 2023-2026 Hélène Hardy. Tous droits réservés.</p>
-    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a></p>
+    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a><span style="opacity:.45;"> · </span><a href="/presse.html" style="color:inherit;opacity:.75;">Espace presse</a></p>
 
     <a href="https://www.facebook.com/p/Les-Contes-de-Zoufftgen-61573926592041/" target="_blank" rel="noopener" class="facebook-icon" aria-label="Facebook">
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF">

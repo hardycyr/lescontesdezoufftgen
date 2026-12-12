@@ -155,6 +155,38 @@
       color: black;
     }
 
+    /* Envoi : la phrase qui clot une section. Sortie du corps justifie
+       et centree, pour que la page respire entre deux blocs. */
+    .objets-envoi {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: #6B5433 !important;
+      text-align: center;
+      max-width: 32em;
+      margin: 1.6rem auto 0.4rem !important;
+      hyphens: none;
+      text-wrap: balance;
+    }
+
+    .objets-liens {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem 2rem;
+      margin: 1.6rem 0 0 !important;
+      text-align: center;
+      hyphens: none;
+    }
+    .objets-liens a {
+      font-size: 0.9rem;
+      color: #6B5433;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+    .objets-liens a:hover { color: #000; }
+
     .objects-divider {
       border: none;
       border-top: 1px solid rgba(0, 0, 0, 0.12);
@@ -506,9 +538,42 @@
       <section>
         <h2>Des objets issus des contes</h2>
         <p>
-          Dans l’atelier, certains éléments des <em>Contes de Zoufftgen</em> prennent
-          vie autrement. Un détail aperçu dans une illustration, une forme évoquée
-          dans un récit… un fragment d’univers qui se détache, et devient objet.
+          Dans mon atelier, certains éléments des <em>Contes de Zoufftgen</em> prennent vie autrement. Un détail aperçu dans une illustration, une forme évoquée dans un récit… un fragment d’univers qui se détache et devient objet.
+        </p>
+        <p>
+          Ces créations ne sont pas de simples représentations des personnages ou des décors. Elles invitent les enfants à faire entrer une part du merveilleux dans leur quotidien.
+        </p>
+        <p>
+          Observer, manipuler, imaginer, planter, partir à la recherche d’une empreinte : autant de gestes qui permettent à l’histoire de se poursuivre dans le monde réel.
+        </p>
+        <p class="objets-envoi">L’objet ne raconte pas l’histoire : il la fait commencer.</p>
+      </section>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>« Quelqu’un habite ici »</h2>
+        <p>
+          Inspirés des illustrations des contes, des glands de bois prennent forme dans mon atelier. Façonnés au tour à bois, certains sont ensuite creusés, habités et éclairés de l’intérieur, comme s’ils abritaient une présence discrète.
+        </p>
+        <p>
+          De l’illustration au travail du bois, un fragment de l’imaginaire devient ainsi un objet que l’on peut tenir entre ses mains.
+        </p>
+        <div class="objet-image">
+          <img loading="lazy" src="/images/objets-narratifs/gland-1.webp" alt="Gland sculpté en bois, creusé et éclairé de l’intérieur, posé sur une table en bois" />
+        </div>
+        <p>
+          Lors de mes rencontres avec les enfants, je pose l’un de ces glands devant eux et leur dis simplement : « Quelqu’un habite ici. »
+        </p>
+        <p>
+          À eux d’imaginer qui, de dessiner cet habitant mystérieux et, peut-être, d’inventer sa propre histoire.
+        </p>
+        <p>
+          Ces pièces, réalisées à la main, explorent la frontière entre le réel et l’imaginaire. Elles sont pour l’instant destinées à la création artistique et aux rencontres avec les enfants.
         </p>
       </section>
 
@@ -521,21 +586,19 @@
       <section>
         <h2>Les rituels des contes</h2>
         <p>
-          Quatre d’entre eux existent déjà, un par conte. Chacun tient dans
-          un petit pochon de lin : une carte illustrée, qui raconte le
-          rituel et donne les gestes, et l’objet qui va avec — des
-          noisettes, un gland à planter, une tranche de bois peinte à la
-          main.
+          Et si l’histoire continuait une fois le livre refermé ?
         </p>
         <p>
-          Les tranches de bois sont peintes une par une. Les glands et les
-          feuilles sont ramassés dans la forêt de Zoufftgen, celle des
-          contes.
+          Chaque album possède son propre rituel : un petit geste à accomplir en famille, directement inspiré de l’aventure que l’enfant vient de découvrir.
         </p>
         <p>
-          Les cartes portent la même <strong>dorure 3D</strong> que les
-          couvertures des albums : le titre, le filet et la petite feuille
-          de chêne accrochent la lumière quand on incline la carte.
+          Déposer des noisettes sur le rebord d’une fenêtre, planter un gland, rechercher les traces d’un sanglier ou protéger son doudou d’une mystérieuse sorcière…
+        </p>
+        <p>
+          Chaque rituel prend la forme d’un pochon de lin contenant une carte illustrée et un objet à manipuler.
+        </p>
+        <p>
+          Les éléments naturels sont récoltés dans la forêt des contes, les rondelles de bois sont peintes à la main et les cartes sont ornées d’une dorure à chaud, en harmonie avec les couvertures des albums.
         </p>
         <img
           class="dorure-photo"
@@ -543,7 +606,7 @@
           src="/images/kits/dorure-carte.jpg"
           width="880"
           height="1100"
-          alt="Gros plan sur la dorure 3D de la carte Sur les traces de Papa Sanglier : le titre, le filet et la feuille de chêne en or"
+          alt="Gros plan sur la dorure 3D de la carte Sur les traces de Papa Sanglier : le titre, le filet et la feuille de chêne en or"
         />
         <img
           class="rituels-photo"
@@ -551,6 +614,7 @@
           src="/images/rituels-des-contes.jpg"
           alt="Les quatre cartes des rituels des Contes de Zoufftgen, un pochon de lin et la rondelle de bois peinte à l’empreinte du sanglier, posés sur un plaid au milieu des feuilles et des guirlandes"
         />
+        <p class="objets-envoi">Des gestes simples, à partager, pour que le merveilleux trouve sa place dans le quotidien des enfants.</p>
       </section>
 
       <section class="rituel-fiche" id="kit-1">
@@ -565,7 +629,7 @@
         <div class="rituel-corps">
           <h2>Le rituel des noisettes</h2>
           <p class="rituel-livre">Pour prolonger <a href="/boutique/le-petit-zouffarceur.html"><em>Le Petit Zouffarceur</em></a></p>
-          <p>Une carte illustrée et un pochon de noisettes à déposer sur la fenêtre, pour inviter le Petit Zouffarceur à passer.</p>
+          <p>Et si le Petit Zouffarceur passait cette nuit ? Avant de se coucher, l’enfant dépose quelques noisettes sur le rebord de sa fenêtre, dans l’espoir d’une mystérieuse visite.</p>
           <p class="rituel-prix">8&nbsp;&euro;</p>
           <a
             href="#"
@@ -589,7 +653,7 @@
         <div class="rituel-corps">
           <h2>Une maison à planter</h2>
           <p class="rituel-livre">Pour prolonger <a href="/boutique/la-maison-du-petit-zouffarceur.html"><em>La Maison du Petit Zouffarceur</em></a></p>
-          <p>Une carte illustrée et un véritable gland, à planter pour que pousse, un jour, la maison de quelqu’un.</p>
+          <p>Planter un véritable gland, prendre soin de lui et imaginer qu’un jour, le chêne qui grandira deviendra la maison d’un petit habitant de la forêt.</p>
           <p class="rituel-prix">8&nbsp;&euro;</p>
           <a
             href="#"
@@ -613,7 +677,7 @@
         <div class="rituel-corps">
           <h2>Sur les traces de Papa Sanglier</h2>
           <p class="rituel-livre">Pour prolonger <a href="/boutique/papa-sanglier-et-sa-dent-or.html"><em>Papa Sanglier et sa dent en or</em></a></p>
-          <p>Une carte illustrée présentant l’empreinte du sanglier, à reconnaître ensuite en promenade, et une tranche de bois peinte à la main.</p>
+          <p>Emporter son empreinte en promenade, observer les chemins boueux et partir à la recherche des traces laissées par Papa Sanglier.</p>
           <p class="rituel-prix">8&nbsp;&euro;</p>
           <a
             href="#"
@@ -637,7 +701,7 @@
         <div class="rituel-corps">
           <h2>Le talisman anti-vol de doudous</h2>
           <p class="rituel-livre">Pour prolonger <a href="/boutique/la-sorciere-de-la-frontiere.html"><em>La Sorcière de la frontière</em></a></p>
-          <p>Une tranche de bois peinte à la main : un balai sur une face, pour tenir la sorcière à distance des doudous.</p>
+          <p>Confier à un petit talisman peint à la main la mission de protéger son doudou des prochaines escapades de la sorcière.</p>
           <p class="rituel-prix">8&nbsp;&euro;</p>
           <a
             href="#"
@@ -649,6 +713,27 @@
         </div>
       </section>
 
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>Le Coffret du Chêne</h2>
+        <p>
+          Un univers à découvrir, à conserver et à transmettre.
+        </p>
+        <p>
+          Réalisé en édition limitée à 50 exemplaires numérotés, le Coffret du Chêne réunit les quatre albums de la collection, leurs quatre rituels et une pièce singulière : une véritable feuille de chêne, prélevée dans la nature, préservée et dorée à la main.
+        </p>
+        <p>
+          Chaque feuille porte les marques de sa propre histoire. Ses nervures, ses contours et les traces laissées par les petits habitants de la forêt en font une pièce unique.
+        </p>
+        <p>
+          Un coffret imaginé pour réunir les histoires, les objets et la mémoire d’un même univers.
+        </p>
+      </section>
 
       <div class="leaf-separator" aria-hidden="true">
         <span class="leaf-separator-line"></span>
@@ -664,52 +749,9 @@
           de production régulier. Chaque objet est ainsi lié à un moment, à une
           saison, à une histoire.
         </p>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
-      </div>
-
-      <section>
-        <h2>Des objets à part entière</h2>
-        <p>
-          Plus que des éléments décoratifs, ces pièces prolongent les récits.
-          Elles peuvent être posées, observées, manipulées… et continuent,
-          à leur manière, de raconter.
-        </p>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
-      </div>
-
-      <section>
-        <h2>Premières formes</h2>
-        <p>
-          Les premières pièces prennent la forme de glands, inspirés de l’univers
-          de notre village. Certains sont creusés, habités, éclairés de l’intérieur…
-          comme s’ils abritaient une présence discrète.
-        </p>
-        <div class="objet-image">
-          <img loading="lazy" src="/images/objets-narratifs/gland-1.webp" alt="Gland sculpté en bois, creusé et éclairé de l'intérieur, posé sur une table en bois" />
-        </div>
-      </section>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
-      </div>
-
-      <section>
-        <h2>À venir</h2>
-        <p>
-          Les glands sculptés, eux, ne sont pas encore proposés à la vente.
-          Ils apparaîtront progressivement, au fil du temps et des créations.
+        <p class="objets-liens">
+          <a href="/collection.html">Découvrir les albums</a>
+          <a href="/interventions.html">Les objets lors des rencontres</a>
         </p>
       </section>
 
@@ -718,7 +760,7 @@
 
   <footer>
     <p>&copy; 2023-2026 Hélène Hardy. Tous droits réservés.</p>
-    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a></p>
+    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a><span style="opacity:.45;"> · </span><a href="/presse.html" style="color:inherit;opacity:.75;">Espace presse</a></p>
 
     <a href="https://www.facebook.com/p/Les-Contes-de-Zoufftgen-61573926592041/" target="_blank" rel="noopener" class="facebook-icon" aria-label="Facebook">
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF">

@@ -273,6 +273,81 @@
       display: block;
     }
 
+    /* Frise des annees : l'annee a gauche, adossee a un filet dore, le
+       recit a droite. Sous 560 px les deux colonnes s'empilent, sinon
+       l'annee ecrase le texte. */
+    .frise {
+      margin-top: 1.4rem;
+    }
+    .frise-annee {
+      display: grid;
+      grid-template-columns: 5.5rem 1fr;
+      gap: 0 1.4rem;
+      padding: 0 0 1.5rem 0;
+      border-left: 1px solid rgba(201, 163, 90, 0.5);
+      padding-left: 1.3rem;
+      margin-left: 0.2rem;
+    }
+    .frise-annee:last-child {
+      padding-bottom: 0;
+    }
+    .frise-date {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      line-height: 1;
+      color: #8A6A2F;
+      margin: 0 !important;
+    }
+    .frise-annee h3 {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      line-height: 1.25;
+      margin: 0 0 0.35rem;
+      text-align: left;
+    }
+    .frise-annee p {
+      margin: 0 !important;
+    }
+    @media (max-width: 560px) {
+      .frise-annee {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+      }
+      .frise-date { font-size: 1.6rem; }
+    }
+
+    /* Note discrete : agenda a venir, rappel de fin de section. */
+    .parutions-content .note {
+      font-size: 0.86rem;
+      line-height: 1.7;
+      color: #5A5043;
+      font-style: italic;
+      margin-top: 1.2rem;
+    }
+    .parutions-content .note a {
+      color: #6B5433;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+
+    .parutions-liens {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem 2rem;
+      margin-top: 1.8rem !important;
+      text-align: center;
+    }
+    .parutions-liens a {
+      font-size: 0.9rem;
+      color: #6B5433;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+    .parutions-liens a:hover { color: #000; }
+
     .rencontre-entry,
     .parution-entry {
       margin-bottom: 2rem;
@@ -561,46 +636,106 @@
         <h2>Prochaines rencontres</h2>
 
         <div class="rdv">
-          <p class="rdv-date">Samedi 28 novembre, de 14&nbsp;h à 17&nbsp;h</p>
-          <h3>Marché de Noël de l’APE — Volmerange-les-Mines</h3>
-          <p>
-            Le marché de Noël de l’association des parents d’élèves, dans la
-            commune voisine. Les quatre contes y seront, dans leurs nouvelles
-            éditions.
-          </p>
-        </div>
-
-        <div class="rdv">
-          <p class="rdv-date">Dimanche 29 novembre, de 14&nbsp;h à 18&nbsp;h</p>
-          <h3>Bourse aux livres — Volmerange-les-Mines</h3>
-          <p>
-            À la salle des fêtes, le lendemain du marché de Noël : une
-            journée consacrée au livre. Les quatre contes y seront, et
-            les albums sont dédicacés sur place.
-          </p>
-        </div>
-
-        <div class="rdv">
-          <p class="rdv-date">Dimanche 6 décembre</p>
-          <h3>Marchés de Noël de Roussy-le-Village et de Zoufftgen</h3>
-          <p>
-            Deux marchés le même jour, en Moselle, pour la Saint-Nicolas.
-            Les albums sont dédicacés sur place.
-          </p>
-        </div>
-
-        <div class="rdv">
-          <p class="rdv-date">Jeudi 10, vendredi 11 et samedi 12 décembre</p>
-          <h3>Marché de Noël de Peppange</h3>
+          <p class="rdv-date">Jeudi 10, vendredi 11 et samedi 12 décembre 2026</p>
+          <h3>Marché de Noël de Peppange — Luxembourg</h3>
           <p>
             Trois jours au Luxembourg, dans la commune de Roeser — celle-là même
             dont parle <em>La Sorcière de la frontière</em>, dont la cabane est bâtie
             sur la borne qui sépare les deux villages.
           </p>
         </div>
+
+        <p class="note">
+          Les prochaines dates seront annoncées ici.
+          <a href="/contact.html">Écrivez-moi</a> pour inviter les contes dans
+          votre structure ou sur votre manifestation.
+        </p>
       </section>
 
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
       <section>
+        <h2>Une aventure qui grandit au fil des années</h2>
+        <div class="frise">
+        <div class="frise-annee">
+          <p class="frise-date">2023</p>
+          <div>
+            <h3>La naissance des <em>Contes de Zoufftgen</em></h3>
+            <p>Parution du premier album, <em>Le Petit Zouffarceur</em>, offert aux enfants du village par la commune à l’occasion de la Saint-Nicolas.</p>
+          </div>
+        </div>
+        <div class="frise-annee">
+          <p class="frise-date">2024</p>
+          <div>
+            <h3>Un univers qui s’enrichit</h3>
+            <p>Parution de <em>La Maison du Petit Zouffarceur</em> et développement de l’univers littéraire et illustré.</p>
+          </div>
+        </div>
+        <div class="frise-annee">
+          <p class="frise-date">2025</p>
+          <div>
+            <h3>De nouveaux personnages et de nouvelles rencontres</h3>
+            <p>Parution de <em>Papa Sanglier et sa dent en or</em>. Développement des rencontres avec les enfants.</p>
+          </div>
+        </div>
+        <div class="frise-annee">
+          <p class="frise-date">2026</p>
+          <div>
+            <h3>L’imaginaire franchit la frontière</h3>
+            <p>Parution de <em>La Sorcière de la frontière</em>, collaboration avec Roeser, nouvelles éditions des albums, création des audios en français et en luxembourgeois et développement des objets narratifs.</p>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>Quand les contes rapprochent les territoires</h2>
+        <p>
+          En 2026, à l’occasion des vingt ans du partenariat d’amitié entre Zoufftgen et Roeser, le quatrième album de la collection met à l’honneur le patrimoine partagé des deux communes.
+        </p>
+        <p>
+          <em>La Sorcière de la frontière</em> prend naissance sur la Borne des Quatre Seigneurs avant d’entraîner ses lecteurs vers les paysages luxembourgeois de Roeser.
+        </p>
+        <p>
+          La commune de Roeser a également fait l’acquisition d’albums destinés à ses structures d’accueil des enfants.
+        </p>
+        <p>
+          Cette collaboration prolonge la vocation des <em>Contes de Zoufftgen</em> : faire du livre, de l’illustration et de l’imaginaire des espaces de rencontre entre deux territoires voisins.
+        </p>
+        <div class="rencontre-pair">
+          <img loading="lazy" src="/images/univers/roeser-reelle.webp" alt="Le village de Roeser et son clocher, vus du ciel au soleil couchant" />
+          <img loading="lazy" src="/images/univers/roeser-illustration.webp" alt="Roeser la nuit, survolé par la sorcière, dans La Sorcière de la frontière" />
+        </div>
+      </section>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>Des histoires à partager</h2>
+        <p>
+          Dans les écoles, les bibliothèques et les structures d’accueil de la petite enfance, les <em>Contes de Zoufftgen</em> prennent une nouvelle dimension.
+        </p>
+        <p>
+          Les lectures contées, les échanges, les ateliers créatifs et la découverte des objets narratifs permettent aux enfants de rencontrer l’autrice et l’illustratrice, de découvrir les coulisses des histoires et de donner libre cours à leur propre imagination.
+        </p>
+        <p>
+          Ces rencontres se développent en France et au Luxembourg, autour d’un patrimoine et d’un imaginaire partagés.
+        </p>
+
         <div class="rencontre-entry">
           <h3>Bibliothèque de Dudelange — Luxembourg</h3>
           <p>
@@ -638,12 +773,28 @@
             <img loading="lazy" src="/images/rencontres/periscolaire-2.webp" alt="Lecture en structure périscolaire, enfants assis en cercle autour de l'autrice" />
           </div>
         </div>
+      </section>
 
-        <div class="leaf-separator" aria-hidden="true">
-          <span class="leaf-separator-line"></span>
-          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-          <span class="leaf-separator-line"></span>
-        </div>
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <section>
+        <h2>Au fil des rencontres et des dédicaces</h2>
+        <p>
+          Marchés de Noël, salons du livre, rencontres littéraires et séances de dédicaces sont autant d’occasions de partager l’univers des contes avec les lecteurs.
+        </p>
+        <p>
+          Ces moments d’échange permettent aux histoires de voyager, de rejoindre de nouvelles familles et de tisser des liens avec les habitants des lieux qui les ont inspirées.
+        </p>
+
+        <p class="note">
+          Fin 2026 : marché de Noël de l’APE et bourse aux livres à
+          Volmerange-les-Mines, marchés de Noël de Roussy-le-Village,
+          de Zoufftgen et de Peppange.
+        </p>
 
         <div class="rencontre-entry">
           <h3>Rencontres &amp; dédicaces</h3>
@@ -665,35 +816,25 @@
       </div>
 
       <section>
-        <h3>Radio</h3>
+        <h2>Ils parlent des contes</h2>
 
         <div class="parution-entry">
           <p class="parution-extrait">
-            <strong>L’essentiel Radio — lundi 7 décembre 2026.</strong>
-            « Ce sont des histoires que je racontais à mon fils quand il était petit. »
-          </p>
-          <p class="parution-extrait">
-            Interview diffusée en quatre volets dans la journée : l’origine des
-            contes, la Borne des Quatre Seigneurs et le partenariat avec Roeser,
-            et <em>Les Mots de la Frontière</em> en français et en
-            luxembourgeois. Propos recueillis par Kim Hammer-Schmidt.
+            <strong>L’essentiel Radio — lundi 7 décembre 2026 (Luxembourg).</strong>
+            Interview en quatre volets consacrée à l’origine des contes, au
+            patrimoine transfrontalier et à la découverte des deux langues.
+            Propos recueillis par Kim Hammer-Schmidt.
           </p>
         </div>
-
-        <h3>Presse locale &amp; régionale</h3>
-        <p>
-          Les <em>Contes de Zoufftgen</em> ont également fait l’objet de plusieurs
-          articles consacrés à la naissance du projet, à son ancrage local et à
-          son univers.
-        </p>
 
         <div class="parution-entry">
           <div class="parution-image">
             <img loading="lazy" src="/images/Presse/Republicain-Lorrain-21-Decembre-2025.webp" alt="Article du Républicain Lorrain (21 décembre 2025) sur Hélène Hardy et ses contes" />
           </div>
           <p class="parution-extrait">
-            <strong>Le Républicain Lorrain — 21 décembre 2025.</strong>
-            « Hélène Hardy invente des contes en s’inspirant de son village. »
+            <strong>Le Républicain Lorrain — 21 décembre 2025 (France).</strong>
+            Un article consacré à la création des contes et à leur ancrage
+            dans le village.
           </p>
         </div>
 
@@ -702,12 +843,15 @@
             <img loading="lazy" src="/images/Presse/Republicain-Lorrain-2023.jpg" alt="Article du Républicain Lorrain (2023) consacré à la sortie du Petit Zouffarceur" />
           </div>
           <p class="parution-extrait">
-            <strong>Le Républicain Lorrain — 2023.</strong>
-            « <em>Le Petit Zouffarceur</em>, un conte de Noël qui se passe à Zoufftgen. »
+            <strong>Le Républicain Lorrain — décembre 2023 (France).</strong>
+            La naissance du <em>Petit Zouffarceur</em> et du projet littéraire.
           </p>
         </div>
 
-        <!-- Duplique le bloc .parution-entry pour ajouter d'autres articles -->
+        <p class="parutions-liens">
+          <a href="/presse.html">Découvrir toute la revue de presse</a>
+          <a href="/interventions.html">Inviter les contes dans votre structure</a>
+        </p>
       </section>
     </div>
   </main>
@@ -720,7 +864,7 @@
 
   <footer>
     <p>&copy; 2023-2026 Hélène Hardy. Tous droits réservés.</p>
-    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a></p>
+    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a><span style="opacity:.45;"> · </span><a href="/presse.html" style="color:inherit;opacity:.75;">Espace presse</a></p>
 
     <a href="https://www.facebook.com/p/Les-Contes-de-Zoufftgen-61573926592041/" target="_blank" rel="noopener" class="facebook-icon" aria-label="Facebook">
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF">

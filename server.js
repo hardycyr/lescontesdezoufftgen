@@ -25,7 +25,9 @@ const goneUrls = [
   "/meslivres.html",
   "/monhistoire.html",
   "/mystory.html",
-  "/presse.html",
+  // "/presse.html" a ete remis en service le 12 decembre 2026 : l'Espace
+  // presse existe de nouveau a cette adresse. Seule la version anglaise
+  // reste supprimee, faute de page.
   "/press.html",
   "/lectures.html",
   "/lectures-en.html",

@@ -127,6 +127,43 @@
       text-decoration: underline;
     }
 
+    /* Envoi : la phrase qui clot une section, sortie du corps de texte
+       pour que la page respire au lieu d'enchainer les blocs compacts.
+       Brun fonce et non dore : sur fond blanc, le dore du site passe
+       sous le seuil de lisibilite. */
+    .collection-envoi {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: #6B5433;
+      text-align: center;
+      max-width: 34em;
+      margin: 1.8rem auto 0.6rem !important;
+      text-wrap: balance;
+    }
+
+    /* Un ou deux liens en fin de section, sans multiplier les boutons. */
+    .collection-liens {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem 2rem;
+      margin: 1.4rem 0 0 !important;
+      text-align: center;
+    }
+    .collection-liens a {
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+      font-size: 0.9rem;
+      color: #6B5433 !important;
+      font-weight: 400 !important;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+    .collection-liens a:hover {
+      color: #000 !important;
+    }
+
     .section-title {
       font-family: 'Cormorant Garamond', 'Times New Roman', serif;
       font-size: 4.2rem;
@@ -473,12 +510,13 @@
 
         <div class="collection-text">
           <p>
-            Les <em>Contes de Zoufftgen</em> sont une collection de contes
-            écrits et illustrés par Hélène Hardy.
+            À la frontière entre la France et le Luxembourg, les <em>Contes de Zoufftgen</em> donnent vie à un univers où se rencontrent le merveilleux, la nature, la mémoire et le patrimoine.
           </p>
           <p>
-            Chaque histoire prend racine dans un lieu, une saison, un arbre ou
-            un souvenir de Zoufftgen avant de prendre le chemin de l’imaginaire.
+            Écrit et illustré par Hélène Hardy, chaque album puise son inspiration dans des lieux bien réels et invite les enfants à les redécouvrir à travers l’imaginaire.
+          </p>
+          <p>
+            Des histoires à lire, à écouter en français et en luxembourgeois, et à prolonger bien au-delà du livre.
           </p>
 
           <img loading="lazy"
@@ -493,7 +531,7 @@
             <span class="leaf-separator-line"></span>
           </div>
 
-          <h3>Les albums</h3>
+          <h3>Les quatre albums</h3>
         </div>
       </div>
 
@@ -504,7 +542,7 @@
           </a>
           <h3>Le Petit Zouffarceur</h3>
           <p class="livre-tome">Tome 1 de la collection</p>
-          <p>Une première rencontre avec l’esprit malicieux qui veille sur Zoufftgen.</p>
+          <p>Par un rude hiver, un mystérieux petit personnage apparaît à la ferme du Vogelsang. Ainsi commence la légende du Petit Zouffarceur.</p>
           <a href="/boutique/le-petit-zouffarceur.html" class="btn-more">Découvrir le livre</a>
         </article>
 
@@ -514,7 +552,7 @@
           </a>
           <h3>La Maison du Petit Zouffarceur</h3>
           <p class="livre-tome">Tome 2 de la collection — suite du tome 1</p>
-          <p>Une aventure au cœur du vieux chêne du Vogelsang.</p>
+          <p>Et si le vieux chêne du Vogelsang abritait un habitant insoupçonné ? Une aventure au cœur d’un arbre qui a réellement existé.</p>
           <a href="/boutique/la-maison-du-petit-zouffarceur.html" class="btn-more">Découvrir le livre</a>
         </article>
 
@@ -524,7 +562,7 @@
           </a>
           <h3>Papa Sanglier et sa dent en or</h3>
           <p class="livre-tome">Tome 3 de la collection</p>
-          <p>Une histoire tendre et drôle autour d’un sanglier bien connu du village.</p>
+          <p>Une dent cassée, une forêt aux couleurs de l’automne et d’étonnants personnages pour une aventure pleine de tendresse et d’humour.</p>
           <a href="/boutique/papa-sanglier-et-sa-dent-or.html" class="btn-more">Découvrir le livre</a>
         </article>
 
@@ -534,7 +572,7 @@
           </a>
           <h3>La Sorcière de la frontière</h3>
           <p class="livre-tome">Tome 4 de la collection</p>
-          <p>Une méchante sorcière s’installe sur la Borne des Quatre Seigneurs.</p>
+          <p>Une mystérieuse sorcière a élu domicile sur la Borne des Quatre Seigneurs. Une aventure entre Zoufftgen et Roeser, de part et d’autre de la frontière.</p>
           <a href="/boutique/la-sorciere-de-la-frontiere.html" class="btn-more">Découvrir le livre</a>
         </article>
       </div>
@@ -547,8 +585,20 @@
           <span class="leaf-separator-line"></span>
         </div>
 
-        <h3>Plus qu’une histoire</h3>
+        <h3>Quand l’histoire continue au-delà des pages</h3>
 
+        <p>
+          Chaque album est conçu comme une invitation à lire, à observer, à imaginer et à créer.
+        </p>
+        <p>
+          Les dessins pas à pas, les activités créatives, les jeux d’observation, les recettes et les jeux de vocabulaire permettent aux enfants de s’approprier l’univers des contes et de le prolonger selon leur propre imagination.
+        </p>
+        <p>
+          Les pages documentaires les invitent également à découvrir les lieux, le patrimoine et la nature qui ont inspiré les histoires.
+        </p>
+        <p>
+          Et puisque les décors des contes existent réellement, l’aventure peut se poursuivre en famille, au détour d’un chemin, d’une forêt ou d’un village.
+        </p>
         <div class="collection-duo-photos">
           <img loading="lazy"
             src="/images/La-collection/enfantquidessine.webp"
@@ -556,25 +606,11 @@
           />
           <img loading="lazy"
             src="/images/La-collection/pagehistorique.webp"
-            alt="Une page d’atelier historique extraite d’un Conte de Zoufftgen"
+            alt="Une page d’activités extraite d’un Conte de Zoufftgen"
           />
         </div>
 
-        <p>Chaque album est conçu comme un conte-atelier.</p>
-        <p>
-          À l’histoire illustrée s’ajoutent des activités pour prolonger la
-          lecture en famille : dessins pas à pas, recettes, observations
-          de la nature et découvertes inspirées du récit.
-        </p>
-        <p>
-          Chaque conte est également relié à un lieu, un personnage ou un
-          événement ayant réellement existé à Zoufftgen. Une page documentaire
-          permet aux jeunes lecteurs de découvrir le patrimoine et les histoires
-          du village qui ont inspiré l’aventure.
-        </p>
-        <p>
-          L’imaginaire se prolonge ainsi dans le réel, bien après la dernière page.
-        </p>
+        <p class="collection-envoi">Refermer le livre, enfiler ses bottes et partir à la recherche de l’histoire…</p>
 
         <div class="leaf-separator" aria-hidden="true">
           <span class="leaf-separator-line"></span>
@@ -582,25 +618,77 @@
           <span class="leaf-separator-line"></span>
         </div>
 
-        <h3>Deux langues, de part et d’autre de la frontière</h3>
+        <h3>Deux langues, un même imaginaire</h3>
 
         <p>
-          Zoufftgen touche le Luxembourg. Beaucoup d’enfants d’ici
-          franchissent la frontière chaque jour, et grandissent entre deux
-          langues. Les albums le disent à leur manière.
+          Parce que les histoires prennent naissance à la frontière franco-luxembourgeoise, elles invitent naturellement les enfants à découvrir la langue de leurs voisins.
         </p>
         <p>
-          Chacun porte une double page, <strong>Les Mots de la
-          Frontière</strong> : huit mots-clés du conte, illustrés, en
-          français et en luxembourgeois. <em>Sanglier</em> et
-          <em>Wëllschwäin</em>, <em>Noisette</em> et <em>Hieselnoss</em>,
-          <em>Chêne</em> et <em>Eech</em>.
+          Chaque album comporte une double page intitulée « <em>Les Mots de la Frontière</em> » : huit mots illustrés, issus du conte, à découvrir en français et en luxembourgeois.
         </p>
         <p>
-          Et un QR code, à la fin de l’album, ouvre les enregistrements :
-          <strong>l’histoire entière lue à voix haute, en français et en
-          luxembourgeois</strong>, ainsi que la prononciation des huit mots.
-      </p>
+          Grâce à un QR code intégré au livre, les enfants peuvent écouter leur prononciation, mais aussi retrouver l’intégralité de l’histoire racontée dans les deux langues.
+        </p>
+        <p>
+          Enregistrés en studio, les contes audio bénéficient d’une identité musicale originale, d’ambiances sonores et de bruitages qui prolongent le merveilleux des illustrations.
+        </p>
+        <p>
+          Une autre manière d’entrer dans l’histoire, de laisser voyager son imagination et de découvrir la langue de l’autre.
+        </p>
+
+        <div class="ecoute-bloc">
+          <p class="ecoute-bloc-titre">Écouter un extrait</p>
+          <p class="ecoute-bloc-sous">
+            Le début de <em>Papa Sanglier et sa dent en or</em>, dans les deux
+            langues.
+          </p>
+          <div class="ecoute-piste">
+            <p class="ecoute-langue"><span>FR</span> Français <small>40 s</small></p>
+            <audio controls preload="none" controlsList="nodownload"
+                   oncontextmenu="return false"
+                   src="/ecoute/extrait/sanglier"></audio>
+          </div>
+          <div class="ecoute-piste">
+            <p class="ecoute-langue" lang="lb"><span>LU</span> Lëtzebuergesch <small>40 s</small></p>
+            <audio controls preload="none" controlsList="nodownload"
+                   oncontextmenu="return false"
+                   src="/ecoute/extrait-lu/sanglier"></audio>
+          </div>
+          <p class="ecoute-bloc-lien">
+            <a href="/audios.html">Écouter les quatre contes en entier</a>
+          </p>
+        </div>
+
+        <p class="collection-envoi">Une même histoire, deux langues, un imaginaire commun.</p>
+
+        <div class="leaf-separator" aria-hidden="true">
+          <span class="leaf-separator-line"></span>
+          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+          <span class="leaf-separator-line"></span>
+        </div>
+
+        <h3>Un univers qui grandit au fil des histoires</h3>
+
+        <p>
+          D’un album à l’autre, les enfants retrouvent des personnages familiers, découvrent de nouveaux lieux et explorent un univers qui s’enrichit au fil des aventures.
+        </p>
+        <p>
+          Les histoires se répondent, les personnages se croisent et les paysages réels deviennent peu à peu les décors d’un monde merveilleux.
+        </p>
+        <p>
+          Né à Zoufftgen, cet imaginaire grandit désormais de part et d’autre de la frontière, au gré des histoires, des rencontres et des lieux qui les inspirent.
+        </p>
+
+        <img loading="lazy"
+          class="collection-hero-photo"
+          src="/images/La-collection/univers.webp"
+          alt="L’univers des Contes de Zoufftgen, entre nature, mémoire et imaginaire"
+        />
+
+        <p class="collection-liens">
+          <a href="/univers.html">Explorer l’univers des contes</a>
+          <a href="/objetsnarratifs.html">Découvrir les objets narratifs</a>
+        </p>
 
         <div class="leaf-separator" aria-hidden="true">
           <span class="leaf-separator-line"></span>
@@ -645,28 +733,6 @@
           <span class="leaf-separator-line"></span>
         </div>
 
-        <h3>Un univers qui se construit livre après livre</h3>
-        <p>
-          Certains récits se répondent et prolongent les aventures de personnages
-          déjà rencontrés, tandis que d’autres explorent de nouvelles histoires
-          inspirées du village.
-        </p>
-        <p>
-          Tous prennent racine dans le même univers, entre nature, mémoire et imaginaire.
-        </p>
-
-        <img loading="lazy"
-          class="collection-hero-photo"
-          src="/images/La-collection/univers.webp"
-          alt="L’univers des Contes de Zoufftgen, entre nature, mémoire et imaginaire"
-        />
-
-        <div class="leaf-separator" aria-hidden="true">
-          <span class="leaf-separator-line"></span>
-          <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-          <span class="leaf-separator-line"></span>
-        </div>
-
         <h3>Où trouver les albums ?</h3>
 
         <div class="find-buttons">
@@ -689,7 +755,7 @@
 
   <footer>
     <p>&copy; 2023-2026 Hélène Hardy. Tous droits réservés.</p>
-    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a></p>
+    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a><span style="opacity:.45;"> · </span><a href="/presse.html" style="color:inherit;opacity:.75;">Espace presse</a></p>
 
     <a
       href="https://www.facebook.com/p/Les-Contes-de-Zoufftgen-61573926592041/"
@@ -724,5 +790,6 @@
     </a>
   </footer>
 
+<script src="/js/ecoutes.js" defer></script>
 </body>
 </html>

@@ -186,6 +186,72 @@ main:has(.hero-accueil),
 .hero-lien-second a:hover {
   color: #E0B05A;
 }
+/* --- Bloc d'ecoute sur fond clair ------------------------------------
+   Deux extraits, francais et luxembourgeois, poses au fil d'une page.
+   La duree est ecrite dans l'intitule : la faire afficher par le lecteur
+   obligerait a precharger le fichier, et le compteur du serveur
+   prendrait ce prechargement pour une ecoute. */
+.ecoute-bloc {
+  max-width: 560px;
+  margin: 2rem auto 0.5rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  background: #FBF5E9;
+  border: 1px solid rgba(201, 163, 90, 0.55);
+  border-radius: 10px;
+  text-align: left;
+}
+.ecoute-bloc-titre {
+  font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #3A2E1C;
+  margin: 0 0 0.2rem !important;
+}
+.ecoute-bloc-sous {
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: #6B5433;
+  margin: 0 0 1.1rem !important;
+  text-align: left;
+}
+.ecoute-piste + .ecoute-piste {
+  margin-top: 1rem;
+}
+.ecoute-langue {
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.88rem;
+  color: #2A2016;
+  margin: 0 0 0.35rem !important;
+  text-align: left;
+}
+.ecoute-langue span {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: #8A6A2F;
+  margin-right: 0.35rem;
+}
+.ecoute-langue small {
+  font-size: 0.75rem;
+  color: #8A7B5E;
+}
+.ecoute-bloc audio {
+  width: 100%;
+  height: 36px;
+}
+.ecoute-bloc-lien {
+  margin: 1.1rem 0 0 !important;
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.8rem;
+  text-align: left;
+}
+.ecoute-bloc-lien a {
+  color: #6B5433 !important;
+  font-weight: 400 !important;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
 /* --- La fenetre d'ecoute de la page d'accueil -------------------------
    Ouverte par le lien secondaire du hero. Carte sombre, dans l'ecrin du
    site : creme sur brun, filets dores. */

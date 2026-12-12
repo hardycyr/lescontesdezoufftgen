@@ -109,16 +109,86 @@ zéro à chaque fermeture. 1280 × 900 et 375 × 812, sans débordement.
 
 **À faire** : la même chose sur `index-en.html`, qui garde l'ancien lien.
 
-## Lot B — La collection, L'univers, Objets narratifs
-À faire.
+## Lots B, C et D — tout le reste du cahier
+**Fait le 12 décembre 2026, vérifié en local, non publié.**
 
-### Lot C — Écoles & collectivités, Parutions & Rencontres, Espace presse
-À faire. L'Espace presse est une **page nouvelle** ; ses textes sont des
-propositions à valider avant publication, et aucun contenu de presse ne sera
-diffusé sans droits vérifiés.
+Hélène a demandé d'enchaîner sans validation intermédiaire, pour aller plus
+vite avant le jury. Les photos ne sont pas touchées : elles arrivent ensuite.
 
-### Lot D — Navigation, pied de page, liens internes
-À faire. Ajouter l'Espace presse au pied de page uniquement, pas au menu.
+### `collection.html` — La collection
+Les cinq sections du cahier, dans l'ordre. Les quatre résumés d'album sont
+remplacés par ceux du cahier. **Conservés** : les photos de couverture, les
+boutons « Découvrir le livre », la section qualité matérielle et les trois
+points de vente. **Ajouté** : le bloc d'écoute FR/LU, là où le cahier le
+demande (« Deux langues, un même imaginaire »). Deux phrases d'envoi sont
+sorties du corps de texte, en italique centrée, pour que la page respire.
+
+### `objetsnarratifs.html` — Objets narratifs
+« À venir » **supprimée** et « Des objets à part entière » **fondue dans
+l'introduction**, comme demandé. « Premières formes » devient
+« Quelqu'un habite ici », avec les cinq paragraphes du cahier. Les quatre
+fiches de rituel sont reprises **telles quelles** — prix, boutons panier et
+attributs `data-*` intacts — seule leur description change.
+**Nouveau : Le Coffret du Chêne**, sans prix ni bouton d'achat (voir plus bas).
+« Un travail lent, en petites séries » reste en fin de page.
+
+### `univers.html` — L'univers
+Le cahier donne un récit, la page avait une galerie : les deux sont
+entrelacés. Les neuf comparaisons photo/illustration sont **conservées et
+regroupées** selon le cahier — Zoufftgen (ferme, chêne, rue, maison
+forestière, parc, mairie), puis la Borne, puis Roeser et l'Alzette.
+Le chapeau portait ses styles en attribut `style=` : ils sont revenus dans
+la feuille de la page.
+
+### `interventions.html` — Écoles & collectivités
+**Le titre change** : « Faire entrer un conte dans votre classe » devient
+« Quand les contes viennent à la rencontre des enfants ». L'ancien titre ne
+couvrait plus la page, qui parle maintenant de crèches, de bibliothèques et
+de projets de collectivités. **L'adresse ne bouge pas.**
+
+**Les crèches reviennent** (confirmé par Hélène le 12 décembre) : troisième
+format, « Les premières rencontres avec les contes ». Lecture contée seule,
+**aucun atelier**, et **aucune durée annoncée** tant qu'elle n'a pas tranché
+le cycle court. Les rituels sont confiés aux adultes référents.
+
+Les trois ateliers portent enfin **les mots d'Hélène** et non mes brouillons.
+Le déroulé détaillé de la lecture contée est **gardé sous** le résumé du
+cahier : un directeur demande toujours ce qui remplit l'heure. Les quatre
+blocs « un conte, une rencontre », les références et la plaquette sont
+conservés. **Aucun tarif sur la page**, comme convenu. Les sous-titres qui
+portaient leurs styles en attribut `style=` ont une classe maintenant.
+
+### `parutions.html` — Parutions & Rencontres
+**Agenda vidé** : les trois marchés de fin novembre et début décembre sont
+passés, ils descendent en archive. Seul Peppange reste (10-12 décembre).
+**Il faut tes prochaines dates** — sinon la page s'ouvrira sur un agenda vide.
+**Nouveau** : la frise 2023 → 2026, et la section Roeser avec la comparaison
+photo/illustration du village. **MultiPerspectives n'est pas mentionné**,
+ni la candidature.
+
+### `presse.html` — Espace presse (page nouvelle)
+Trois notices : L'essentiel Radio (7 décembre 2026), Le Républicain Lorrain
+(décembre 2025, décembre 2023). **L'enregistrement radio n'est pas diffusé**
+— il appartient à la station. Les ressources médias sont annoncées **sur
+demande par courriel** : le dossier général n'existe pas encore en PDF, et le
+dossier de candidature ne doit pas servir. Une note précise les crédits et
+les conditions de reproduction.
+
+`/presse.html` était déclaré **410 Gone** dans `server.js` depuis la
+suppression de l'ancienne page : la ligne est retirée. `/press.html`
+(anglais) reste supprimée, faute de page.
+
+### Navigation et pied de page
+« Espace presse » ajouté au **pied de page des 21 pages françaises**, et pas
+au menu : il compte déjà huit entrées, et un journaliste cherche en bas.
+Ajouté au `sitemap.xml`.
+
+### Contrôles passés
+Un seul `<h1>` par page, aucune italique imbriquée ou cassée, toutes les
+images présentes sur le disque, tous les liens internes valides, balises
+équilibrées, aucune note `INTÉGRATION` du cahier échappée dans une page.
+Aucun débordement horizontal en 1280 × 900 ni en 375 × 812, sur les sept
+pages. Les quatre boutons panier des rituels répondent toujours.
 
 ---
 
@@ -132,27 +202,44 @@ diffusé sans droits vérifiés.
 | Le projet | §3 | défense de sanglier, vieux chêne | paysage |
 | À propos | portrait | portrait actuel conservé | portrait |
 | À propos | §2 | toi en illustration, au tour à bois | paysage |
+| La collection | « au-delà des pages » | dessiner et imaginer, jouer et observer, découvrir le patrimoine, explorer la nature | 4 vignettes |
+| Objets narratifs | « Quelqu'un habite ici » | illustration, tournage sur bois, objet terminé, dessin d'enfant | séquence de 4 |
+| Objets narratifs | Coffret du Chêne | coffret ouvert, la feuille dorée | paysage |
+| Objets narratifs | les quatre rituels | photos authentiques (celles en place datent) | carré |
+| L'univers | — | carte illustrée du territoire, à moyen terme | panoramique |
 
 Tant qu'une photo manque, la mise en page se passe d'elle : **aucun cadre vide,
 aucun visuel provisoire**.
+
+**À sortir dès que possible** : `images/La-collection/univers.webp` porte un
+panneau où on lit « Sulfigen ». C'est exactement l'IA visible dont tu ne veux
+plus, et elle est en pleine page de la collection.
 
 ---
 
 ## Décisions prises
 
-- **Lien « Écouter un extrait des contes »** (accueil) → `/audios.html`, la page
-  qui liste déjà les écoutes FR et LU. Les extraits dédiés de 30 à 45 secondes
-  demandés par le cahier des charges n'existent pas encore comme fichiers :
-  à produire plus tard, puis le lien pourra pointer dessus.
-- **Pas de lecture automatique** nulle part : respecté, les lecteurs existants
-  sont déjà en `preload="none"`.
-- **Aucun lien vers l'Espace presse** avant que la page existe (lot C).
+- **Pas de lecture automatique** nulle part ; les lecteurs sont en
+  `preload="none"`, la durée est écrite à côté de la langue.
+- **Les extraits audio** sont servis par les mêmes routes protégées que les
+  contes entiers, et comptés à part dans Analytics.
+- **Espace presse au pied de page**, pas au menu.
+- **Aucun tarif sur le site**, seulement dans la plaquette PDF.
+- **Le titre de la page Écoles & collectivités change**, pas son adresse.
 
 ## En attente de ta décision
 
-- **Pages anglaises** : le cahier des charges ne donne que les textes français.
-  Les pages EN gardent pour l'instant leurs anciens textes, donc **le site est
-  désaccordé entre les deux langues**. Dis-moi si je traduis au fil des lots ou
-  après le jury.
-- Tarifs, durée des rencontres en crèche, dates de parution, destination des
-  albums de Roeser, droits des médias : non publiés tant que non confirmés.
+- **Tes prochaines dates de rencontre.** L'agenda est vide après le
+  12 décembre. C'est la première chose que regarde une bibliothèque.
+- **Le Coffret du Chêne** : la page l'annonce (50 exemplaires numérotés)
+  mais sans photo, sans prix et sans bouton d'achat. Est-il en vente ? À
+  quel prix ? Je n'invente rien là-dessus.
+- **Pages anglaises** : le cahier ne donne que les textes français. Les
+  pages EN gardent les anciens, donc **le site est désaccordé entre les
+  deux langues** — sept pages d'écart maintenant, plus trois.
+  Je traduis au fil, ou après le jury ?
+- **L'Espace presse** est une page nouvelle : relis-la avant publication.
+- **La durée du format crèche** : rien n'est annoncé tant que tu n'as pas
+  fixé le cycle court.
+- Dates de parution, destination des albums de Roeser, matériaux et dorure
+  du coffret, droits des médias : non publiés tant que non confirmés.

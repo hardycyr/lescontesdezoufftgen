@@ -128,6 +128,57 @@
       color: black;
     }
 
+    .universe-intro {
+      max-width: 700px;
+      margin: 0 auto;
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.35;
+      color: black;
+      text-align: center;
+    }
+
+    /* Envoi : la question ou la phrase qui clot une section, sortie du
+       corps justifie pour aerer la page. */
+    .universe-envoi {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: #6B5433 !important;
+      text-align: center;
+      max-width: 32em;
+      margin: 1.6rem auto 0.3rem !important;
+      hyphens: none;
+      text-wrap: balance;
+    }
+
+    .universe-liens {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem 2rem;
+      max-width: 760px;
+      margin: 1.6rem auto 0;
+      font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+    }
+    .universe-liens a {
+      font-size: 0.9rem;
+      color: #6B5433;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+    }
+    .universe-liens a:hover { color: #000; }
+
+    /* Entre un texte et la galerie qui l'illustre, puis entre deux
+       comparaisons, l'ecart doit se lire comme une respiration et non
+       comme une rupture. */
+    .universe-content + .universe-bloc {
+      margin-top: 2.2rem;
+    }
+
     .universe-content {
       max-width: 760px;
       margin: 0 auto;
@@ -336,24 +387,47 @@
   <main class="universe-page">
     <div class="universe-header">
       <h1 class="universe-title">L’univers</h1>
-      <p class="universe-intro" style="font-family: 'Cormorant Garamond', 'Times New Roman', serif; font-size: 1.4rem; font-style: italic; font-weight: 500; line-height: 1.35; color: black; text-align: center; max-width: 700px; margin: 0 auto;">
-        Les <em>Contes de Zoufftgen</em> prennent place dans un village existant.
-        Les lieux évoqués dans les histoires — une ferme, un arbre, une maison —
-        peuvent être vus, parcourus, reconnus.
-        Cette proximité crée un lien particulier entre fiction et réalité,
-        et invite à regarder autrement ce qui nous entoure.
+      <p class="universe-intro">
+        <em>Les Contes de Zoufftgen</em> prennent naissance dans des lieux bien réels, au cœur d’un territoire partagé entre la France et le Luxembourg.
       </p>
     </div>
 
-    <!-- Blocs de comparaison : photo reelle <-> illustration du conte -->
     <div class="universe-blocs">
 
+      <div class="universe-content">
+        <h2>Quand le réel devient merveilleux</h2>
+        <p>
+          Une ferme ancienne, un arbre centenaire, une maison forestière, un village sous la neige ou une pierre marquant la frontière… Chacun de ces lieux nourrit mon imaginaire et prend une nouvelle dimension au fil de mes illustrations.
+        </p>
+        <p>
+          Les paysages se peuplent de personnages invisibles, les arbres deviennent des refuges et les chemins familiers deviennent les décors d’aventures extraordinaires.
+        </p>
+        <p>
+          À travers mes histoires et mes illustrations, j’invite petits et grands à porter un autre regard sur les lieux qui les entourent.
+        </p>
+        <p class="universe-envoi">Et si le merveilleux se cachait simplement là où nous avons cessé de le chercher ?</p>
+      </div>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <div class="universe-content">
+        <h2>Là où tout a commencé</h2>
+        <p>
+          C’est à Zoufftgen, au détour des chemins de mon village, que sont nés les premiers personnages des contes. Des lieux familiers, traversés depuis l’enfance, sont peu à peu devenus les décors d’un monde merveilleux.
+        </p>
+      </div>
+
       <div class="universe-bloc">
-        <h3 class="universe-bloc-title">Le vieux chêne du Vogelsang</h3>
-        <img loading="lazy" src="/images/univers/chene-reel.webp" alt="Le vieux chêne du Vogelsang avant la tornade, à Zoufftgen" />
-        <img loading="lazy" src="/images/univers/chene-illustration.webp" alt="Le vieux chêne tel qu'illustré dans les Contes de Zoufftgen" />
+        <h3 class="universe-bloc-title">La ferme du Vogelsang</h3>
+        <img loading="lazy" src="/images/univers/ferme-vogelsang-reelle.webp" alt="La ferme du Vogelsang à Zoufftgen" />
+        <img loading="lazy" src="/images/univers/ferme-vogelsang-illustration.webp" alt="La ferme du Vogelsang telle qu'illustrée dans les Contes de Zoufftgen" />
         <p class="universe-bloc-caption">
-          Le vieux chêne du Vogelsang a réellement existé…
+          Posée à l’écart du village, la ferme du Vogelsang fait partie
+          des paysages que l’on traverse depuis des générations…
         </p>
       </div>
 
@@ -364,12 +438,11 @@
       </div>
 
       <div class="universe-bloc">
-        <h3 class="universe-bloc-title">La maison forestière</h3>
-        <img loading="lazy" src="/images/univers/maison-forestiere-reelle.webp" alt="La maison forestière de Zoufftgen, au bord de la forêt depuis plus d'un siècle" />
-        <img loading="lazy" src="/images/univers/maison-forestiere-illustration.webp" alt="La maison forestière dans l'univers illustré des Contes de Zoufftgen" />
+        <h3 class="universe-bloc-title">Le vieux chêne du Vogelsang</h3>
+        <img loading="lazy" src="/images/univers/chene-reel.webp" alt="Le vieux chêne du Vogelsang avant la tornade, à Zoufftgen" />
+        <img loading="lazy" src="/images/univers/chene-illustration.webp" alt="Le vieux chêne tel qu'illustré dans les Contes de Zoufftgen" />
         <p class="universe-bloc-caption">
-          Au bord de la forêt, la maison forestière veille depuis plus
-          d’un siècle…
+          Le vieux chêne du Vogelsang a réellement existé…
         </p>
       </div>
 
@@ -396,29 +469,12 @@
       </div>
 
       <div class="universe-bloc">
-        <h3 class="universe-bloc-title">La mairie</h3>
-        <img loading="lazy" src="/images/univers/mairie-reelle.webp" alt="La mairie de Zoufftgen à l’heure dorée, sa pierre de Jaumont allumée par le couchant, les fenêtres éclairées et les feuilles d’automne au sol" />
-        <img loading="lazy" src="/images/univers/mairie-illustration.webp" alt="La place de la mairie illustrée dans La Sorcière de la frontière, le jour de la collecte des doudous" />
+        <h3 class="universe-bloc-title">La maison forestière</h3>
+        <img loading="lazy" src="/images/univers/maison-forestiere-reelle.webp" alt="La maison forestière de Zoufftgen, au bord de la forêt depuis plus d'un siècle" />
+        <img loading="lazy" src="/images/univers/maison-forestiere-illustration.webp" alt="La maison forestière dans l'univers illustré des Contes de Zoufftgen" />
         <p class="universe-bloc-caption">
-          Devant la mairie, dans <em>La Sorcière de la frontière</em>, tout
-          le village apporte ses doudous…
-        </p>
-      </div>
-
-      <div class="leaf-separator" aria-hidden="true">
-        <span class="leaf-separator-line"></span>
-        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
-        <span class="leaf-separator-line"></span>
-      </div>
-
-
-      <div class="universe-bloc">
-        <h3 class="universe-bloc-title">La ferme du Vogelsang</h3>
-        <img loading="lazy" src="/images/univers/ferme-vogelsang-reelle.webp" alt="La ferme du Vogelsang à Zoufftgen" />
-        <img loading="lazy" src="/images/univers/ferme-vogelsang-illustration.webp" alt="La ferme du Vogelsang telle qu'illustrée dans les Contes de Zoufftgen" />
-        <p class="universe-bloc-caption">
-          Posée à l’écart du village, la ferme du Vogelsang fait partie
-          des paysages que l’on traverse depuis des générations…
+          Au bord de la forêt, la maison forestière veille depuis plus
+          d’un siècle…
         </p>
       </div>
 
@@ -436,10 +492,59 @@
           Près de l’école maternelle, le vieux saule creux existe vraiment…
         </p>
       </div>
+
       <div class="leaf-separator" aria-hidden="true">
         <span class="leaf-separator-line"></span>
         <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
         <span class="leaf-separator-line"></span>
+      </div>
+
+      <div class="universe-bloc">
+        <h3 class="universe-bloc-title">La mairie</h3>
+        <img loading="lazy" src="/images/univers/mairie-reelle.webp" alt="La mairie de Zoufftgen à l’heure dorée, sa pierre de Jaumont allumée par le couchant, les fenêtres éclairées et les feuilles d’automne au sol" />
+        <img loading="lazy" src="/images/univers/mairie-illustration.webp" alt="La place de la mairie illustrée dans La Sorcière de la frontière, le jour de la collecte des doudous" />
+        <p class="universe-bloc-caption">
+          Devant la mairie, dans <em>La Sorcière de la frontière</em>, tout
+          le village apporte ses doudous…
+        </p>
+      </div>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <div class="universe-content">
+        <h2>Une pierre, quatre territoires</h2>
+        <p>
+          À la lisière de la forêt, la Borne des Quatre Seigneurs témoigne d’une histoire commune entre quatre territoires. Dans mes contes, elle devient le refuge d’une mystérieuse sorcière et le point de rencontre de deux pays.
+        </p>
+      </div>
+
+      <div class="universe-bloc">
+        <h3 class="universe-bloc-title">La Borne des Quatre Seigneurs</h3>
+        <img loading="lazy" src="/images/univers/borne-quatre-seigneurs-reelle.webp" alt="La Borne des Quatre Seigneurs, pierre de limite entre Zoufftgen, Dudelange, Bettembourg et Roeser" />
+        <img loading="lazy" src="/images/univers/borne-quatre-seigneurs-illustration.webp" alt="Les quatre seigneurs et la sorcière autour de la borne, dans les Contes de Zoufftgen" />
+        <p class="universe-bloc-caption">
+          À la lisière de la forêt, une pierre marque le point où quatre
+          territoires se rejoignent : Zoufftgen, Dudelange, Bettembourg et
+          Roeser. Les quatre communes d’aujourd’hui se retrouvent là où se
+          touchaient quatre seigneuries d’autrefois…
+        </p>
+      </div>
+
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <div class="universe-content">
+        <h2>De l’autre côté de la frontière</h2>
+        <p>
+          Au fil des histoires, l’imaginaire franchit la frontière. De nouveaux paysages, de nouveaux villages et de nouvelles histoires viennent enrichir l’univers des contes, dessinant peu à peu un territoire merveilleux partagé.
+        </p>
       </div>
 
       <div class="universe-bloc">
@@ -452,6 +557,7 @@
           d’automne, quand la sorcière passe au-dessus…
         </p>
       </div>
+
       <div class="leaf-separator" aria-hidden="true">
         <span class="leaf-separator-line"></span>
         <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
@@ -469,6 +575,25 @@
         </p>
       </div>
 
+      <div class="leaf-separator" aria-hidden="true">
+        <span class="leaf-separator-line"></span>
+        <img loading="lazy" class="leaf-separator-icon" src="/images/feuille-separateur.png" alt="" />
+        <span class="leaf-separator-line"></span>
+      </div>
+
+      <div class="universe-content">
+        <h2>Quand les habitants entrent dans les contes</h2>
+        <p>
+          Les lieux ne sont pas les seuls à appartenir à la réalité.
+        </p>
+        <p>
+          Certains personnages des histoires sont eux aussi inspirés de véritables habitants. Mariette et Roland, qui accueillent le Petit Zouffarceur à la ferme du Vogelsang, en sont les véritables propriétaires.
+        </p>
+        <p>
+          Au fil des récits, les habitants, les paysages et la mémoire du territoire côtoient ainsi les personnages merveilleux.
+        </p>
+        <p class="universe-envoi">La fiction se mêle à la réalité, laissant à chacun le plaisir d’en découvrir les frontières.</p>
+      </div>
 
       <div class="leaf-separator" aria-hidden="true">
         <span class="leaf-separator-line"></span>
@@ -476,18 +601,24 @@
         <span class="leaf-separator-line"></span>
       </div>
 
-      <div class="universe-bloc">
-        <h3 class="universe-bloc-title">La Borne des Quatre Seigneurs</h3>
-        <img loading="lazy" src="/images/univers/borne-quatre-seigneurs-reelle.webp" alt="La Borne des Quatre Seigneurs, pierre de limite entre Zoufftgen, Dudelange, Bettembourg et Roeser" />
-        <img loading="lazy" src="/images/univers/borne-quatre-seigneurs-illustration.webp" alt="Les quatre seigneurs et la sorcière autour de la borne, dans les Contes de Zoufftgen" />
-        <p class="universe-bloc-caption">
-          À la lisière de la forêt, une pierre marque le point où quatre
-          territoires se rejoignent : Zoufftgen, Dudelange, Bettembourg et
-          Roeser. Les quatre communes d’aujourd’hui se retrouvent là où se
-          touchaient quatre seigneuries d’autrefois…
+      <div class="universe-content">
+        <h2>Et si l’aventure continuait dehors ?</h2>
+        <p>
+          Refermer le livre, enfiler ses bottes et partir à la recherche de l’histoire…
         </p>
+        <p>
+          Retrouver un paysage aperçu dans une illustration, reconnaître une maison, observer les empreintes laissées sur un chemin ou imaginer un petit habitant au creux d’un arbre.
+        </p>
+        <p>
+          <em>Les Contes de Zoufftgen</em> invitent les enfants et leurs familles à redécouvrir le monde qui les entoure, avec un peu plus de curiosité et d’imagination.
+        </p>
+        <p class="universe-envoi">Car lorsque les lieux des histoires existent vraiment, le merveilleux n’est jamais très loin.</p>
       </div>
 
+      <p class="universe-liens">
+        <a href="/collection.html">Découvrir les albums</a>
+        <a href="/objetsnarratifs.html">Découvrir les objets narratifs</a>
+      </p>
 
     </div>
 
@@ -495,7 +626,7 @@
 
   <footer>
     <p>&copy; 2023-2026 Hélène Hardy. Tous droits réservés.</p>
-    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a></p>
+    <p><a href="/livres-jeunesse-lorraine.html" style="color:inherit;opacity:.75;">Livres jeunesse en Lorraine &amp; Moselle</a><span style="opacity:.45;"> · </span><a href="/presse.html" style="color:inherit;opacity:.75;">Espace presse</a></p>
 
     <a href="https://www.facebook.com/p/Les-Contes-de-Zoufftgen-61573926592041/" target="_blank" rel="noopener" class="facebook-icon" aria-label="Facebook">
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF">
