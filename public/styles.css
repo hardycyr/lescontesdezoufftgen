@@ -1219,3 +1219,16 @@ main:has(.hero-accueil),
 .btn-livre-voir:hover {
   color: #3A2E1C;
 }
+
+/* ------------------------------------------------------------------
+   Liens de texte dans le contenu
+   Certains liens ecrits au fil des paragraphes n'avaient aucune
+   couleur definie : ils restaient au bleu par defaut du navigateur,
+   donc au violet une fois visites. On leur donne le brun du site.
+   La specificite est volontairement faible (0,0,2) : toute regle
+   portant une classe — boutons, liens de rituel, pastilles — garde
+   la main et n'est pas touchee.
+   ------------------------------------------------------------------ */
+main a {
+  color: #6B5433;
+}
