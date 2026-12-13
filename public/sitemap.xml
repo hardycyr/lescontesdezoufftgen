@@ -158,30 +158,6 @@
   </url>
 
   <url>
-    <loc>https://www.lescontesdezoufftgen.com/livre/petit-zouffarceur</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.70</priority>
-  </url>
-
-  <url>
-    <loc>https://www.lescontesdezoufftgen.com/livre/la-maison</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.70</priority>
-  </url>
-
-  <url>
-    <loc>https://www.lescontesdezoufftgen.com/livre/papa-sanglier</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.70</priority>
-  </url>
-
-  <url>
-    <loc>https://www.lescontesdezoufftgen.com/livre/la-sorciere</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.70</priority>
-  </url>
-
-  <url>
     <loc>https://www.lescontesdezoufftgen.com/gland</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.50</priority>
@@ -324,4 +300,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lescontesdezoufftgen.com/boutique/la-sorciere-de-la-frontiere.html" />
   </url>
 
+
+  <!-- Les quatre pages de contes ne figurent plus ici : les audios
+       complets sont reserves aux lecteurs du livre et s'atteignent
+       par le QR code imprime. Elles portent un noindex, et ne sont
+       surtout pas en Disallow : un robot doit pouvoir lire la page
+       pour y voir le noindex. -->
 </urlset>

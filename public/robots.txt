@@ -15,7 +15,6 @@ Disallow: /boutique/panier-en.html
 Disallow: /meslivres.html
 Disallow: /monhistoire.html
 Disallow: /mystory.html
-Disallow: /presse.html
 Disallow: /press.html
 Disallow: /lectures.html
 Disallow: /lectures-en.html
