@@ -99,10 +99,11 @@ const ENREGISTREMENTS = {
       sorciere: "conte-sorciere.m4a",
     },
   },
-  // les extraits courts proposes sur la page d'accueil : l'ouverture du
-  // conte, 40 s, coupee a une pause commune aux deux mixages. Une famille
-  // a part plutot qu'une piste de plus, pour que la protection, le
-  // comptage et l'absence de cache s'appliquent sans rien dupliquer.
+  // les extraits proposes sur la page d'accueil et sur La collection :
+  // ceux qu'Helene avait prepares pour la presse, 1 min 07 en francais
+  // et 1 min 09 en luxembourgeois, repris tels quels. Une famille a part
+  // plutot qu'une piste de plus, pour que la protection, le comptage et
+  // l'absence de cache s'appliquent sans rien dupliquer.
   extrait: {
     dossier: "extraits",
     pistes: {
