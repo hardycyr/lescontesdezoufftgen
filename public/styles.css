@@ -96,6 +96,69 @@ main:has(.hero-accueil),
 /* Sur mobile et tablette, on remet le bloc en plein largeur centre.
    Important : on annule min-width sinon les petits ecrans (< 400px)
    debordent et provoquent un scroll horizontal. */
+/* Voile sombre derriere la colonne de texte. La photo passe du sombre
+   au tres clair selon l'endroit ; sans ce fondu, les lignes les plus
+   pales se perdent dans les trouees de lumiere. Il n'a pas de bord
+   visible et ne couvre que la zone du texte. */
+@media (min-width: 901px) {
+  .hero-accueil-content::before {
+    content: "";
+    position: absolute;
+    inset: -2.5rem -3.5rem;
+    background: radial-gradient(ellipse at center,
+      rgba(24, 16, 9, 0.52) 0%,
+      rgba(24, 16, 9, 0.38) 50%,
+      rgba(24, 16, 9, 0.12) 74%,
+      rgba(24, 16, 9, 0) 88%);
+    z-index: -1;
+    pointer-events: none;
+  }
+}
+
+/* Ecrans larges mais peu hauts -- la plupart des portables. Le bloc
+   d'accueil etait centre sur toute la hauteur de la fenetre : des que sa
+   hauteur depassait la place disponible, il remontait derriere le menu,
+   qui passe devant lui (z-index 100 contre 2) et mangeait le titre. On
+   l'ancre donc sous l'en-tete et on le centre dans ce qui reste. */
+@media (min-width: 901px) {
+  .hero-accueil-content {
+    top: 5.75rem;
+    bottom: 1.25rem;
+    transform: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+/* Plus la fenetre est basse, plus on resserre la respiration verticale,
+   puis le titre lui-meme, pour que le bloc tienne entier sans jamais
+   toucher le menu. Les seuils sont regles sur les hauteurs d'ecran
+   reelles des portables : 900, 800 et 768 pixels. */
+@media (min-width: 901px) and (max-height: 880px) {
+  .hero-accueil-content .hero-titre { margin-bottom: 0.9rem; }
+  .hero-accueil-content .hero-separateur { margin: 0.5rem 0 1.3rem 0; }
+  .hero-accueil-content .hero-accroche { margin-bottom: 0.9rem; }
+  .hero-accueil-content .hero-paragraphe { margin-bottom: 0.7rem; }
+  .hero-accueil-content .hero-signature { margin-bottom: 1.3rem; }
+}
+
+@media (min-width: 901px) and (max-height: 820px) {
+  .hero-accueil-content .hero-titre-petit { font-size: clamp(1.9rem, 3.4vw, 2.5rem); }
+  .hero-accueil-content .hero-titre-grand { font-size: clamp(2.8rem, 5vw, 4rem); }
+  .hero-accueil-content .hero-titre { margin-bottom: 0.6rem; }
+  .hero-accueil-content .hero-separateur { margin: 0.3rem 0 0.9rem 0; }
+  .hero-accueil-content .hero-accroche { margin-bottom: 0.7rem; }
+  .hero-accueil-content .hero-paragraphe { margin-bottom: 0.5rem; }
+  .hero-accueil-content .hero-signature { margin-bottom: 0.9rem; }
+}
+
+/* Les quatre axes resument le projet : ils ne cedent la place que
+   lorsqu'il n'y a vraiment plus de hauteur. */
+@media (min-width: 901px) and (max-height: 700px) {
+  .hero-accueil-content .hero-tags { display: none; }
+}
+
 @media (max-width: 900px) {
   .hero-accueil-content {
     position: static;
@@ -160,7 +223,7 @@ main:has(.hero-accueil),
   font-size: 0.95rem;
   line-height: 1.7;
   font-weight: 400;
-  color: #D5C49C;
+  color: #E2D3AE;
   margin: 0 0 1.1rem 0;
 }
 
@@ -405,11 +468,11 @@ main:has(.hero-accueil),
 .hero-tags {
   margin: 1.3rem 0 0;
   font-family: 'Libre Baskerville', 'Baskerville', serif;
-  font-size: 0.66rem;
+  font-size: 0.8rem;
   font-weight: 400;
   letter-spacing: 0.03em;
-  color: #C9BC9A;
-  opacity: 0.85;
+  color: #D8CBA8;
+  opacity: 0.95;
   line-height: 1.6;
   /* Les quatre axes du bandeau sont bien plus longs que l'ancienne
      mention : une seule ligne deborderait la colonne du hero. On laisse
@@ -440,7 +503,7 @@ main:has(.hero-accueil),
     font-size: 1rem;
   }
   .hero-tags {
-    font-size: 0.64rem;
+    font-size: 0.76rem;
     letter-spacing: 0.03em;
     /* Sur petit ecran on autorise le retour a la ligne : impossible de
        tout tenir sur une ligne sans rendre le texte illisible. */
@@ -1068,4 +1131,47 @@ main:has(.hero-accueil),
       font-size: 1rem;
     }
   }
-  
+
+/* ---------------------------------------------------------------
+   Cibles tactiles. Au doigt, un bouton doit faire environ 44 px de
+   cote ; plusieurs n'en faisaient que 15 a 29 : le menu, les deux
+   drapeaux, le bouton d'ecoute, la croix de la fenetre d'extraits,
+   les liens du pied de page et les icones sociales. On elargit la
+   zone sensible par du remplissage, compense par une marge negative
+   la ou c'est possible, pour que rien ne bouge a l'oeil.
+   --------------------------------------------------------------- */
+@media (max-width: 900px) {
+  #menu-toggle {
+    padding: 0.55rem 0.7rem;
+    margin: -0.55rem -0.7rem;
+  }
+
+  .language-switcher a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .hero-lien-second button,
+  .hero-lien-second a {
+    display: inline-block;
+    padding: 0.65rem 0.5rem;
+  }
+
+  .extrait-fermer {
+    padding: 0.5rem 0.75rem;
+    margin: -0.5rem -0.75rem;
+  }
+
+  footer p > a {
+    display: inline-block;
+    padding: 0.62rem 0.15rem;
+  }
+
+  footer > a {
+    padding: 0.45rem;
+    margin: -0.25rem;
+  }
+}
