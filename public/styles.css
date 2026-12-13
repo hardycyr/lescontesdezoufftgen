@@ -121,6 +121,14 @@ main:has(.hero-accueil),
    qui passe devant lui (z-index 100 contre 2) et mangeait le titre. On
    l'ancre donc sous l'en-tete et on le centre dans ce qui reste. */
 @media (min-width: 901px) {
+  /* Le bouton est un inline-flex : devenu element de flex, il s'etirait
+     sur toute la largeur et son texte se collait a gauche. On lui rend
+     sa largeur naturelle. */
+  .hero-accueil-content .hero-bouton {
+    align-self: center;
+    justify-content: center;
+  }
+
   .hero-accueil-content {
     top: 5.75rem;
     bottom: 1.25rem;
