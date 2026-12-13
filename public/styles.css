@@ -178,12 +178,25 @@ main:has(.hero-accueil),
   font-family: 'Libre Baskerville', 'Baskerville', serif;
   font-size: 0.8rem;
 }
-.hero-lien-second a {
+/* Le declencheur de la fenetre d'ecoute est un bouton, et non un lien :
+   il ne doit mener nulle part. On lui retire donc l'apparence que le
+   navigateur donne aux boutons, pour qu'il reste ce petit lien discret. */
+.hero-lien-second a,
+.hero-lien-second button {
   color: #D5C49C;
   text-decoration: underline;
   text-underline-offset: 0.25em;
 }
-.hero-lien-second a:hover {
+
+.hero-lien-second button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.hero-lien-second a:hover,
+.hero-lien-second button:hover {
   color: #E0B05A;
 }
 /* --- Bloc d'ecoute sur fond clair ------------------------------------
@@ -239,19 +252,6 @@ main:has(.hero-accueil),
   width: 100%;
   height: 36px;
 }
-.ecoute-bloc-lien {
-  margin: 1.1rem 0 0 !important;
-  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
-  font-size: 0.8rem;
-  text-align: left;
-}
-.ecoute-bloc-lien a {
-  color: #6B5433 !important;
-  font-weight: 400 !important;
-  text-decoration: underline;
-  text-underline-offset: 0.3em;
-}
-
 /* --- La fenetre d'ecoute de la page d'accueil -------------------------
    Ouverte par le lien secondaire du hero. Carte sombre, dans l'ecrin du
    site : creme sur brun, filets dores. */
@@ -363,17 +363,6 @@ main:has(.hero-accueil),
   line-height: 1.6;
   color: #C9BC9A;
 }
-.extrait-suite {
-  margin: 0.9rem 0 0;
-  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
-  font-size: 0.8rem;
-}
-.extrait-suite a {
-  color: #E0B05A;
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-}
-
 .hero-signature {
   font-family: 'Libre Baskerville', 'Baskerville', serif;
   font-style: italic;
@@ -1005,7 +994,6 @@ main:has(.hero-accueil),
     gap: 1rem;
   }
   
-
 
   @media (max-width: 768px) {
     #menu-list {

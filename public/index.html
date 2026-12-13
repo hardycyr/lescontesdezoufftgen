@@ -181,7 +181,9 @@ footer {
         <img loading="lazy" class="hero-bouton-icone" src="/images/feuille-separateur.png" alt="" />
       </a>
       <p class="hero-lien-second">
-        <a href="/audios.html" id="lien-extrait">Écouter un extrait des contes</a>
+        <!-- Un bouton et non un lien : les contes entiers sont réservés
+             aux lecteurs du livre, l’accueil n’y mène plus. -->
+        <button type="button" id="lien-extrait">Écouter un extrait des contes</button>
       </p>
       <p class="hero-tags">
         Littérature &amp; illustration · Patrimoine transfrontalier ·
@@ -236,9 +238,6 @@ footer {
       Des histoires racontées, mises en musique et enrichies
       d’ambiances sonores.
     </p>
-    <p class="extrait-suite">
-      <a href="/audios.html">Écouter les quatre contes en entier</a>
-    </p>
   </dialog>
 </main>
 
@@ -270,7 +269,12 @@ footer {
   document.addEventListener("DOMContentLoaded", function () {
     var f = document.getElementById("extrait-contes");
     var lien = document.getElementById("lien-extrait");
-    if (!f || !lien || typeof f.showModal !== "function") return;
+    if (!f || !lien) return;
+    if (typeof f.showModal !== "function") {
+      // Pas de fenêtre modale : le bouton serait inerte, on le retire.
+      lien.parentNode.style.display = "none";
+      return;
+    }
 
     lien.addEventListener("click", function (e) {
       e.preventDefault();
