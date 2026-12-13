@@ -62,10 +62,10 @@
     }
 
     #collection-page {
-      max-width: 1100px;
+      max-width: 1280px;
       margin: 2rem auto;
       padding: 3rem 2rem;
-      background-color: white;
+      background-color: #FAF7F0;
       border-radius: 12px;
       color: black;
     }
@@ -167,6 +167,12 @@
       color: black;
     }
 
+    /* styles.css plafonne les couvertures a 200 px. Dans la grille des
+       albums, elles sont le produit : on leve le plafond. */
+    #albums .livre img {
+      max-width: none;
+    }
+
     .livre img {
       width: 100%;
       height: auto;
@@ -244,7 +250,18 @@
     }
 
     .livre { display: flex; flex-direction: column; padding: 0.5rem 0.5rem 0; }
-    .livre .btn-more { margin-top: auto; align-self: center; }
+    /* Le prix doit battre « .livre p » : on passe par l'identifiant.
+       Le « margin-top: auto » pousse le prix et les boutons qui le
+       suivent en bas de chaque fiche, pour qu'ils s'alignent. */
+    #albums .livre-prix {
+      margin-top: auto;
+      margin-bottom: 0.9rem;
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #6B5433;
+    }
     .livres { padding: 1.5rem 0 0; }
     .livres + .collection-bottom-text > .leaf-separator:first-child { margin-top: 0; }
 
@@ -444,7 +461,14 @@
           <h3>Le Petit Zouffarceur</h3>
           <p class="livre-tome">Volume 1 of the collection</p>
           <p>A first encounter with the mischievous spirit watching over Zoufftgen.</p>
-          <a href="/boutique/le-petit-zouffarceur-en.html" class="btn-more">Discover the book</a>
+          <p class="livre-prix">€25</p>
+          <div class="livre-actions">
+            <a href="/boutique/le-petit-zouffarceur-en.html" class="btn-livre-voir">Discover the book</a>
+            <a href="#" class="btn-more btn-cart"
+               data-id="livre-1"
+               data-nom="Le Petit Zouffarceur"
+               data-prix="2500">Order</a>
+          </div>
         </article>
 
         <article class="livre">
@@ -454,7 +478,14 @@
           <h3>La Maison du Petit Zouffarceur</h3>
           <p class="livre-tome">Volume 2 of the collection — sequel to Volume 1</p>
           <p>An adventure in the heart of the old Vogelsang oak.</p>
-          <a href="/boutique/la-maison-du-petit-zouffarceur-en.html" class="btn-more">Discover the book</a>
+          <p class="livre-prix">€25</p>
+          <div class="livre-actions">
+            <a href="/boutique/la-maison-du-petit-zouffarceur-en.html" class="btn-livre-voir">Discover the book</a>
+            <a href="#" class="btn-more btn-cart"
+               data-id="livre-2"
+               data-nom="La Maison du Petit Zouffarceur"
+               data-prix="2500">Order</a>
+          </div>
         </article>
 
         <article class="livre">
@@ -464,7 +495,14 @@
           <h3>Papa Sanglier et sa dent en or</h3>
           <p class="livre-tome">Volume 3 of the collection</p>
           <p>A tender and funny story about a wild boar well known in the village.</p>
-          <a href="/boutique/papa-sanglier-et-sa-dent-or-en.html" class="btn-more">Discover the book</a>
+          <p class="livre-prix">€25</p>
+          <div class="livre-actions">
+            <a href="/boutique/papa-sanglier-et-sa-dent-or-en.html" class="btn-livre-voir">Discover the book</a>
+            <a href="#" class="btn-more btn-cart"
+               data-id="livre-3"
+               data-nom="Papa Sanglier et sa dent en or"
+               data-prix="2500">Order</a>
+          </div>
         </article>
 
         <article class="livre">
@@ -474,7 +512,14 @@
           <h3>La Sorcière de la frontière</h3>
           <p class="livre-tome">Volume 4 of the collection</p>
           <p>A wicked witch settles on the Boundary Stone of the Four Lords.</p>
-          <a href="/boutique/la-sorciere-de-la-frontiere-en.html" class="btn-more">Discover the book</a>
+          <p class="livre-prix">€25</p>
+          <div class="livre-actions">
+            <a href="/boutique/la-sorciere-de-la-frontiere-en.html" class="btn-livre-voir">Discover the book</a>
+            <a href="#" class="btn-more btn-cart"
+               data-id="livre-4"
+               data-nom="La Sorcière de la frontière"
+               data-prix="2500">Order</a>
+          </div>
         </article>
       </div>
 

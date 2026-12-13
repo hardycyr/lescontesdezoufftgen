@@ -276,24 +276,24 @@ main:has(.hero-accueil),
    obligerait a precharger le fichier, et le compteur du serveur
    prendrait ce prechargement pour une ecoute. */
 .ecoute-bloc {
-  max-width: 560px;
-  margin: 2rem auto 0.5rem;
-  padding: 1.4rem 1.5rem 1.2rem;
-  background: #FBF5E9;
+  max-width: 680px;
+  margin: 2.6rem auto 0.8rem;
+  padding: 1.8rem 2rem 1.6rem;
+  background: #F6EEDC;
   border: 1px solid rgba(201, 163, 90, 0.55);
   border-radius: 10px;
   text-align: left;
 }
 .ecoute-bloc-titre {
   font-family: 'Cormorant Garamond', 'Times New Roman', serif;
-  font-size: 1.6rem;
+  font-size: 1.95rem;
   font-weight: 600;
   color: #3A2E1C;
   margin: 0 0 0.2rem !important;
 }
 .ecoute-bloc-sous {
   font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   line-height: 1.6;
   color: #6B5433;
   margin: 0 0 1.1rem !important;
@@ -1182,4 +1182,40 @@ main:has(.hero-accueil),
     padding: 0.45rem;
     margin: -0.25rem;
   }
+
+  .btn-livre-voir {
+    display: inline-block;
+    padding: 0.6rem 0.4rem;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Fiches de la collection : prix et acces direct a la commande.
+   Un visiteur deja convaincu ne doit pas avoir a parcourir toute la
+   page pour trouver comment acheter. « Decouvrir le livre » devient
+   un lien discret, « Commander » prend le bouton plein.
+   --------------------------------------------------------------- */
+.livre-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.1rem;
+}
+
+.livre-actions .btn-more {
+  margin-top: 0;
+}
+
+.btn-livre-voir {
+  font-family: 'Libre Baskerville', 'Baskerville', Georgia, serif;
+  font-size: 0.85rem;
+  color: #6B5433;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+}
+
+.btn-livre-voir:hover {
+  color: #3A2E1C;
 }
