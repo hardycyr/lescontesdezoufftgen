@@ -252,7 +252,7 @@ dédicace. Elles remplacent un bloc qui n'avait aucune image.
 
 Deux choses à savoir :
 
-- **La dédicace est recadrée, mais entière.** On coupe juste sous la
+- **La dédicace est publiée en entière, prénom compris.** C'est sa décision, prise le 13 décembre 2026 après que je lui ai signalé le prénom. Ne pas recadrer à nouveau.
   ligne qui nomme l'enfant (y=860 sur l'original) : le message, le balai
   et la signature sont tous là, le prénom non. Ne jamais remettre la
   photo complète.
